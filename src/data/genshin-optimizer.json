@@ -7165,5 +7165,108 @@
     "region": null,
     "source": "genshin-optimizer/frzyc",
     "data_version": "allStat_gen.json - master branch"
+  },
+  "Mitya": {
+    "name": "Mitya",
+    "display_name": "Mitya",
+    "element": "Electro",
+    "weapon_type": "Catalyst",
+    "rarity": 5,
+    "avatar_id": "10000136",
+    "scaling_attribute": "",
+    "scaling_stat": "",
+    "ascension_stat": "",
+    "ascension_bonus_curve": [],
+    "substat_weights": {
+      "CRIT_RATE": 1,
+      "CRIT_DMG": 1,
+      "ATK_PERCENT": 0,
+      "HP_PERCENT": 0,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 1,
+      "ENERGY_RECHARGE": 0.4,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0,
+      "FLAT_HP": 0,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "ELEMENTAL_MASTERY"
+      ],
+      "GOBLET": [
+        "ELEMENTAL_MASTERY"
+      ],
+      "CIRCLET": [
+        "CRIT_RATE",
+        "CRIT_DMG",
+        "ELEMENTAL_MASTERY"
+      ]
+    },
+    "recommended_sets": [
+      "15046",
+      "15026"
+    ],
+    "er_threshold": 130,
+    "base_stats": {
+      "hp_base": null,
+      "atk_base": null,
+      "def_base": null
+    },
+    "region": null,
+    "source": "character-builds.json (not in Genshin Optimizer yet)",
+    "data_version": "allStat_gen.json - master branch"
+  },
+  "Valeriy": {
+    "name": "Valeriy",
+    "display_name": "Valeriy",
+    "element": "Electro",
+    "weapon_type": "Sword",
+    "rarity": 4,
+    "avatar_id": "10000137",
+    "scaling_attribute": "",
+    "scaling_stat": "",
+    "ascension_stat": "",
+    "ascension_bonus_curve": [],
+    "substat_weights": {
+      "CRIT_RATE": 0.3,
+      "CRIT_DMG": 0,
+      "ATK_PERCENT": 0.7,
+      "HP_PERCENT": 0,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 0,
+      "ENERGY_RECHARGE": 1,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0.28,
+      "FLAT_HP": 0,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "ATK_PERCENT",
+        "ENERGY_RECHARGE"
+      ],
+      "GOBLET": [
+        "ATK_PERCENT"
+      ],
+      "CIRCLET": [
+        "ATK_PERCENT",
+        "CRIT_RATE"
+      ]
+    },
+    "recommended_sets": [],
+    "er_threshold": 150,
+    "base_stats": {
+      "hp_base": null,
+      "atk_base": null,
+      "def_base": null
+    },
+    "region": null,
+    "source": "character-builds.json (not in Genshin Optimizer yet)",
+    "data_version": "allStat_gen.json - master branch"
   }
 }

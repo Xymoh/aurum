@@ -340,6 +340,41 @@ async function main() {
     processedCount++;
   }
 
+  // Genshin Optimizer lags new releases. A build curated before it catches up
+  // would otherwise never reach the site, leaving the character on default
+  // weights; its own entry replaces this one once GO lists the character.
+  const emittedIds = new Set(Object.values(output).map((entry) => entry.avatar_id));
+  for (const [id, config] of Object.entries(localBuilds ?? {})) {
+    const info = localChars?.[id];
+    const key = info?.name.replace(/\s+/g, "");
+    // Lumine shares GO's "Traveler" entry with Aether, so a taken key is not a gap.
+    if (emittedIds.has(id) || !info || output[key]) continue;
+    output[key] = {
+      name: key,
+      display_name: info.name,
+      element: info.element,
+      weapon_type: info.weapon,
+      rarity: config.rarity ?? 5,
+      avatar_id: id,
+      scaling_attribute: "",
+      scaling_stat: "",
+      ascension_stat: "",
+      ascension_bonus_curve: [],
+      substat_weights: config.substat_weights ?? null,
+      main_stats_ideal: config.main_stats_ideal ?? null,
+      recommended_sets: config.recommended_sets ?? [],
+      er_threshold: config.er_threshold ?? null,
+      base_stats: { hp_base: null, atk_base: null, def_base: null },
+      region: null,
+      source: "character-builds.json (not in Genshin Optimizer yet)",
+      data_version: "allStat_gen.json - master branch",
+    };
+    processedCount++;
+    console.log(
+      `  ℹ ${info.name} (${id}) is not in Genshin Optimizer yet, using the curated build`,
+    );
+  }
+
   console.log(`  ✔ Processed ${processedCount} characters`);
   if (skippedCount > 0) {
     console.log(`  ℹ Skipped ${skippedCount} Traveler element variants (handled separately)`);

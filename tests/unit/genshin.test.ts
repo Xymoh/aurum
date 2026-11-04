@@ -171,3 +171,16 @@ describe("reshape floor uses the exact roll tiers", () => {
     expect(baseValueOf(sub([], 2, 10.1))).toBeCloseTo(10.1 - 2 * 0.85 * 3.89, 6);
   });
 });
+
+describe("characters Genshin Optimizer has not added yet", () => {
+  const MITYA = 10000136;
+  const VALERIY = 10000137;
+
+  it("still score on their curated build", () => {
+    const mitya = getBuildConfig(MITYA)!.substat_weights;
+    expect(mitya.ELEMENTAL_MASTERY).toBe(mitya.CRIT_RATE);
+    expect(mitya.ATK_PERCENT).toBe(0);
+    const valeriy = getBuildConfig(VALERIY)!.substat_weights;
+    expect(valeriy.ENERGY_RECHARGE).toBeGreaterThan(valeriy.ATK_PERCENT);
+  });
+});
