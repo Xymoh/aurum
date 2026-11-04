@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-21T22:30:40.608Z",
+  "fetchedAt": "2026-11-04T19:12:15.794Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
@@ -1914,11 +1914,11 @@
           "refinement": null
         },
         {
-          "id": "15508",
+          "id": "15512",
           "refinement": null
         },
         {
-          "id": "15512",
+          "id": "15508",
           "refinement": null
         },
         {
@@ -1930,11 +1930,11 @@
           "refinement": null
         },
         {
-          "id": "15431",
+          "id": "15515",
           "refinement": null
         },
         {
-          "id": "15501",
+          "id": "15431",
           "refinement": null
         }
       ],
@@ -2064,11 +2064,11 @@
           "refinement": null
         },
         {
-          "id": "12408",
+          "id": "12501",
           "refinement": null
         },
         {
-          "id": "12501",
+          "id": "12432",
           "refinement": null
         }
       ],
@@ -3054,7 +3054,7 @@
     "10000045": {
       "name": "Rosaria",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -3242,7 +3242,7 @@
     "10000047": {
       "name": "Kaedehara Kazuha",
       "sources": 3,
-      "updated": "2026-10-11",
+      "updated": "2026-10-29",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -3456,15 +3456,23 @@
           "refinement": null
         },
         {
-          "id": "15405",
-          "refinement": null
-        },
-        {
           "id": "15507",
           "refinement": null
         },
         {
+          "id": "15405",
+          "refinement": null
+        },
+        {
+          "id": "15515",
+          "refinement": null
+        },
+        {
           "id": "15304",
+          "refinement": null
+        },
+        {
+          "id": "15512",
           "refinement": null
         }
       ],
@@ -5803,7 +5811,7 @@
     "10000072": {
       "name": "Candace",
       "sources": 3,
-      "updated": "2026-10-08",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -6641,7 +6649,7 @@
     "10000080": {
       "name": "Mika",
       "sources": 3,
-      "updated": "2026-10-13",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -7681,7 +7689,7 @@
     "10000089": {
       "name": "Furina",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -7848,11 +7856,11 @@
           "refinement": null
         },
         {
-          "id": "13425",
+          "id": "13514",
           "refinement": null
         },
         {
-          "id": "13514",
+          "id": "13425",
           "refinement": null
         },
         {
@@ -8252,8 +8260,7 @@
           "DEF_PERCENT"
         ],
         "GOBLET": [
-          "GEO_DMG",
-          "DEF_PERCENT"
+          "GEO_DMG"
         ],
         "CIRCLET": [
           "CRIT_RATE",
@@ -8275,11 +8282,11 @@
           "refinement": null
         },
         {
-          "id": "11415",
+          "id": "11519",
           "refinement": null
         },
         {
-          "id": "11302",
+          "id": "11415",
           "refinement": null
         },
         {
@@ -8287,11 +8294,11 @@
           "refinement": null
         },
         {
-          "id": "11424",
-          "refinement": null
+          "id": "11302",
+          "refinement": 5
         },
         {
-          "id": "11519",
+          "id": "11512",
           "refinement": null
         }
       ],
@@ -8426,11 +8433,15 @@
           "refinement": null
         },
         {
+          "id": "15403",
+          "refinement": null
+        },
+        {
           "id": "15401",
           "refinement": null
         },
         {
-          "id": "15403",
+          "id": "15432",
           "refinement": null
         }
       ],
@@ -8781,15 +8792,15 @@
           "refinement": null
         },
         {
+          "id": "11522",
+          "refinement": null
+        },
+        {
           "id": "11509",
           "refinement": null
         },
         {
           "id": "11432",
-          "refinement": null
-        },
-        {
-          "id": "11302",
           "refinement": null
         }
       ],
@@ -8892,7 +8903,7 @@
     "10000099": {
       "name": "Emilie",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-27",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9100,7 +9111,7 @@
     "10000101": {
       "name": "Kinich",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9216,7 +9227,7 @@
     "10000102": {
       "name": "Mualani",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -9328,7 +9339,7 @@
     "10000103": {
       "name": "Xilonen",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -9425,7 +9436,7 @@
     "10000104": {
       "name": "Chasca",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9687,11 +9698,11 @@
           "refinement": null
         },
         {
-          "id": "12510",
+          "id": "12516",
           "refinement": null
         },
         {
-          "id": "12516",
+          "id": "12515",
           "refinement": null
         }
       ],
@@ -10214,7 +10225,7 @@
     "10000111": {
       "name": "Varesa",
       "sources": 3,
-      "updated": "2026-10-13",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10364,7 +10375,7 @@
     "10000112": {
       "name": "Escoffier",
       "sources": 3,
-      "updated": "2026-10-13",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -10604,7 +10615,7 @@
     "10000114": {
       "name": "Skirk",
       "sources": 3,
-      "updated": "2026-10-13",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10644,11 +10655,11 @@
           "refinement": null
         },
         {
-          "id": "11409",
+          "id": "11522",
           "refinement": null
         },
         {
-          "id": "11416",
+          "id": "11504",
           "refinement": null
         }
       ],
@@ -10700,14 +10711,14 @@
             "10000114",
             "10000089",
             "10000112",
-            "10000063"
+            "10000107"
           ],
           "alternates": [
             [],
             [],
             [],
             [
-              "10000107"
+              "10000102"
             ]
           ]
         },
@@ -10717,13 +10728,14 @@
             "10000114",
             "10000089",
             "10000112",
-            "10000115"
+            "10000041"
           ],
           "alternates": [
             [],
             [],
             [],
             [
+              "10000063",
               "10000060"
             ]
           ]
@@ -10751,7 +10763,7 @@
     "10000115": {
       "name": "Dahlia",
       "sources": 3,
-      "updated": "2026-10-08",
+      "updated": "2026-11-03",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -11784,7 +11796,7 @@
     "10000126": {
       "name": "Zibai",
       "sources": 3,
-      "updated": "2026-10-05",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -11930,7 +11942,7 @@
     "10000127": {
       "name": "Illuga",
       "sources": 3,
-      "updated": "2026-10-12",
+      "updated": "2026-10-27",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -11961,7 +11973,15 @@
           "refinement": null
         },
         {
+          "id": "13435",
+          "refinement": null
+        },
+        {
           "id": "13509",
+          "refinement": null
+        },
+        {
+          "id": "13436",
           "refinement": null
         }
       ],
@@ -11998,18 +12018,8 @@
           "members": [
             "10000127",
             "10000126",
-            "10000125",
+            "10000060",
             "10000030"
-          ],
-          "alternates": [
-            [],
-            [],
-            [],
-            [
-              "10000094",
-              "10000055",
-              "10000103"
-            ]
           ]
         }
       ],
@@ -12320,7 +12330,7 @@
     "10000130": {
       "name": "Linnea",
       "sources": 3,
-      "updated": "2026-10-20",
+      "updated": "2026-10-23",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -12436,7 +12446,7 @@
     "10000131": {
       "name": "Nicole",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-26",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -12567,7 +12577,7 @@
     "10000132": {
       "name": "Prune",
       "sources": 3,
-      "updated": "2026-09-25",
+      "updated": "2026-10-27",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -12841,7 +12851,7 @@
     "10000140": {
       "name": "Vodyanitsa",
       "sources": 3,
-      "updated": "2026-10-13",
+      "updated": "2026-10-31",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -12864,11 +12874,11 @@
           "refinement": null
         },
         {
-          "id": "14505",
+          "id": "14406",
           "refinement": null
         },
         {
-          "id": "14406",
+          "id": "14505",
           "refinement": null
         },
         {
@@ -12972,15 +12982,23 @@
           "refinement": null
         },
         {
-          "id": "11517",
-          "refinement": null
-        },
-        {
           "id": "11436",
           "refinement": null
         },
         {
+          "id": "11517",
+          "refinement": null
+        },
+        {
           "id": "11435",
+          "refinement": null
+        },
+        {
+          "id": "11515",
+          "refinement": null
+        },
+        {
+          "id": "11512",
           "refinement": null
         }
       ],
@@ -13042,7 +13060,7 @@
     "10000148": {
       "name": "Alyosha",
       "sources": 3,
-      "updated": "2026-10-09",
+      "updated": "2026-11-04",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -13175,7 +13193,7 @@
     "10000150": {
       "name": "Odette",
       "sources": 3,
-      "updated": "2026-10-20",
+      "updated": "2026-10-28",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13211,7 +13229,7 @@
           "refinement": null
         },
         {
-          "id": "11505",
+          "id": "11522",
           "refinement": null
         },
         {
@@ -13400,7 +13418,7 @@
     "10000005-cryo": {
       "name": "Traveler (Cryo)",
       "sources": 2,
-      "updated": "2026-10-01",
+      "updated": "2026-11-04",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"

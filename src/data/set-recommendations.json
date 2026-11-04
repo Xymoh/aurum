@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-21T22:30:40.622Z",
+  "fetchedAt": "2026-11-04T19:12:15.802Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
@@ -3005,8 +3005,7 @@
           "DEF_PERCENT"
         ],
         "GOBLET": [
-          "GEO_DMG",
-          "DEF_PERCENT"
+          "GEO_DMG"
         ],
         "CIRCLET": [
           "CRIT_RATE",
@@ -4799,7 +4798,7 @@
         ],
         [
           {
-            "setId": "10007",
+            "setId": "15017",
             "pieces": 4
           }
         ]
