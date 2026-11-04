@@ -150,7 +150,10 @@ function syncSets(sets, table, problems) {
 
 async function main() {
   console.log(`Syncing Genshin tables with Project Amber${CHECK ? " (check only)" : ""}…`);
-  const [avatars, sets] = await Promise.all([amberAvatars(AMBER_BASE, "en"), amberList("reliquary")]);
+  const [avatars, sets] = await Promise.all([
+    amberAvatars(AMBER_BASE, "en"),
+    amberList("reliquary"),
+  ]);
   const characters = readJSON(CHARACTERS_FILE);
   const artifacts = readJSON(SETS_FILE);
   const problems = [];
