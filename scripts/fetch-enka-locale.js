@@ -26,6 +26,7 @@ import https from "node:https";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { amberAvatars } from "./amber-avatars.mjs";
 
 // ── Resolve paths ──────────────────────────────────────────────────
 const __filename = fileURLToPath(import.meta.url);
@@ -133,6 +134,12 @@ function buildNameMap(items) {
   return names;
 }
 
+/** Amber's avatar list plus any just-released character it has not listed yet, keyed by id. */
+async function amberNameItems(lang) {
+  const avatars = await amberAvatars(AMBER_URL, lang);
+  return Object.fromEntries(avatars.map((a) => [String(a.id), a]));
+}
+
 async function main() {
   console.log("[1/3] Fetching Enka loc.json...");
   const loc = await fetchJSON(LOC_URL);
@@ -183,7 +190,7 @@ async function main() {
   console.log("\n[3/3] Writing character name tables (Project Amber)...");
   // English drives the coverage check: every other language must resolve at
   // least MIN_COVERAGE of the same avatarIds, else it's treated as broken.
-  const englishNames = buildNameMap((await fetchJSON(`${AMBER_URL}/en/avatar`)).data.items);
+  const englishNames = buildNameMap(await amberNameItems("en"));
   const englishNameCount = Object.keys(englishNames).length;
   if (englishNameCount === 0) {
     console.error("  FATAL: English name map is empty. Existing output preserved.");
@@ -193,7 +200,7 @@ async function main() {
   for (const [appLang, amberKey] of Object.entries(AMBER_LANGUAGES)) {
     let names;
     try {
-      names = buildNameMap((await fetchJSON(`${AMBER_URL}/${amberKey}/avatar`)).data.items);
+      names = buildNameMap(await amberNameItems(amberKey));
     } catch (e) {
       console.warn(`  ! ${appLang}: Amber fetch failed (${e.message}) - skipped`);
       continue;

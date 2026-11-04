@@ -719,6 +719,18 @@
     "weapon": "Claymore",
     "icon": "UI_AvatarIcon_MarionetteNew"
   },
+  "10000136": {
+    "name": "Mitya",
+    "element": "Electro",
+    "weapon": "Catalyst",
+    "icon": "UI_AvatarIcon_Mitya"
+  },
+  "10000137": {
+    "name": "Valeriy",
+    "element": "Electro",
+    "weapon": "Sword",
+    "icon": "UI_AvatarIcon_Valeriy"
+  },
   "10000140": {
     "name": "Vodyanitsa",
     "element": "Hydro",

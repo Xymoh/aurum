@@ -37,10 +37,12 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { amberAvatars } from "./amber-avatars.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
-const AMBER = "https://gi.yatta.moe/api/v2/en";
+const AMBER_BASE = "https://gi.yatta.moe/api/v2";
+const AMBER = `${AMBER_BASE}/en`;
 const CHARACTERS_FILE = path.join(ROOT, "src", "data", "characters.json");
 const SETS_FILE = path.join(ROOT, "src", "data", "artifacts.json");
 const CHECK = process.argv.includes("--check");
@@ -148,7 +150,7 @@ function syncSets(sets, table, problems) {
 
 async function main() {
   console.log(`Syncing Genshin tables with Project Amber${CHECK ? " (check only)" : ""}…`);
-  const [avatars, sets] = await Promise.all([amberList("avatar"), amberList("reliquary")]);
+  const [avatars, sets] = await Promise.all([amberAvatars(AMBER_BASE, "en"), amberList("reliquary")]);
   const characters = readJSON(CHARACTERS_FILE);
   const artifacts = readJSON(SETS_FILE);
   const problems = [];
