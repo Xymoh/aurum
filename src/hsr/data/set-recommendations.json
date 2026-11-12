@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-04T19:12:15.827Z",
+  "fetchedAt": "2026-11-12T14:42:53.784Z",
   "characters": {
     "1001": {
       "name": "March 7th",
@@ -1132,14 +1132,14 @@
         ],
         [
           {
-            "setId": "109",
+            "setId": "124",
             "pieces": 4
           }
         ],
         [
           {
-            "setId": "115",
-            "pieces": 2
+            "setId": "120",
+            "pieces": 4
           }
         ]
       ],
@@ -1525,7 +1525,7 @@
         ],
         [
           {
-            "setId": "112",
+            "setId": "124",
             "pieces": 4
           }
         ],
@@ -1539,19 +1539,19 @@
       "ornamentSets": [
         [
           {
-            "setId": "309",
-            "pieces": 2
-          }
-        ],
-        [
-          {
             "setId": "324",
             "pieces": 2
           }
         ],
         [
           {
-            "setId": "311",
+            "setId": "309",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "306",
             "pieces": 2
           }
         ]
@@ -1848,13 +1848,13 @@
         ],
         [
           {
-            "setId": "307",
+            "setId": "330",
             "pieces": 2
           }
         ],
         [
           {
-            "setId": "320",
+            "setId": "307",
             "pieces": 2
           }
         ]
@@ -1982,6 +1982,12 @@
         [
           {
             "setId": "307",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "330",
             "pieces": 2
           }
         ]
@@ -2114,7 +2120,7 @@
         ],
         [
           {
-            "setId": "302",
+            "setId": "330",
             "pieces": 2
           }
         ]
@@ -2301,19 +2307,19 @@
       "relicSets": [
         [
           {
+            "setId": "110",
+            "pieces": 4
+          }
+        ],
+        [
+          {
             "setId": "117",
             "pieces": 4
           }
         ],
         [
           {
-            "setId": "122",
-            "pieces": 4
-          }
-        ],
-        [
-          {
-            "setId": "109",
+            "setId": "115",
             "pieces": 4
           }
         ]
@@ -2333,7 +2339,7 @@
         ],
         [
           {
-            "setId": "301",
+            "setId": "311",
             "pieces": 2
           }
         ]
@@ -2687,13 +2693,13 @@
         ],
         [
           {
-            "setId": "307",
+            "setId": "330",
             "pieces": 2
           }
         ],
         [
           {
-            "setId": "317",
+            "setId": "307",
             "pieces": 2
           }
         ]
@@ -3385,7 +3391,7 @@
         ],
         [
           {
-            "setId": "310",
+            "setId": "329",
             "pieces": 2
           }
         ]
@@ -3428,7 +3434,7 @@
         ],
         [
           {
-            "setId": "326",
+            "setId": "329",
             "pieces": 2
           }
         ]
@@ -3717,6 +3723,49 @@
         ]
       ]
     },
+    "1511": {
+      "name": "Aeon ★ Aha",
+      "relicSets": [
+        [
+          {
+            "setId": "133",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "129",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "130",
+            "pieces": 4
+          }
+        ]
+      ],
+      "ornamentSets": [
+        [
+          {
+            "setId": "329",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "308",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "325",
+            "pieces": 2
+          }
+        ]
+      ]
+    },
     "1512": {
       "name": "Robin • Summeretto",
       "relicSets": [
@@ -3998,7 +4047,7 @@
       "ornamentSets": [
         [
           {
-            "setId": "307",
+            "setId": "330",
             "pieces": 2
           }
         ],
@@ -4010,7 +4059,7 @@
         ],
         [
           {
-            "setId": "310",
+            "setId": "307",
             "pieces": 2
           }
         ]
@@ -4041,19 +4090,19 @@
       "ornamentSets": [
         [
           {
+            "setId": "330",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "316",
+            "pieces": 2
+          }
+        ],
+        [
+          {
             "setId": "307",
-            "pieces": 2
-          }
-        ],
-        [
-          {
-            "setId": "310",
-            "pieces": 2
-          }
-        ],
-        [
-          {
-            "setId": "302",
             "pieces": 2
           }
         ]

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-04T19:12:15.859Z",
+  "fetchedAt": "2026-11-12T14:42:53.795Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -1926,16 +1926,6 @@
             "pieces": 4
           },
           {
-            "setId": "31000",
-            "pieces": 2
-          }
-        ],
-        [
-          {
-            "setId": "33300",
-            "pieces": 4
-          },
-          {
             "setId": "31100",
             "pieces": 2
           }
@@ -1946,7 +1936,17 @@
             "pieces": 4
           },
           {
-            "setId": "33900",
+            "setId": "31000",
+            "pieces": 2
+          }
+        ],
+        [
+          {
+            "setId": "31000",
+            "pieces": 4
+          },
+          {
+            "setId": "31100",
             "pieces": 2
           }
         ]

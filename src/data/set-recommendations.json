@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-04T19:12:15.802Z",
+  "fetchedAt": "2026-11-12T14:42:53.770Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
@@ -4395,6 +4395,81 @@
         ]
       },
       "erTarget": 120
+    },
+    "10000136": {
+      "name": "Mitya",
+      "sets": [
+        [
+          {
+            "setId": "15026",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "15046",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "15017",
+            "pieces": 4
+          }
+        ]
+      ],
+      "mainStats": {
+        "SANDS": [
+          "ELEMENTAL_MASTERY"
+        ],
+        "GOBLET": [
+          "ELEMENTAL_MASTERY"
+        ],
+        "CIRCLET": [
+          "CRIT_RATE",
+          "CRIT_DMG"
+        ]
+      },
+      "erTarget": 130
+    },
+    "10000137": {
+      "name": "Valeriy",
+      "sets": [
+        [
+          {
+            "setId": "15044",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "15048",
+            "pieces": 4
+          }
+        ],
+        [
+          {
+            "setId": "15001",
+            "pieces": 2
+          },
+          {
+            "setId": "15019",
+            "pieces": 2
+          }
+        ]
+      ],
+      "mainStats": {
+        "SANDS": [
+          "ATK_PERCENT"
+        ],
+        "GOBLET": [
+          "ATK_PERCENT"
+        ],
+        "CIRCLET": [
+          "ATK_PERCENT"
+        ]
+      },
+      "erTarget": 160
     },
     "10000140": {
       "name": "Vodyanitsa",

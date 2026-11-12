@@ -209,6 +209,25 @@ function toGuideText(raw) {
   return out;
 }
 
+const SERIES_REF = /#\{series_ref_skill_desc:[^,}]*,(\d+),(\d+)\}/g;
+
+/**
+ * "#{series_ref_skill_desc:<format>,<skillId>,<level>}" is the game quoting
+ * another skill's description at a level (an Eidolon that upgrades a Path
+ * Ascension trace). Inlined with that skill's own figures, so the outer
+ * render sees plain text. An unknown skill keeps the token for checkText.
+ */
+function expandSeriesRefs(desc, skills) {
+  return String(desc ?? "").replace(SERIES_REF, (raw, id, level) => {
+    const skill = skills?.[id];
+    if (!skill?.desc) return raw;
+    const row = skill.params?.[Number(level) - 1] ?? [];
+    return resolvePlaceholders(skill.desc, (i, fmt, pct) =>
+      typeof row[i] === "number" ? formatFigure(row[i], fmt, pct) : null,
+    );
+  });
+}
+
 /** Skill or trace text at one level's params. */
 function renderAt(desc, params) {
   const row = params ?? [];
@@ -509,7 +528,12 @@ function buildKit(ch, tables) {
       gap(`${ch.id}: Eidolon ${rankId} missing from character_ranks`);
       return null;
     }
-    return { kind: `E${r.rank}`, name: r.name, text: renderAt(r.desc, []), iconUrl: icon(r.icon) };
+    return {
+      kind: `E${r.rank}`,
+      name: r.name,
+      text: renderAt(expandSeriesRefs(r.desc, tables.character_skills), []),
+      iconUrl: icon(r.icon),
+    };
   });
 
   return [
@@ -659,8 +683,9 @@ function checkText(where, s, problems) {
     problems.push(
       `${where}: unresolved placeholder: ${JSON.stringify(s.match(/.{0,40}#\d+\[.{0,20}/)?.[0])}`,
     );
-  if (/\{[A-Z_]+(#[^}]*)?\}/.test(s))
-    problems.push(`${where}: unfilled game token: ${s.match(/\{[A-Z_]+(#[^}]*)?\}/)[0]}`);
+  // Any brace token, matching the guide test: "#{series_ref_...}" is lowercase.
+  if (/\{[^}]*\}/.test(s))
+    problems.push(`${where}: unfilled game token: ${s.match(/\{[^}]*\}/)[0]}`);
   if (/[\u0001\u0002]/.test(s)) problems.push(`${where}: leftover highlight marker`);
   if ((s.match(/\*\*/g) ?? []).length % 2)
     problems.push(`${where}: unbalanced **: ${JSON.stringify(s.slice(0, 120))}`);

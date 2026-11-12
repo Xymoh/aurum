@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/fribbels/hsr-optimizer",
   "license": "MIT",
-  "commit": "90bc8401408b17dba0a6743d882eb096ee236816",
-  "fetchedAt": "2026-11-04T18:54:24.983Z",
+  "commit": "d5284341dac4300d887dee8eff5222d30f058878",
+  "fetchedAt": "2026-11-12T14:22:40.808Z",
   "characters": {
     "1001": {
       "name": "March 7th",
@@ -586,7 +586,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -829,7 +828,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -1628,7 +1626,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -1893,7 +1890,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -2388,9 +2384,8 @@
     "1308": {
       "name": "Acheron",
       "stats": {
-        "AttackDelta": 0.75,
-        "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
+        "AttackDelta": 1,
+        "AttackAddedRatio": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -2610,7 +2605,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -2765,7 +2759,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -3072,7 +3065,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -3248,7 +3240,6 @@
       "stats": {
         "HPDelta": 1,
         "HPAddedRatio": 1,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -3371,7 +3362,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -3726,7 +3716,6 @@
       "stats": {
         "AttackDelta": 0.75,
         "AttackAddedRatio": 0.75,
-        "SpeedDelta": 1,
         "CriticalChanceBase": 1,
         "CriticalDamageBase": 1
       },
@@ -3762,7 +3751,7 @@
       "variant": "base"
     },
     "1511": {
-      "name": "AeonAha",
+      "name": "Aeon ★ Aha",
       "stats": {
         "SpeedDelta": 1,
         "CriticalChanceBase": 1,
@@ -3798,6 +3787,7 @@
         ]
       ],
       "ornamentSets": [
+        "Punklorde Stage Zero",
         "God's Moment of Joy"
       ],
       "file": "src/lib/conditionals/character/1500/AeonAha.ts",
@@ -3877,6 +3867,86 @@
         "Punklorde Stage Zero"
       ],
       "file": "src/lib/conditionals/character/1500/AventurineWaveflair.ts",
+      "variant": "base"
+    },
+    "1514": {
+      "name": "Ellen",
+      "stats": {
+        "AttackDelta": 1,
+        "AttackAddedRatio": 1,
+        "SpeedDelta": 1,
+        "CriticalChanceBase": 1,
+        "CriticalDamageBase": 1
+      },
+      "parts": {
+        "BODY": [
+          "CriticalChanceBase",
+          "CriticalDamageBase",
+          "AttackAddedRatio"
+        ],
+        "FOOT": [
+          "AttackAddedRatio",
+          "SpeedDelta"
+        ],
+        "NECK": [
+          "AttackAddedRatio",
+          "IceAddedRatio"
+        ],
+        "OBJECT": [
+          "AttackAddedRatio",
+          "SPRatioBase"
+        ]
+      },
+      "relicSets": [
+        [
+          "The Edacious Heretic",
+          "The Edacious Heretic"
+        ]
+      ],
+      "ornamentSets": [
+        "Rutilant Arena"
+      ],
+      "file": "src/lib/conditionals/character/1500/Ellen.ts",
+      "variant": "base"
+    },
+    "1515": {
+      "name": "AstraYao",
+      "stats": {
+        "AttackDelta": 1,
+        "AttackAddedRatio": 1,
+        "SpeedDelta": 1,
+        "CriticalChanceBase": 1,
+        "CriticalDamageBase": 1
+      },
+      "parts": {
+        "BODY": [
+          "AttackAddedRatio",
+          "CriticalChanceBase",
+          "CriticalDamageBase"
+        ],
+        "FOOT": [
+          "AttackAddedRatio",
+          "SpeedDelta"
+        ],
+        "NECK": [
+          "AttackAddedRatio",
+          "QuantumAddedRatio"
+        ],
+        "OBJECT": [
+          "AttackAddedRatio",
+          "SPRatioBase"
+        ]
+      },
+      "relicSets": [
+        [
+          "The Edacious Heretic",
+          "The Edacious Heretic"
+        ]
+      ],
+      "ornamentSets": [
+        "Rutilant Arena"
+      ],
+      "file": "src/lib/conditionals/character/1500/AstraYao.ts",
       "variant": "base"
     },
     "8001": {
@@ -4012,6 +4082,10 @@
       },
       "relicSets": [
         [
+          "Hero of Triumphant Song",
+          "Hero of Triumphant Song"
+        ],
+        [
           "World-Remaking Deliverer",
           "World-Remaking Deliverer"
         ]
@@ -4028,21 +4102,40 @@
         "AttackDelta": 0.25,
         "AttackAddedRatio": 0.25,
         "SpeedDelta": 1,
-        "CriticalChanceBase": 0.25,
-        "CriticalDamageBase": 0.25
+        "CriticalChanceBase": 1,
+        "CriticalDamageBase": 1
       },
       "parts": {
-        "BODY": [],
-        "FOOT": [
-          "SpeedDelta"
+        "BODY": [
+          "CriticalChanceBase",
+          "CriticalDamageBase"
         ],
-        "NECK": [],
+        "FOOT": [
+          "SpeedDelta",
+          "AttackAddedRatio"
+        ],
+        "NECK": [
+          "ThunderAddedRatio",
+          "AttackAddedRatio"
+        ],
         "OBJECT": [
+          "AttackAddedRatio",
           "SPRatioBase"
         ]
       },
-      "relicSets": [],
-      "ornamentSets": [],
+      "relicSets": [
+        [
+          "Ever-Glorious Magical Girl",
+          "Ever-Glorious Magical Girl"
+        ],
+        [
+          "Diviner of Distant Reach",
+          "Diviner of Distant Reach"
+        ]
+      ],
+      "ornamentSets": [
+        "Punklorde Stage Zero"
+      ],
       "file": "src/lib/conditionals/character/8000/TrailblazerElation.ts",
       "variant": "base"
     }
