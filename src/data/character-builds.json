@@ -4132,6 +4132,74 @@
     "recommended_sets": [],
     "er_threshold": 150
   },
+  "10000140": {
+    "name": "Vodyanitsa",
+    "substat_weights": {
+      "CRIT_RATE": 0.2,
+      "CRIT_DMG": 0.2,
+      "ATK_PERCENT": 0,
+      "HP_PERCENT": 1,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 0,
+      "ENERGY_RECHARGE": 0,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0,
+      "FLAT_HP": 0.3,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "HP_PERCENT"
+      ],
+      "GOBLET": [
+        "HP_PERCENT"
+      ],
+      "CIRCLET": [
+        "HP_PERCENT"
+      ]
+    },
+    "recommended_sets": [
+      "15017"
+    ],
+    "er_threshold": null
+  },
+  "10000143": {
+    "name": "Vesna",
+    "substat_weights": {
+      "CRIT_RATE": 1,
+      "CRIT_DMG": 1,
+      "ATK_PERCENT": 0.75,
+      "HP_PERCENT": 0,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 0.4,
+      "ENERGY_RECHARGE": 0.2,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0.3,
+      "FLAT_HP": 0,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "ATK_PERCENT"
+      ],
+      "GOBLET": [
+        "ATK_PERCENT"
+      ],
+      "CIRCLET": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    "recommended_sets": [
+      "15047",
+      "15026"
+    ],
+    "er_threshold": null
+  },
   "10000148": {
     "name": "Alyosha",
     "substat_weights": {

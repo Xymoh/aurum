@@ -168,7 +168,8 @@ function snapshot() {
       ...travelerFiles,
     },
     giUnweighted: Object.values(go)
-      .filter((c) => !c.substat_weights)
+      // No avatar id means GO lists them before release: no showcase can hold them yet.
+      .filter((c) => !c.substat_weights && c.avatar_id)
       .map((c) => c.display_name),
     hsr: new Set(Object.keys(hsr)),
     hsrNames: Object.fromEntries(Object.entries(hsr).map(([id, c]) => [id, c.name])),
