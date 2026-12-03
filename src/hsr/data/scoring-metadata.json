@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/fribbels/hsr-optimizer",
   "license": "MIT",
-  "commit": "d5284341dac4300d887dee8eff5222d30f058878",
-  "fetchedAt": "2026-11-12T14:22:40.808Z",
+  "commit": "2924a8874f47884b1035a7ca37ee5cb1f83f8217",
+  "fetchedAt": "2026-12-03T14:55:26.342Z",
   "characters": {
     "1001": {
       "name": "March 7th",
@@ -1438,6 +1438,7 @@
         "BODY": [
           "CriticalChanceBase",
           "CriticalDamageBase",
+          "AttackAddedRatio",
           "StatusProbabilityBase"
         ],
         "FOOT": [
@@ -1644,7 +1645,8 @@
           "ImaginaryAddedRatio"
         ],
         "OBJECT": [
-          "AttackAddedRatio"
+          "AttackAddedRatio",
+          "SPRatioBase"
         ]
       },
       "relicSets": [
@@ -2412,6 +2414,10 @@
         [
           "Pioneer Diver of Dead Waters",
           "Pioneer Diver of Dead Waters"
+        ],
+        [
+          "The Ashblazing Grand Duke",
+          "The Ashblazing Grand Duke"
         ]
       ],
       "ornamentSets": [
