@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:04:09.813Z",
+  "fetchedAt": "2026-12-03T15:36:05.244Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -204,8 +204,8 @@
     },
     "1031": {
       "name": "Nicole",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -218,7 +218,7 @@
           "refinement": 1
         },
         {
-          "id": "13115",
+          "id": "14002",
           "refinement": 5
         },
         {
@@ -230,8 +230,12 @@
           "refinement": 5
         },
         {
-          "id": "14002",
+          "id": "13115",
           "refinement": 5
+        },
+        {
+          "id": "12006",
+          "refinement": null
         }
       ],
       "teams": [
@@ -241,6 +245,14 @@
             "1091",
             "1031",
             "1311"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1031",
+            "1011",
+            "1081"
           ]
         },
         {
@@ -256,14 +268,6 @@
           "members": [
             "1611",
             "1361",
-            "1031"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1091",
-            "1511",
             "1031"
           ]
         }
@@ -500,8 +504,8 @@
     },
     "1061": {
       "name": "Corin",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -510,11 +514,15 @@
           "refinement": 1
         },
         {
-          "id": "14132",
-          "refinement": 1
+          "id": "13106",
+          "refinement": 5
         },
         {
           "id": "14102",
+          "refinement": 1
+        },
+        {
+          "id": "14132",
           "refinement": 1
         },
         {
@@ -522,12 +530,16 @@
           "refinement": 1
         },
         {
-          "id": "13106",
-          "refinement": 5
+          "id": "14001",
+          "refinement": null
         },
         {
           "id": "13004",
           "refinement": 5
+        },
+        {
+          "id": "12003",
+          "refinement": null
         }
       ],
       "teams": [
@@ -544,6 +556,14 @@
           "members": [
             "1061",
             "1481",
+            "1071"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1061",
+            "1481",
             "1311"
           ]
         },
@@ -553,14 +573,6 @@
             "1061",
             "1571",
             "1491"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1061",
-            "1481",
-            "1621"
           ]
         }
       ],
@@ -600,8 +612,8 @@
     },
     "1071": {
       "name": "Caesar",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -620,6 +632,10 @@
         {
           "id": "13127",
           "refinement": 5
+        },
+        {
+          "id": "13016",
+          "refinement": null
         }
       ],
       "teams": [
@@ -629,6 +645,14 @@
             "1431",
             "1071",
             "1341"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1071",
+            "1081",
+            "1031"
           ]
         },
         {
@@ -646,23 +670,15 @@
             "1481",
             "1071"
           ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1551",
-            "1571",
-            "1071"
-          ]
         }
       ],
       "synergies": [
         "1381",
         "1061",
+        "1151",
         "1081",
-        "1311",
-        "1361",
-        "1031"
+        "1041",
+        "1311"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -1314,13 +1330,17 @@
     },
     "1141": {
       "name": "Lycaon",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Support",
       "weapons": [
         {
           "id": "14116",
+          "refinement": 1
+        },
+        {
+          "id": "14114",
           "refinement": 1
         },
         {
@@ -1336,8 +1356,8 @@
           "refinement": 1
         },
         {
-          "id": "14114",
-          "refinement": 1
+          "id": "14125",
+          "refinement": null
         }
       ],
       "teams": [
@@ -1352,9 +1372,9 @@
         {
           "name": null,
           "members": [
-            "1591",
             "1141",
-            "1211"
+            "1061",
+            "1131"
           ]
         },
         {
@@ -1362,7 +1382,7 @@
           "members": [
             "1591",
             "1141",
-            "1311"
+            "1211"
           ]
         },
         {
@@ -3247,8 +3267,8 @@
     },
     "1341": {
       "name": "Zhao",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3257,12 +3277,16 @@
           "refinement": 1
         },
         {
+          "id": "13007",
+          "refinement": 5
+        },
+        {
           "id": "14107",
           "refinement": 1
         },
         {
-          "id": "13007",
-          "refinement": 5
+          "id": "13010",
+          "refinement": null
         }
       ],
       "teams": [
@@ -3285,27 +3309,27 @@
         {
           "name": null,
           "members": [
-            "1431",
-            "1311",
-            "1341"
+            "1341",
+            "1081",
+            "1011"
           ]
         },
         {
           "name": null,
           "members": [
             "1431",
-            "1361",
+            "1311",
             "1341"
           ]
         }
       ],
       "synergies": [
         "1431",
+        "1461",
         "1021",
         "1191",
-        "1461",
-        "1221",
-        "1401"
+        "1491",
+        "1391"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -3335,17 +3359,25 @@
     },
     "1351": {
       "name": "Pulchra",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Support",
       "weapons": [
+        {
+          "id": "13135",
+          "refinement": 5
+        },
         {
           "id": "14116",
           "refinement": 1
         },
         {
-          "id": "13135",
+          "id": "14110",
+          "refinement": 1
+        },
+        {
+          "id": "14003",
           "refinement": 5
         },
         {
@@ -3353,19 +3385,11 @@
           "refinement": 5
         },
         {
-          "id": "14110",
-          "refinement": 1
-        },
-        {
           "id": "13006",
           "refinement": 5
         },
         {
           "id": "12008",
-          "refinement": 5
-        },
-        {
-          "id": "14003",
           "refinement": 5
         }
       ],
@@ -3376,6 +3400,14 @@
             "1371",
             "1351",
             "1451"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1351",
+            "1031",
+            "1061"
           ]
         },
         {
@@ -3393,23 +3425,15 @@
             "1351",
             "1491"
           ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1381",
-            "1351",
-            "1361"
-          ]
         }
       ],
       "synergies": [
         "1441",
         "1381",
         "1371",
-        "1021",
-        "1041",
-        "1061"
+        "1421",
+        "1311",
+        "1021"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -3655,8 +3679,8 @@
     },
     "1381": {
       "name": "Soldier 0 - Anby",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -3669,16 +3693,28 @@
           "refinement": 1
         },
         {
-          "id": "14132",
-          "refinement": 1
-        },
-        {
           "id": "13015",
           "refinement": 5
         },
         {
+          "id": "14132",
+          "refinement": 1
+        },
+        {
+          "id": "14120",
+          "refinement": null
+        },
+        {
           "id": "13004",
           "refinement": 5
+        },
+        {
+          "id": "14001",
+          "refinement": null
+        },
+        {
+          "id": "13111",
+          "refinement": null
         }
       ],
       "teams": [
@@ -3688,6 +3724,14 @@
             "1381",
             "1301",
             "1361"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1381",
+            "1011",
+            "1031"
           ]
         },
         {
@@ -3705,23 +3749,15 @@
             "1381",
             "1361"
           ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1461",
-            "1381",
-            "1311"
-          ]
         }
       ],
       "synergies": [
         "1361",
-        "1391",
         "1351",
+        "1391",
+        "1481",
         "1461",
-        "1301",
-        "1311"
+        "1571"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -3943,8 +3979,8 @@
     },
     "1411": {
       "name": "Yuzuha",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-12-02",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3953,11 +3989,11 @@
           "refinement": 5
         },
         {
-          "id": "14149",
+          "id": "14141",
           "refinement": 1
         },
         {
-          "id": "14141",
+          "id": "14149",
           "refinement": 1
         },
         {
@@ -3967,6 +4003,14 @@
         {
           "id": "14002",
           "refinement": 5
+        },
+        {
+          "id": "13113",
+          "refinement": null
+        },
+        {
+          "id": "12005",
+          "refinement": null
         }
       ],
       "teams": [
@@ -3974,7 +4018,7 @@
           "name": null,
           "members": [
             "1091",
-            "1511",
+            "1331",
             "1411"
           ]
         },
@@ -3982,7 +4026,7 @@
           "name": null,
           "members": [
             "1091",
-            "1331",
+            "1511",
             "1411"
           ]
         },
@@ -3997,19 +4041,19 @@
         {
           "name": null,
           "members": [
-            "1641",
-            "1561",
-            "1411"
+            "1411",
+            "1091",
+            "1401"
           ]
         }
       ],
       "synergies": [
         "1561",
         "1511",
+        "1641",
         "1261",
         "1281",
-        "1541",
-        "1091"
+        "1541"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -5107,8 +5151,8 @@
     },
     "1531": {
       "name": "Starlight - Billy",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5117,11 +5161,19 @@
           "refinement": 1
         },
         {
+          "id": "13019",
+          "refinement": 5
+        },
+        {
           "id": "14137",
           "refinement": 1
         },
         {
-          "id": "13019",
+          "id": "13014",
+          "refinement": 5
+        },
+        {
+          "id": "13012",
           "refinement": 5
         },
         {
@@ -5131,14 +5183,6 @@
         {
           "id": "13144",
           "refinement": 5
-        },
-        {
-          "id": "13012",
-          "refinement": 5
-        },
-        {
-          "id": "13014",
-          "refinement": 5
         }
       ],
       "teams": [
@@ -5146,7 +5190,7 @@
           "name": null,
           "members": [
             "1531",
-            "1481",
+            "1571",
             "1451"
           ]
         },
@@ -5154,7 +5198,7 @@
           "name": null,
           "members": [
             "1531",
-            "1571",
+            "1481",
             "1451"
           ]
         },
@@ -5170,18 +5214,18 @@
           "name": null,
           "members": [
             "1531",
-            "1101",
-            "1451"
+            "1011",
+            "1031"
           ]
         }
       ],
       "synergies": [
         "1481",
-        "1451",
         "1391",
-        "1361",
-        "1251",
-        "1421"
+        "1451",
+        "1421",
+        "1311",
+        "1361"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -5311,8 +5355,8 @@
     },
     "1551": {
       "name": "Pyrois",
-      "sources": 1,
-      "updated": "2026-11-11",
+      "sources": 2,
+      "updated": "2026-11-27",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5323,6 +5367,22 @@
         {
           "id": "14146",
           "refinement": 1
+        },
+        {
+          "id": "14124",
+          "refinement": null
+        },
+        {
+          "id": "14132",
+          "refinement": null
+        },
+        {
+          "id": "13015",
+          "refinement": null
+        },
+        {
+          "id": "14001",
+          "refinement": null
         }
       ],
       "teams": [
@@ -5338,16 +5398,8 @@
           "name": null,
           "members": [
             "1551",
-            "1481",
-            "1311"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1551",
-            "1621",
-            "1311"
+            "1031",
+            "1011"
           ]
         },
         {
@@ -5357,15 +5409,23 @@
             "1571",
             "1491"
           ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1551",
+            "1481",
+            "1311"
+          ]
         }
       ],
       "synergies": [
         "1491",
+        "1391",
         "1031",
         "1481",
-        "1391",
-        "1511",
-        "1311"
+        "1251",
+        "1301"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -5798,8 +5858,7 @@
       "tracePriority": null
     },
     "1601": {
-      "name": "Sunbringer",
-      "sources": 1,
+      "sources": 2,
       "updated": "2026-12-03",
       "mainStats": null,
       "role": "Armorer",
@@ -6209,9 +6268,58 @@
       "skillPriority": "Basic Attack > Chain Attack > Assist > Special Attack > Dodge",
       "tracePriority": null
     },
-    "1661": {
-      "name": "Robin",
+    "1651": {
+      "name": "Kafka",
       "sources": 1,
+      "updated": "2026-12-02",
+      "mainStats": null,
+      "role": "Anomaly",
+      "weapons": [
+        {
+          "id": "14165",
+          "refinement": null
+        },
+        {
+          "id": "14122",
+          "refinement": null
+        },
+        {
+          "id": "14118",
+          "refinement": null
+        },
+        {
+          "id": "13009",
+          "refinement": null
+        },
+        {
+          "id": "13008",
+          "refinement": null
+        }
+      ],
+      "teams": [
+        {
+          "name": null,
+          "members": [
+            "1651",
+            "1331",
+            "1411"
+          ]
+        }
+      ],
+      "synergies": [
+        "1641",
+        "1221",
+        "1511",
+        "1311",
+        "1211"
+      ],
+      "substatLine": null,
+      "endgameStats": [],
+      "skillPriority": "Core Skill = Special Attack > Basic Attack = Chain Attack > Assist > Dodge",
+      "tracePriority": null
+    },
+    "1661": {
+      "sources": 2,
       "updated": "2026-12-03",
       "mainStats": null,
       "role": "Defense",
