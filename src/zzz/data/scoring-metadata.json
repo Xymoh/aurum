@@ -1,6 +1,6 @@
 {
   "method": "Consensus of community guides' substat priorities on a 1 / 0.75 / 0.5 / 0.25 scale; see scripts/consensus.mjs",
-  "fetchedAt": "2026-12-14T22:35:47.216Z",
+  "fetchedAt": "2026-12-14T22:39:55.246Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -1535,9 +1535,9 @@
       "name": "Robin",
       "stats": {
         "11102": 1,
-        "11103": 0.5,
+        "11103": 0.75,
         "20103": 0.5,
-        "21103": 0.25
+        "21103": 0.5
       },
       "parts": {
         "4": [
@@ -1555,7 +1555,7 @@
         "11102": 26000,
         "11103": 26000
       },
-      "priority": "HP% > HP = CRIT Rate > CRIT DMG"
+      "priority": "HP% > HP > CRIT Rate = CRIT DMG"
     }
   }
 }

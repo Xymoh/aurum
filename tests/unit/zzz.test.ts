@@ -439,3 +439,12 @@ describe("hand corrections over the guide consensus", () => {
     expect(meta.priority).toContain("DEF% > CRIT DMG");
   });
 });
+
+describe("Robin follows Prydwen's substat order", () => {
+  it("ranks HP% > flat HP > CRIT Rate = CRIT DMG", () => {
+    const { stats } = getScoringMeta(1661);
+    expect(weightOf(stats, 11102)).toBeGreaterThan(weightOf(stats, 11103));
+    expect(weightOf(stats, 11103)).toBeGreaterThan(weightOf(stats, 20103));
+    expect(weightOf(stats, 20103)).toBe(weightOf(stats, 21103));
+  });
+});

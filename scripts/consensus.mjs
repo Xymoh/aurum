@@ -346,9 +346,12 @@ const ZZZ_LABELS = {
  * CRIT DMG roll (4.8%) is 1.68% CRIT Rate: 0.7 of a CRIT Rate roll.
  * Sunbringer converts CRIT DMG the same way, but Prydwen ranks DEF% above
  * it (CRIT Rate > DEF% > CRIT DMG), so it sits on that order's third tier.
+ * Robin follows Prydwen's HP% > HP > CRIT Rate = CRIT DMG: Game8 names only
+ * HP% and CRIT Rate, and the average dropped flat HP and CRIT DMG too low.
  */
 export const ZZZ_KIT_WEIGHTS = {
   1601: { 21103: 0.5 },
+  1661: { 11103: 0.75, 20103: 0.5, 21103: 0.5 },
   1611: { 21103: 0.7 },
 };
 
