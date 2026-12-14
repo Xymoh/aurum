@@ -40,6 +40,7 @@ import { readSources, SOURCE_WEIGHTS } from "./sources.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (rel) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), "utf8"));
+const AGENT_NAMES = read("src/zzz/data/agents.json");
 const write = (rel, data) =>
   fs.writeFileSync(path.join(ROOT, rel), JSON.stringify(data, null, 2) + "\n");
 
@@ -343,8 +344,11 @@ const ZZZ_LABELS = {
  * Weights a kit fixes, laid over the vote. Claret's crits use Laceration DMG
  * instead of CRIT DMG, and each 1% CRIT DMG becomes 0.35% CRIT Rate, so a
  * CRIT DMG roll (4.8%) is 1.68% CRIT Rate: 0.7 of a CRIT Rate roll.
+ * Sunbringer converts CRIT DMG the same way, but Prydwen ranks DEF% above
+ * it (CRIT Rate > DEF% > CRIT DMG), so it sits on that order's third tier.
  */
 export const ZZZ_KIT_WEIGHTS = {
+  1601: { 21103: 0.5 },
   1611: { 21103: 0.7 },
 };
 
@@ -382,7 +386,8 @@ function zzz(sources) {
         e.thresholds && Object.keys(e.thresholds).length ? e.thresholds : null,
       );
       scoring[id] = {
-        name: picks[id].name,
+        // A site that lists an agent without a name must not leave the entry nameless.
+        name: picks[id].name ?? scoring[id]?.name ?? AGENT_NAMES[id]?.name ?? null,
         stats,
         parts: Object.fromEntries(
           Object.entries(parts).map(([slot, ids]) => [slot, ids.map(Number)]),

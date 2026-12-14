@@ -430,3 +430,12 @@ describe("engine corrections checked against Enka's tables", () => {
     }
   });
 });
+
+describe("hand corrections over the guide consensus", () => {
+  it("weights Sunbringer's CRIT DMG between DEF% and flat DEF, as Prydwen ranks it", () => {
+    const meta = getScoringMeta(1601);
+    expect(weightOf(meta.stats, 21103)).toBe(0.5);
+    expect(weightOf(meta.stats, 13102)).toBeGreaterThan(0.5);
+    expect(meta.priority).toContain("DEF% > CRIT DMG");
+  });
+});

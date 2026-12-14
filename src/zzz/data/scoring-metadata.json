@@ -1,6 +1,6 @@
 {
   "method": "Consensus of community guides' substat priorities on a 1 / 0.75 / 0.5 / 0.25 scale; see scripts/consensus.mjs",
-  "fetchedAt": "2026-12-03T15:36:05.244Z",
+  "fetchedAt": "2026-12-14T22:35:47.216Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -1396,11 +1396,12 @@
       "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
     },
     "1601": {
+      "name": "Sunbringer",
       "stats": {
         "13102": 0.75,
         "13103": 0.25,
         "20103": 1,
-        "21103": 0.25,
+        "21103": 0.5,
         "23203": 0.25
       },
       "parts": {
@@ -1414,7 +1415,7 @@
           13102
         ]
       },
-      "priority": "CRIT Rate > DEF% > DEF = CRIT DMG = PEN"
+      "priority": "CRIT Rate > DEF% > CRIT DMG > DEF = PEN"
     },
     "1611": {
       "name": "Claret",
@@ -1531,6 +1532,7 @@
       "priority": "Anomaly Proficiency > ATK% > PEN"
     },
     "1661": {
+      "name": "Robin",
       "stats": {
         "11102": 1,
         "11103": 0.5,
