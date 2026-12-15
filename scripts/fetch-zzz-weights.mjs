@@ -80,17 +80,23 @@ function statId(text) {
   return null;
 }
 
+const FLAT_TO_PERCENT = { 11103: 11102, 12103: 12102, 13103: 13102 };
+
 /** "A (Until 80%) >= B = C > D" -> tiers of PropertyIds plus any thresholds. */
 function parsePriority(text) {
   const thresholds = {};
   const unknown = [];
+  // "ATK/Flat ATK" spells out the flat one, so the bare name means ATK%.
+  const namesFlat = /\bflat\b/i.test(text);
   const tiers = text
     .split(/\s*(?:>=|≥|>|→)\s*/)
     .map((tier) =>
       tier
         .split(/\s*(?:=|≈|\/)\s*/)
         .map((tok) => {
-          const id = statId(tok);
+          const named = statId(tok);
+          const id =
+            namesFlat && !/\bflat\b/i.test(tok) ? (FLAT_TO_PERCENT[named] ?? named) : named;
           if (!id) {
             if (tok.trim()) unknown.push(tok.trim());
             return null;

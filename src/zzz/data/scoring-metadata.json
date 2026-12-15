@@ -1,6 +1,6 @@
 {
   "method": "Consensus of community guides' substat priorities on a 1 / 0.75 / 0.5 / 0.25 scale; see scripts/consensus.mjs",
-  "fetchedAt": "2026-12-14T22:39:55.246Z",
+  "fetchedAt": "2026-12-15T08:20:37.186Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -9,7 +9,7 @@
         "12103": 0.5,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -23,13 +23,13 @@
           12202
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK > PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
     },
     "1021": {
       "name": "Nekomata",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 0.75,
         "23203": 0.5
@@ -49,14 +49,14 @@
       "thresholds": {
         "20103": 100
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
     },
     "1031": {
       "name": "Nicole",
       "stats": {
-        "12102": 0.5,
-        "12103": 0.5,
-        "23203": 0.5,
+        "12102": 1,
+        "12103": 0.75,
+        "23203": 0.75,
         "31203": 1
       },
       "parts": {
@@ -71,7 +71,7 @@
           30502
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% = ATK = PEN"
+      "priority": "ATK% = Anomaly Proficiency > ATK = PEN"
     },
     "1041": {
       "name": "Soldier 11",
@@ -81,7 +81,7 @@
         "20103": 1,
         "21103": 1,
         "23203": 0.25,
-        "31203": 0.25
+        "31203": 0.5
       },
       "parts": {
         "4": [
@@ -97,13 +97,13 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN = Anomaly Proficiency"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > Anomaly Proficiency > ATK = PEN"
     },
     "1051": {
       "name": "Yidhari",
       "stats": {
         "11102": 0.75,
-        "11103": 0.25,
+        "11103": 0.5,
         "12102": 0.5,
         "20103": 1,
         "21103": 1
@@ -121,16 +121,16 @@
           11102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > HP% > ATK% > HP"
+      "priority": "CRIT Rate = CRIT DMG > HP% > HP = ATK%"
     },
     "1061": {
       "name": "Corin",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -151,7 +151,7 @@
       "name": "Caesar",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
         "23203": 0.5
@@ -168,16 +168,16 @@
           12202
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
     },
     "1081": {
       "name": "Billy",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -199,11 +199,11 @@
       "name": "Miyabi",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 0.75,
         "23203": 0.5,
-        "31203": 0.25
+        "31203": 0.5
       },
       "parts": {
         "4": [
@@ -219,12 +219,12 @@
       "thresholds": {
         "20103": 80
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK = Anomaly Proficiency"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN = Anomaly Proficiency"
     },
     "1101": {
       "name": "Koleda",
       "stats": {
-        "12102": 0.25,
+        "12102": 0.5,
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75,
@@ -241,13 +241,13 @@
           12202
         ]
       },
-      "priority": "CRIT Rate > CRIT DMG > ATK% = ATK = PEN"
+      "priority": "CRIT Rate > CRIT DMG > ATK% > ATK = PEN"
     },
     "1111": {
       "name": "Anton",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
         "23203": 0.5
@@ -264,17 +264,17 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
     },
     "1121": {
       "name": "Ben",
       "stats": {
-        "12102": 0.5,
-        "12103": 0.25,
+        "12102": 0.75,
+        "12103": 0.5,
         "13102": 0.5,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -292,16 +292,16 @@
           30502
         ]
       },
-      "priority": "CRIT Rate > CRIT DMG > ATK% = DEF% > ATK = PEN"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = DEF% = PEN"
     },
     "1131": {
       "name": "Soukaku",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 0.75,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.5
+        "23203": 0.75
       },
       "parts": {
         "4": [
@@ -315,16 +315,16 @@
           12102
         ]
       },
-      "priority": "ATK% = CRIT Rate > CRIT DMG > ATK = PEN"
+      "priority": "ATK% = CRIT Rate > ATK = CRIT DMG = PEN"
     },
     "1141": {
       "name": "Lycaon",
       "stats": {
-        "12102": 0.5,
-        "12103": 0.25,
+        "12102": 0.75,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -344,10 +344,10 @@
       "name": "Lucy",
       "stats": {
         "12102": 0.75,
-        "12103": 0.5,
+        "12103": 0.75,
         "20103": 1,
         "21103": 1,
-        "23203": 0.5
+        "23203": 0.75
       },
       "parts": {
         "4": [
@@ -362,7 +362,7 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% = ATK = PEN"
     },
     "1161": {
       "name": "Lighter",
@@ -489,8 +489,8 @@
       "stats": {
         "12102": 0.75,
         "12103": 0.25,
-        "20103": 0.5,
-        "21103": 0.5,
+        "20103": 1,
+        "21103": 0.75,
         "23203": 0.5,
         "31203": 1
       },
@@ -507,13 +507,13 @@
           31402
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% > CRIT Rate = CRIT DMG = PEN > ATK"
+      "priority": "CRIT Rate = Anomaly Proficiency > ATK% = CRIT DMG > PEN > ATK"
     },
     "1221": {
       "name": "Yanagi",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "23203": 0.5,
         "31203": 1
       },
@@ -530,13 +530,13 @@
           12102
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% > PEN > ATK"
+      "priority": "Anomaly Proficiency > ATK% > ATK = PEN"
     },
     "1241": {
       "name": "Zhu Yuan",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
         "23203": 0.5
@@ -554,7 +554,7 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
     },
     "1251": {
       "name": "Qingyi",
@@ -605,7 +605,7 @@
       "name": "Seth",
       "stats": {
         "12102": 1,
-        "12103": 0.25,
+        "12103": 0.5,
         "23203": 0.25,
         "31203": 0.75
       },
@@ -620,13 +620,13 @@
           30502
         ]
       },
-      "priority": "ATK% > Anomaly Proficiency > ATK = PEN"
+      "priority": "ATK% > Anomaly Proficiency > ATK > PEN"
     },
     "1281": {
       "name": "Piper",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "23203": 0.5,
         "31203": 1
       },
@@ -642,7 +642,7 @@
           31402
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% > PEN > ATK"
+      "priority": "Anomaly Proficiency > ATK% > ATK = PEN"
     },
     "1291": {
       "name": "Hugo",
@@ -674,7 +674,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -690,17 +690,17 @@
           30502
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
     },
     "1311": {
       "name": "Astra Yao",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 0.75,
         "20103": 0.25,
         "21103": 0.25,
         "23203": 0.25,
-        "31203": 0.25
+        "31203": 0.5
       },
       "parts": {
         "4": [
@@ -714,7 +714,7 @@
           12102
         ]
       },
-      "priority": "ATK% > ATK > CRIT Rate = CRIT DMG = PEN = Anomaly Proficiency"
+      "priority": "ATK% > ATK > Anomaly Proficiency > CRIT Rate = CRIT DMG = PEN"
     },
     "1321": {
       "name": "Evelyn",
@@ -771,7 +771,7 @@
       "stats": {
         "11102": 1,
         "11103": 0.75,
-        "20103": 0.25,
+        "20103": 0.5,
         "21103": 0.5
       },
       "parts": {
@@ -790,7 +790,7 @@
         "11102": 27000,
         "11103": 27000
       },
-      "priority": "HP% > HP > CRIT DMG > CRIT Rate"
+      "priority": "HP% > HP > CRIT Rate = CRIT DMG"
     },
     "1351": {
       "name": "Pulchra",
@@ -799,8 +799,8 @@
         "12103": 0.25,
         "20103": 0.25,
         "21103": 0.5,
-        "23203": 0.25,
-        "31203": 0.5
+        "23203": 0.5,
+        "31203": 1
       },
       "parts": {
         "4": [
@@ -815,7 +815,7 @@
           12202
         ]
       },
-      "priority": "ATK% > CRIT DMG = Anomaly Proficiency > ATK = CRIT Rate = PEN"
+      "priority": "Anomaly Proficiency > ATK% > CRIT DMG = PEN > ATK = CRIT Rate"
     },
     "1361": {
       "name": "Trigger",
@@ -866,7 +866,7 @@
       "name": "Soldier 0 - Anby",
       "stats": {
         "12102": 0.75,
-        "12103": 0.25,
+        "12103": 0.5,
         "20103": 1,
         "21103": 1,
         "23203": 0.5
@@ -882,15 +882,15 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
     },
     "1391": {
       "name": "Ju Fufu",
       "stats": {
-        "12102": 0.5,
-        "12103": 0.5,
+        "12102": 0.75,
+        "12103": 0.75,
         "20103": 1,
-        "21103": 0.25,
+        "21103": 0.5,
         "23203": 0.25
       },
       "parts": {
@@ -908,7 +908,7 @@
       "thresholds": {
         "20103": 50
       },
-      "priority": "CRIT Rate > ATK% = ATK > CRIT DMG = PEN"
+      "priority": "CRIT Rate > ATK% = ATK > CRIT DMG > PEN"
     },
     "1401": {
       "name": "Alice",
@@ -936,7 +936,7 @@
       "name": "Yuzuha",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 0.75,
         "23203": 0.25,
         "31203": 0.5
       },
@@ -954,16 +954,16 @@
       "thresholds": {
         "12103": 3000
       },
-      "priority": "ATK% > ATK = Anomaly Proficiency > PEN"
+      "priority": "ATK% > ATK > Anomaly Proficiency > PEN"
     },
     "1421": {
       "name": "Pan Yinhu",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 1,
         "20103": 0.75,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -983,7 +983,7 @@
       "thresholds": {
         "12103": 3000
       },
-      "priority": "ATK% > CRIT Rate = CRIT DMG > ATK > PEN"
+      "priority": "ATK% = ATK > CRIT Rate = CRIT DMG > PEN"
     },
     "1431": {
       "name": "Ye Shunguang",
@@ -992,7 +992,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1007,13 +1007,13 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
     },
     "1441": {
       "name": "Manato",
       "stats": {
         "11102": 0.75,
-        "11103": 0.25,
+        "11103": 0.5,
         "12102": 0.25,
         "12103": 0.25,
         "20103": 1,
@@ -1031,7 +1031,7 @@
           11102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > HP% > HP = ATK% = ATK"
+      "priority": "CRIT Rate = CRIT DMG > HP% > HP > ATK% = ATK"
     },
     "1451": {
       "name": "Lucia",
@@ -1061,7 +1061,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 1,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1077,7 +1077,7 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
     },
     "1471": {
       "name": "Banyue",
@@ -1109,7 +1109,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1127,17 +1127,17 @@
       "thresholds": {
         "20103": 100
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK"
     },
     "1491": {
       "name": "Sunna",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 0.75,
         "20103": 0.25,
         "21103": 0.25,
         "23203": 0.25,
-        "31203": 0.25
+        "31203": 0.5
       },
       "parts": {
         "4": [
@@ -1153,7 +1153,7 @@
       "thresholds": {
         "12103": 3500
       },
-      "priority": "ATK% > ATK > CRIT Rate = CRIT DMG = PEN = Anomaly Proficiency"
+      "priority": "ATK% > ATK > Anomaly Proficiency > CRIT Rate = CRIT DMG = PEN"
     },
     "1501": {
       "name": "Aria",
@@ -1206,7 +1206,7 @@
         "12103": 0.5,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.5
+        "23203": 0.75
       },
       "parts": {
         "4": [
@@ -1221,13 +1221,13 @@
           30502
         ]
       },
-      "priority": "ATK% = CRIT Rate > CRIT DMG > ATK = PEN"
+      "priority": "ATK% = CRIT Rate > CRIT DMG = PEN > ATK"
     },
     "1531": {
       "name": "Starlight - Billy",
       "stats": {
         "11102": 0.75,
-        "11103": 0.25,
+        "11103": 0.5,
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75
@@ -1245,14 +1245,14 @@
           11102
         ]
       },
-      "priority": "CRIT Rate > HP% = CRIT DMG > HP = ATK"
+      "priority": "CRIT Rate > HP% = CRIT DMG > HP > ATK"
     },
     "1541": {
       "name": "Promeia",
       "stats": {
         "12102": 0.75,
         "12103": 0.25,
-        "23203": 0.25,
+        "23203": 0.5,
         "31203": 1
       },
       "parts": {
@@ -1266,7 +1266,7 @@
           31402
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% > ATK = PEN"
+      "priority": "Anomaly Proficiency > ATK% > PEN > ATK"
     },
     "1551": {
       "name": "Pyrois",
@@ -1275,7 +1275,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1294,14 +1294,14 @@
       "thresholds": {
         "20103": 100
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK"
     },
     "1561": {
       "name": "Velina",
       "stats": {
         "12102": 0.75,
         "12103": 0.25,
-        "23203": 0.25,
+        "23203": 0.5,
         "31203": 1
       },
       "parts": {
@@ -1316,7 +1316,7 @@
           30502
         ]
       },
-      "priority": "Anomaly Proficiency > ATK% > ATK = PEN"
+      "priority": "Anomaly Proficiency > ATK% > PEN > ATK"
     },
     "1571": {
       "name": "Norma",
@@ -1325,7 +1325,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1343,7 +1343,7 @@
       "thresholds": {
         "20103": 100
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK"
     },
     "1581": {
       "name": "Remielle",
@@ -1376,7 +1376,7 @@
         "12103": 0.25,
         "20103": 1,
         "21103": 0.75,
-        "23203": 0.25
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1393,7 +1393,7 @@
       "thresholds": {
         "20103": 33.8
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = PEN"
+      "priority": "CRIT Rate > ATK% = CRIT DMG > PEN > ATK"
     },
     "1601": {
       "name": "Sunbringer",

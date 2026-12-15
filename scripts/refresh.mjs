@@ -13,6 +13,10 @@
  * and the current game text. A character a guide site has not covered yet
  * is listed at the end; their page shows game data until a later refresh.
  *
+ * The summary also lists every character whose weights moved and any whose
+ * order contradicts Prydwen's, then runs the checks a deploy runs
+ * (`npm run check`), so a bad refresh is caught before it is pushed.
+ *
  * Usage: npm run refresh
  *        node scripts/refresh.mjs --skip=locale,pfps   (skip named steps)
  *        node scripts/refresh.mjs --only=hsr,hsr-weights
@@ -28,6 +32,8 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { flatAbovePercent, prydwenConflicts, weightChanges } from "./check-weights.mjs";
+import { ZZZ_LABELS } from "./consensus.mjs";
 import { guideBehindKit } from "./guide-kit.mjs";
 import { TRAVELER_ELEMENTS, TRAVELER_IDS, travelerId, travelerName } from "./genshin-traveler.mjs";
 
@@ -132,6 +138,12 @@ const readJSON = (rel) => {
   }
 };
 
+/** A weights table as { id: { name, stats } }, the shape weightChanges() compares. */
+const weightTable = (rows) =>
+  Object.fromEntries(
+    rows.filter(([id, , stats]) => id && stats).map(([id, name, stats]) => [id, { name, stats }]),
+  );
+
 function snapshot() {
   const gi = readJSON("src/data/characters.json") ?? {};
   const go = readJSON("src/data/genshin-optimizer.json") ?? {};
@@ -192,6 +204,15 @@ function snapshot() {
     giPicks: picked("src/data/guide-picks.json"),
     hsrPicks: picked("src/hsr/data/guide-picks.json"),
     zzzPicks: picked("src/zzz/data/guide-picks.json"),
+    weights: {
+      Genshin: weightTable(
+        Object.values(go).map((c) => [c.avatar_id, c.display_name, c.substat_weights]),
+      ),
+      "Star Rail": weightTable(
+        Object.entries(fribbels).map(([id, c]) => [id, hsr[id]?.name ?? id, c.stats]),
+      ),
+      Zenless: weightTable(Object.entries(guideZzz).map(([id, c]) => [id, c.name, c.stats])),
+    },
     giUnmatchedSets: readJSON("src/data/set-recommendations.json")?.unmatchedSets ?? [],
   };
 }
@@ -261,17 +282,34 @@ function main() {
   }
 
   const after = snapshot();
+  const prydwenPage = (section, name) =>
+    `https://www.prydwen.gg/${section}/characters/${name
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "")}`;
   const newGi = [...after.gi]
     .filter((id) => !before.gi.has(id))
-    .map((id) => `${after.giNames[id]} (${id})`);
+    .map(
+      (id) => `${after.giNames[id]} (${id}) ${prydwenPage("genshin-impact", after.giNames[id])}`,
+    );
   const newHsr = [...after.hsr]
     .filter((id) => !before.hsr.has(id))
-    .map((id) => `${after.hsrNames[id]} (${id})`);
+    .map((id) => `${after.hsrNames[id]} (${id}) ${prydwenPage("star-rail", after.hsrNames[id])}`);
   const newZzz = [...after.zzz]
     .filter((id) => !before.zzz.has(id))
-    .map((id) => `${after.zzzNames[id]} (${id})`);
+    .map((id) => `${after.zzzNames[id]} (${id}) ${prydwenPage("zenless", after.zzzNames[id])}`);
 
   console.log("\n━━ Summary ━━");
+  const added = [
+    ["Genshin", newGi],
+    ["Star Rail", newHsr],
+    ["Zenless", newZzz],
+  ].filter(([, list]) => list.length > 0);
+  if (added.length) {
+    console.log("New characters, check their weights against the guide:");
+    for (const [game, list] of added) for (const line of list) console.log(`  • ${game}: ${line}`);
+    console.log("");
+  }
   for (const r of results) {
     const mark = r.skipped ? "–" : r.ok ? "✔" : "✖";
     console.log(`  ${mark} ${r.step.label}${r.skipped ? " (skipped)" : ` ${r.seconds}s`}`);
@@ -295,11 +333,30 @@ function main() {
   ).stdout.trim();
   console.log(changed ? `\nChanged files:\n${changed}` : "\nNo data files changed.");
 
-  if (newGi.length) console.log(`\nNew Genshin characters: ${newGi.join(", ")}`);
-  if (newHsr.length) console.log(`New Star Rail characters: ${newHsr.join(", ")}`);
-  if (newZzz.length) console.log(`New Zenless agents: ${newZzz.join(", ")}`);
+  const moved = Object.entries(after.weights)
+    .map(([game, table]) => [game, weightChanges(before.weights[game], table, ZZZ_LABELS)])
+    .filter(([, lines]) => lines.length > 0);
+  if (moved.length) {
+    console.log("\nWeights that moved (scores change for these):");
+    for (const [game, lines] of moved)
+      for (const line of lines) console.log(`  • ${game}: ${line}`);
+  }
 
   const todo = [];
+  const misread = flatAbovePercent(after.weights.Zenless, ZZZ_LABELS);
+  if (misread.length) {
+    todo.push(
+      `Zenless agents with a flat stat above its % version, usually a misread guide page:\n${misread.map((c) => `      ${c}`).join("\n")}\n` +
+        `    Compare the agent's Prydwen page with how scripts/fetch-zzz-weights.mjs reads it.`,
+    );
+  }
+  const conflicts = prydwenConflicts(after.weights.Zenless, ZZZ_LABELS);
+  if (conflicts.length) {
+    todo.push(
+      `Zenless weights in a different order than Prydwen's:\n${conflicts.map((c) => `      ${c}`).join("\n")}\n` +
+        `    If Prydwen is right, add the agent to ZZZ_KIT_WEIGHTS in scripts/consensus.mjs and re-run it.`,
+    );
+  }
   if (after.giUnweighted.length) {
     todo.push(
       `Genshin characters scoring on default weights (derived from their ascension stat): ${after.giUnweighted.join(", ")}.\n` +
@@ -368,8 +425,15 @@ function main() {
     for (const [site, names] of waiting) console.log(`  • ${site}: ${names.join(", ")}`);
   }
 
-  console.log("\nNext: review `git diff`, run `npm test`, commit.");
-  process.exit(results.some((r) => !r.skipped && !r.ok) ? 1 : 0);
+  console.log("\n━━ Checks (npm run check) ━━");
+  const checks = spawnSync("npm run check", { cwd: ROOT, stdio: "inherit", shell: true });
+  const checksOk = checks.status === 0;
+  console.log(
+    checksOk
+      ? "\n✔ Checks passed. Next: review the lists above and `git diff`, then commit."
+      : "\n✖ Checks FAILED, do not push this: the deploy would fail too. The error is above.",
+  );
+  process.exit(!checksOk || results.some((r) => !r.skipped && !r.ok) ? 1 : 0);
 }
 
 // Only as a script: importing this file must not start a full refresh.

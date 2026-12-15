@@ -400,7 +400,9 @@ describe("engine corrections checked against Enka's tables", () => {
   it("keeps a flat weight the guides state", () => {
     // Ju Fufu's guides rank flat ATK on a par with ATK%, so flat ATK keeps its own
     // weight rather than the 40% share a flat stat gets from its percent twin.
-    expect(weightOf(meta(1391).stats, 12103)).toBe(0.5);
+    const { stats } = meta(1391);
+    expect(weightOf(stats, 12103)).toBe(0.75);
+    expect(weightOf(stats, 12103)).toBe(weightOf(stats, 12102));
   });
 
   it("accepts a damage dealer's own element DMG on disc 5", () => {

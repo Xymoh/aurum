@@ -31,7 +31,9 @@
     "sync-genshin-tables": "node scripts/sync-genshin-tables.mjs",
     "refresh": "node scripts/refresh.mjs",
     "audit-genshin": "node scripts/audit-genshin-weights.mjs",
-    "typecheck": "tsc -b --noEmit && tsc -p tsconfig.node.json --noEmit"
+    "typecheck": "tsc -b --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:run",
+    "prepare": "git config core.hooksPath .githooks || exit 0"
   },
   "dependencies": {
     "@fontsource/inter": "^5.3.0",

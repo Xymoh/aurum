@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 // prettier-ignore
 // @ts-expect-error - plain ESM script, no type declarations
 import { consensusPicks, medianTarget, priorityLine, rankedVote, voteMainStats, voteSubstats } from "../../scripts/consensus.mjs";
+// @ts-expect-error - plain ESM script, no type declarations
+import { flatAbovePercent, orderConflicts, weightChanges } from "../../scripts/check-weights.mjs";
 
 const entry = (fields: Record<string, unknown>) => ({
   name: "Test",
@@ -165,5 +167,53 @@ describe("consensusPicks", () => {
       { label: "CRIT Rate", value: "70%+" },
       { label: "Energy Recharge", value: "130%" },
     ]);
+  });
+});
+
+describe("a stat a guide leaves out", () => {
+  it("is no opinion from a lighter source, but a vote for 0 from the lead one", () => {
+    // Robin (Zenless): Prydwen ranks four stats, Game8 names two.
+    const prydwen = {
+      weight: 3,
+      entry: entry({ substats: [["11102"], ["11103"], ["20103", "21103"]] }),
+    };
+    const game8 = { weight: 2, entry: entry({ substats: [["11102"], ["11102"], ["20103"]] }) };
+    expect(voteSubstats([prydwen, game8])).toEqual({
+      11102: 1,
+      11103: 0.75,
+      20103: 0.5,
+      21103: 0.5,
+    });
+    // Pulchra: CRIT DMG is Game8's alone, so it cannot reach the top.
+    const anomaly = { weight: 3, entry: entry({ substats: [["31203"], ["12102"]] }) };
+    const crit = { weight: 2, entry: entry({ substats: [["21103"], ["20103"], ["12102"]] }) };
+    const weights = voteSubstats([anomaly, crit]);
+    expect(weights?.["31203"]).toBe(1);
+    expect(weights?.["21103"]).toBeLessThanOrEqual(0.5);
+  });
+});
+
+describe("the refresh's weight report", () => {
+  it("flags only stats weighted in the reverse of the guide's order", () => {
+    const tiers = [["20103"], ["13102"], ["21103"]];
+    expect(orderConflicts(tiers, { 20103: 1, 13102: 0.5, 21103: 0.5 })).toEqual([]);
+    expect(orderConflicts(tiers, { 20103: 1, 13102: 0.5, 21103: 0.75 })).toEqual([
+      ["13102", "21103"],
+    ]);
+    expect(orderConflicts(tiers, { 20103: 1, 21103: 0.25 })).toEqual([["13102", "21103"]]);
+  });
+
+  it("flags a flat stat above its percent twin, but not a flat stat on its own", () => {
+    const labels = { 12102: "ATK%", 12103: "ATK" };
+    const agent = (stats: Record<string, number>) => ({ 1: { name: "A", stats } });
+    expect(flatAbovePercent(agent({ 12102: 0.5, 12103: 0.75 }), labels)).toHaveLength(1);
+    expect(flatAbovePercent(agent({ 12102: 0.75, 12103: 0.75 }), labels)).toEqual([]);
+    expect(flatAbovePercent(agent({ 12103: 0.25 }), labels)).toEqual([]);
+  });
+
+  it("lists moved weights, including ones that appeared or vanished", () => {
+    const before = { 1: { name: "A", stats: { x: 1, y: 0.5 } }, 2: { name: "B", stats: { x: 1 } } };
+    const after = { 1: { name: "A", stats: { x: 1, z: 0.25 } }, 2: { name: "B", stats: { x: 1 } } };
+    expect(weightChanges(before, after)).toEqual(["A (1): y 0.5 -> 0, z 0 -> 0.25"]);
   });
 });

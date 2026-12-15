@@ -134,27 +134,32 @@ export function medianTarget(values) {
 
 /**
  * Substat tiers from every source -> weights on the 1 / 0.75 / 0.5 / 0.25
- * scale. Each source's tier gives the stat that tier's weight (0 when the
- * source leaves it out); the sources are averaged by trust and the result
- * snapped back onto the scale.
+ * scale. Each source's tier gives the stat that tier's weight; the sources
+ * are averaged by trust and the result snapped back onto the scale.
+ *
+ * The most trusted source's list counts as complete, so a stat it leaves out
+ * is a vote for 0. The others often name only the top two or three stats
+ * (Game8 gives Robin HP% and CRIT Rate), so a stat they leave out is no
+ * opinion: read as 0, it dragged down stats the fuller list ranks.
  */
 export function voteSubstats(entries) {
   const voters = entries.filter(({ entry }) => entry.substats?.length);
   if (!voters.length) return null;
-  const total = voters.reduce((sum, v) => sum + v.weight, 0);
-  const sums = new Map();
-  for (const { weight, entry } of voters) {
+  const lead = Math.max(...voters.map((v) => v.weight));
+  const ballots = voters.map(({ weight, entry }) => {
     // A stat a site names twice counts once, at its best tier.
     const own = new Map();
     entry.substats.forEach((tier, i) => {
       for (const stat of tier)
         if (!own.has(stat)) own.set(stat, TIER_WEIGHTS[Math.min(i, TIER_WEIGHTS.length - 1)]);
     });
-    for (const [stat, w] of own) sums.set(stat, (sums.get(stat) ?? 0) + weight * w);
-  }
+    return { weight, own };
+  });
   const weights = {};
-  for (const [stat, sum] of sums) {
-    const avg = sum / total;
+  for (const stat of new Set(ballots.flatMap(({ own }) => [...own.keys()]))) {
+    const voting = ballots.filter(({ weight, own }) => own.has(stat) || weight === lead);
+    const total = voting.reduce((sum, v) => sum + v.weight, 0);
+    const avg = voting.reduce((sum, v) => sum + v.weight * (v.own.get(stat) ?? 0), 0) / total;
     // Halfway to the lowest step: one light source naming it near the bottom is not enough.
     if (avg <= 0.125) continue;
     weights[stat] = TIER_WEIGHTS.reduce((best, w) =>
@@ -323,7 +328,7 @@ function hsr(sources) {
 }
 
 /** Zenless stat ids to the short labels the generated priority line uses. */
-const ZZZ_LABELS = {
+export const ZZZ_LABELS = {
   11102: "HP%",
   11103: "HP",
   12102: "ATK%",
@@ -344,14 +349,8 @@ const ZZZ_LABELS = {
  * Weights a kit fixes, laid over the vote. Claret's crits use Laceration DMG
  * instead of CRIT DMG, and each 1% CRIT DMG becomes 0.35% CRIT Rate, so a
  * CRIT DMG roll (4.8%) is 1.68% CRIT Rate: 0.7 of a CRIT Rate roll.
- * Sunbringer converts CRIT DMG the same way, but Prydwen ranks DEF% above
- * it (CRIT Rate > DEF% > CRIT DMG), so it sits on that order's third tier.
- * Robin follows Prydwen's HP% > HP > CRIT Rate = CRIT DMG: Game8 names only
- * HP% and CRIT Rate, and the average dropped flat HP and CRIT DMG too low.
  */
 export const ZZZ_KIT_WEIGHTS = {
-  1601: { 21103: 0.5 },
-  1661: { 11103: 0.75, 20103: 0.5, 21103: 0.5 },
   1611: { 21103: 0.7 },
 };
 

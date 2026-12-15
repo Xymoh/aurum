@@ -1,0 +1,8 @@
+#!/bin/sh
+# The same checks the deploy runs, so a broken refresh fails here and not after the push.
+# Enabled by `npm install` (the "prepare" script). To skip it once: git push --no-verify
+npm run check || {
+  echo
+  echo "Push stopped: the checks above failed, and the deploy would have too."
+  exit 1
+}
