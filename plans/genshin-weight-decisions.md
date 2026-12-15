@@ -33,3 +33,25 @@ Changes made after `node scripts/audit-genshin-weights.mjs` on 2026-09-03. The a
 - Kachina keeps DEF% above crit (her kit scales with DEF); Game8 puts crit first.
 - Jahoda, Aino, Prune and Ororon have only a Game8 listing with no corroboration; left unchanged pending a Prydwen or KQM guide.
 - Albedo, Alhaitham, Ayaka, Ganyu, Xiangling, Yelan, Yoimiya, Yae Miko, Raiden: the flags are ordering noise between stats the table already weights highly.
+
+## 2026-12-15 review (`npm run check-weights`)
+
+Changed:
+
+- **Jean**: ELEMENTAL_MASTERY 0 -> 0.4. Prydwen "ER > ATK% = CR = EM", Game8 lists EM last.
+- **Zhongli**: CRIT_DMG 0.6 -> 0.3. Prydwen, KQM and Game8 name CRIT Rate at most, never CRIT DMG.
+- **Diona**, **Gorou**: CRIT_RATE 0 -> 0.4. Left alone on 2026-09-03 with only Game8 behind it; Prydwen now lists it too (Favonius).
+- **Layla**: CRIT_RATE 0 -> 0.3. KQM "ER > HP% > CR (w/ Favonius) > flat HP", same as Yaoyao.
+- **Kamisato Ayato**: HP_PERCENT 0 -> 0.2. KQM and Game8 both list it last.
+- **Nilou**: CRIT_RATE 0.6 -> 0.2, CRIT_DMG 0.6 -> 0.2, FLAT_HP 0.2 -> 0.4. Prydwen "HP% > HP > EM", Game8 "HP% > ER > flat HP > EM": neither lists crit.
+- **Gaming**: ELEMENTAL_MASTERY 0.3 -> 0.8, ATK_PERCENT 0.8 -> 0.6. Prydwen and Game8 both put EM above ATK%.
+- **Aino**: ENERGY_RECHARGE 0.7 -> 1.0, CRIT_RATE 0 -> 0.6, CRIT_DMG 0 -> 0.3, ATK_PERCENT 0 -> 0.3, HP_PERCENT 0.4 -> 0. Was pending a second guide: Prydwen "ER >>> CR = EM > ATK%", Game8 "EM > CR > CD > ER".
+
+Left alone:
+
+- **Jean**: CRIT_DMG stays at 0.6; Game8 lists it above CRIT Rate, Prydwen not at all.
+- **Venti**: KQM and Game8 put EM first; only Prydwen omits it.
+- **Mona**, **Faruzan**, **Sucrose**: Prydwen names a single stat; the longer lists (Game8, and KQM for Faruzan) match ours.
+- **Cyno**: Prydwen ranks ATK% above EM, Game8 lists EM and no ATK%.
+- **Alyosha**: Prydwen puts crit above ATK%, Game8 the reverse.
+- **Gorou**: Prydwen ranks CRIT Rate above DEF%, Game8 DEF% first; DEF% stays on top.

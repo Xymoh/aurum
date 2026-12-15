@@ -1,8 +1,36 @@
 {
   "Genshin": {
+    "10000003": "Jean: Prydwen \"ER > ATK% = CRIT Rate = EM\", we weight CD 0.60, guide does not list it",
+    "10000022": "Venti: Prydwen \"ER > CRIT Rate = CRIT DMG > ATK%\", we weight EM 1.00, guide does not list it; guide ranks CD above ATK%, we weight 0.50 vs 0.70",
     "10000034": "Noelle: KQM \"ER% (until requirement) > CRIT > DEF% > ATK% > Flat DEF > Flat ATK\", guide lists flat ATK, we weight it 0.00",
     "10000035": "Qiqi: Prydwen \"ATK% > CRIT Rate\", we weight ER 0.60, guide does not list it",
+    "10000041": "Mona: Prydwen \"ER\", we weight CR 0.80, guide does not list it; we weight CD 0.80, guide does not list it; we weight ATK% 0.60, guide does not list it",
+    "10000043": "Sucrose: Prydwen \"EM\", we weight ER 0.70, guide does not list it",
+    "10000055": "Gorou: Prydwen \"ER > CRIT Rate >> DEF%\", guide ranks CR above DEF%, we weight 0.40 vs 1.00",
+    "10000071": "Cyno: Prydwen \"ER > CRIT Rate = CRIT DMG > ATK% > EM\", guide ranks ATK% above EM, we weight 0.60 vs 0.80",
     "10000072": "Candace: KQM \"ER% (until requirement) > CRIT Rate = CRIT DMG > ATK% > HP% ≥ EM\", guide lists EM, we weight it 0.00; guide ranks CR above HP%, we weight 0.70 vs 0.80; guide ranks CD above HP%, we weight 0.70 vs 0.80; guide ranks ATK% above HP%, we weight 0.40 vs 0.80",
-    "10000077": "Yaoyao: KQM \"ER% > CRIT Rate* > HP% > Flat HP / EM\", guide ranks CR above HP%, we weight 0.30 vs 0.80"
+    "10000076": "Faruzan: Prydwen \"ER\", we weight CR 0.60, guide does not list it; we weight CD 0.60, guide does not list it",
+    "10000077": "Yaoyao: KQM \"ER% > CRIT Rate* > HP% > Flat HP / EM\", guide ranks CR above HP%, we weight 0.30 vs 0.80",
+    "10000148": "Alyosha: Prydwen \"ER >>> CRIT Rate > CRIT DMG > ATK% > EM\", guide lists EM, we weight it 0.00; guide ranks CR above ATK%, we weight 0.30 vs 0.70; guide ranks CD above ATK%, we weight 0.30 vs 0.70"
+  },
+  "Star Rail": {
+    "1101": "Bronya: Prydwen \"SPD > CRIT DMG > HP% = DEF% > Effect RES\", ours HP% 0 below Effect RES 0.25, DEF% 0 below Effect RES 0.25",
+    "1104": "Gepard: Prydwen \"SPD = DEF% > HP% = Effect RES\", ours Effect Hit Rate 0.75 is not in the guide",
+    "1107": "Clara: Prydwen \"SPD = CRIT Rate = CRIT DMG > ATK%\", ours SPD 0 below ATK% 0.75",
+    "1203": "Luocha: Prydwen \"SPD > ATK% > DEF% = HP% > Effect RES\", ours DEF% 0 below Effect RES 0.5, HP% 0 below Effect RES 0.5",
+    "1206": "Sushang: Prydwen \"SPD > Break Effect > CRIT Rate = CRIT DMG > ATK%\", ours Break Effect 0 below CRIT Rate 1, Break Effect 0 below CRIT DMG 1, Break Effect 0 below ATK% 0.75",
+    "1207": "Yukong: Prydwen \"SPD > HP% = DEF% > Effect RES\", ours ATK% 0.75 is not in the guide, CRIT Rate 1 is not in the guide, CRIT DMG 1 is not in the guide",
+    "1224": "March 7th: Prydwen \"SPD > CRIT Rate = CRIT DMG > ATK%\", ours Break Effect 1 is not in the guide",
+    "1303": "Ruan Mei: Prydwen \"Break Effect > SPD > HP% = DEF% > Effect RES\", ours HP% 0 below Effect RES 0.25, DEF% 0 below Effect RES 0.25",
+    "1308": "Acheron: Prydwen \"SPD > CRIT Rate = CRIT DMG > ATK%\", ours SPD 0 below CRIT Rate 1, SPD 0 below CRIT DMG 1, SPD 0 below ATK% 1",
+    "1401": "The Herta: Prydwen \"SPD > CRIT Rate > CRIT DMG > ATK%\", ours SPD 0 below CRIT Rate 1, SPD 0 below CRIT DMG 1, SPD 0 below ATK% 0.75",
+    "1404": "Mydei: Prydwen \"HP% > CRIT Rate = CRIT DMG\", ours SPD 1 is not in the guide",
+    "1406": "Cipher: Prydwen \"SPD > Effect Hit Rate > CRIT Rate = CRIT DMG > ATK%\", ours Effect Hit Rate 0.5 below CRIT Rate 1, Effect Hit Rate 0.5 below CRIT DMG 1, Effect Hit Rate 0.5 below ATK% 0.75",
+    "1408": "Phainon: Prydwen \"SPD > CRIT Rate > CRIT DMG > ATK%\", ours SPD 0 below CRIT Rate 1, SPD 0 below CRIT DMG 1, SPD 0 below ATK% 0.75",
+    "1412": "Cerydra: Prydwen \"SPD > ATK% > ATK%\", ours CRIT DMG 0.75 is not in the guide",
+    "1501": "Sparxie: Prydwen \"ATK% > CRIT Rate > CRIT DMG\", ours ATK% 0.75 below CRIT Rate 1, ATK% 0.75 below CRIT DMG 1",
+    "1509": "Gilgamesh: Prydwen \"CRIT Rate > CRIT DMG > ATK% > SPD\", ours ATK% 0.75 below SPD 1",
+    "8001": "Trailblazer (Caelus): Prydwen \"SPD > Break Effect > CRIT Rate = CRIT DMG > ATK%\", ours Break Effect 0 below CRIT Rate 1, Break Effect 0 below CRIT DMG 1, Break Effect 0 below ATK% 0.75",
+    "8003": "Trailblazer (Caelus): Prydwen \"Effect RES > SPD > DEF% > HP% > Effect Hit Rate\", ours Effect RES 0.5 below SPD 1, Effect RES 0.5 below DEF% 1, Effect RES 0.5 below Effect Hit Rate 0.75, HP% 0 below Effect Hit Rate 0.75"
   }
 }

@@ -223,8 +223,38 @@ const PATH_WEIGHTS: Record<string, HsrWeights> = {
  */
 export const CHARACTER_OVERRIDES: Record<
   string,
-  Partial<Pick<ScoringMeta, "stats" | "parts">>
-> = {};
+  { stats?: HsrWeights; parts?: Partial<ScoringMeta["parts"]> }
+> = {
+  // Yukong. Prydwen: SPD > HP% = DEF% > Effect RES; Game8 targets only SPD, HP and DEF.
+  // Fribbels scores her as a crit damage dealer. Some crit stays: Prydwen keeps a CRIT body.
+  "1207": {
+    stats: {
+      HPAddedRatio: 0.75,
+      DefenceAddedRatio: 0.75,
+      StatusResistanceBase: 0.5,
+      AttackAddedRatio: 0.25,
+      CriticalChanceBase: 0.25,
+      CriticalDamageBase: 0.25,
+    },
+  },
+  // March 7th (The Hunt). Prydwen: SPD > CRIT Rate = CRIT DMG > ATK%, Game8 leads with crit too;
+  // both give Break as the second build. Fribbels scores Break alone.
+  "1224": {
+    stats: {
+      CriticalChanceBase: 1,
+      CriticalDamageBase: 1,
+      AttackAddedRatio: 0.75,
+      BreakDamageAddedRatioBase: 0.5,
+    },
+    parts: { OBJECT: ["AttackAddedRatio", "BreakDamageAddedRatioBase"] },
+  },
+  // Cerydra. Prydwen: SPD > ATK%, no crit; Game8 targets only ATK 4000 and SPD.
+  "1412": { stats: { CriticalDamageBase: 0.25 } },
+  // Sparxie. Prydwen: ATK until 3600 > CRIT Rate >= CRIT DMG; Game8 targets ATK 3600+ as well.
+  "1501": { stats: { AttackAddedRatio: 1 } },
+  // Gilgamesh. Prydwen: CRIT Rate > CRIT DMG > ATK% > SPD; both guides leave him at base SPD.
+  "1509": { stats: { SpeedDelta: 0.5 } },
+};
 
 export function getCharacterInfo(avatarId: number) {
   return CHARS[String(avatarId)] ?? null;
