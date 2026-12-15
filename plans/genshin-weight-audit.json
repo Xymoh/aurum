@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-03T10:58:33.206Z",
+  "generatedAt": "2026-12-15T18:48:09.735Z",
   "results": [
     {
       "name": "Aino",
@@ -42,10 +42,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/aino",
-          "priority": null,
+          "priority": "ER >>> CRIT Rate = EM > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "ELEMENTAL_MASTERY"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -78,7 +89,10 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide lists CR, we weight it 0.00",
+          "guide lists ATK%, we weight it 0.00"
+        ],
         "kqm": [],
         "game8": [
           "guide lists CR, we weight it 0.00",
@@ -359,6 +373,109 @@
       }
     },
     {
+      "name": "Alyosha",
+      "avatarId": "10000148",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.7,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 0.3,
+        "CRIT_DMG": 0.3,
+        "ATK_PERCENT": 0.7,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0,
+        "ENERGY_RECHARGE": 1,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.28,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/alyosha",
+          "priority": "ER >>> CRIT Rate > CRIT DMG > ATK% > EM",
+          "mainStats": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": "https://keqingmains.com/alyosha/",
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606884",
+          "priority": "Energy Recharge (until requirements) > ATK% > Flat ATK > CRIT Rate (if Favonius)",
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "FLAT_ATK"
+            ],
+            [
+              "CRIT_RATE"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [
+          "guide lists EM, we weight it 0.00",
+          "guide ranks CR above ATK%, we weight 0.30 vs 0.70",
+          "guide ranks CD above ATK%, we weight 0.30 vs 0.70"
+        ],
+        "kqm": [],
+        "game8": []
+      }
+    },
+    {
       "name": "Amber",
       "avatarId": "10000021",
       "ours": [
@@ -548,12 +665,7 @@
         {
           "weight": 0.8,
           "keys": [
-            "ATK_PERCENT"
-          ]
-        },
-        {
-          "weight": 0.4,
-          "keys": [
+            "ATK_PERCENT",
             "ELEMENTAL_MASTERY"
           ]
         }
@@ -564,7 +676,7 @@
         "ATK_PERCENT": 0.8,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0.4,
+        "ELEMENTAL_MASTERY": 0.8,
         "ENERGY_RECHARGE": 0,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -625,6 +737,7 @@
         "kqm": [],
         "game8": [
           "guide lists ER, we weight it 0.00",
+          "we weight EM 0.80, guide does not list it",
           "guide ranks ER above ATK%, we weight 0.00 vs 0.80"
         ]
       }
@@ -839,10 +952,25 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/beidou",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > ATK%",
+          "mainStats": {
+            "SANDS": "Energy Recharge > ATK%",
+            "GOBLET": "HP% > Electro DMG%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -894,28 +1022,18 @@
           ]
         },
         {
-          "weight": 0.7,
-          "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
-          ]
-        },
-        {
-          "weight": 0.6,
+          "weight": 0.8,
           "keys": [
             "HP_PERCENT"
           ]
         },
         {
-          "weight": 0.4,
-          "keys": [
-            "ATK_PERCENT"
-          ]
-        },
-        {
           "weight": 0.3,
           "keys": [
-            "HEALING_BONUS"
+            "ATK_PERCENT",
+            "HEALING_BONUS",
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         },
         {
@@ -926,10 +1044,10 @@
         }
       ],
       "weights": {
-        "CRIT_RATE": 0.7,
-        "CRIT_DMG": 0.7,
-        "ATK_PERCENT": 0.4,
-        "HP_PERCENT": 0.6,
+        "CRIT_RATE": 0.25,
+        "CRIT_DMG": 0.25,
+        "ATK_PERCENT": 0.3,
+        "HP_PERCENT": 0.8,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.2,
         "ENERGY_RECHARGE": 1,
@@ -999,17 +1117,14 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight CR 0.70, guide does not list it",
-          "we weight CD 0.70, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [
-          "guide lists flat HP, we weight it 0.10",
-          "we weight CR 0.70, guide does not list it",
-          "we weight CD 0.70, guide does not list it"
+          "guide lists flat HP, we weight it 0.10"
         ],
         "game8": [
-          "guide ranks ATK% above HP%, we weight 0.40 vs 0.60"
+          "guide ranks CR above HP%, we weight 0.25 vs 0.80",
+          "guide ranks CD above HP%, we weight 0.25 vs 0.80",
+          "guide ranks ATK% above HP%, we weight 0.30 vs 0.80"
         ]
       }
     },
@@ -1026,21 +1141,22 @@
         {
           "weight": 0.7,
           "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG",
             "ENERGY_RECHARGE"
           ]
         },
         {
-          "weight": 0.5,
+          "weight": 0.4,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
+            "ATK_PERCENT"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0.5,
-        "CRIT_DMG": 0.5,
-        "ATK_PERCENT": 0,
+        "CRIT_RATE": 0.7,
+        "CRIT_DMG": 0.7,
+        "ATK_PERCENT": 0.4,
         "HP_PERCENT": 0.8,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0,
@@ -1095,11 +1211,10 @@
       "flags": {
         "prydwen": [],
         "kqm": [
-          "guide lists ATK%, we weight it 0.00",
           "guide lists EM, we weight it 0.00",
-          "guide ranks CR above HP%, we weight 0.50 vs 0.80",
-          "guide ranks CD above HP%, we weight 0.50 vs 0.80",
-          "guide ranks ATK% above HP%, we weight 0.00 vs 0.80"
+          "guide ranks CR above HP%, we weight 0.70 vs 0.80",
+          "guide ranks CD above HP%, we weight 0.70 vs 0.80",
+          "guide ranks ATK% above HP%, we weight 0.40 vs 0.80"
         ],
         "game8": []
       }
@@ -1232,10 +1347,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/chasca",
-          "priority": null,
+          "priority": "CRIT Rate = CRIT DMG > ATK% > EM",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -1414,7 +1540,7 @@
         },
         "game8": {
           "url": "https://game8.co/games/Genshin-Impact/archives/382793",
-          "priority": "CRIT Rate > CRIT DMG > DEF% > ATK%",
+          "priority": "CRIT Rate > CRIT DMG > DEF% > Energy Recharge",
           "tiers": [
             [
               "CRIT_RATE"
@@ -1426,7 +1552,7 @@
               "DEF_PERCENT"
             ],
             [
-              "ATK_PERCENT"
+              "ENERGY_RECHARGE"
             ]
           ],
           "unknown": [],
@@ -1436,9 +1562,7 @@
       "flags": {
         "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists ATK%, we weight it 0.00"
-        ]
+        "game8": []
       }
     },
     {
@@ -1659,10 +1783,18 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/clorinde",
-          "priority": null,
+          "priority": "CRIT Rate = CRIT DMG > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -1675,7 +1807,7 @@
         },
         "game8": {
           "url": "https://game8.co/games/Genshin-Impact/archives/417218",
-          "priority": "CRIT Rate > CRIT DMG > Energy Recharge > ATK",
+          "priority": "CRIT Rate > CRIT DMG > Energy Recharge > ATK%",
           "tiers": [
             [
               "CRIT_RATE"
@@ -1956,10 +2088,24 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/cyno",
-          "priority": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > ATK% > EM",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -1992,7 +2138,9 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide ranks ATK% above EM, we weight 0.60 vs 0.80"
+        ],
         "kqm": [],
         "game8": [
           "we weight ATK% 0.60, guide does not list it",
@@ -2283,10 +2431,22 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/diona",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "ER > HP% = CRIT Rate",
+          "mainStats": {
+            "SANDS": "Energy Recharge > HP%",
+            "GOBLET": "HP%",
+            "CIRCLET": "HP% / CRIT Rate"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "HP_PERCENT",
+              "CRIT_RATE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -2316,7 +2476,9 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide lists CR, we weight it 0.00"
+        ],
         "kqm": [],
         "game8": [
           "guide lists CR, we weight it 0.00"
@@ -2426,15 +2588,15 @@
           ]
         },
         {
-          "weight": 0.3,
+          "weight": 0.6,
           "keys": [
-            "ELEMENTAL_MASTERY"
+            "ENERGY_RECHARGE"
           ]
         },
         {
-          "weight": 0.2,
+          "weight": 0.3,
           "keys": [
-            "ENERGY_RECHARGE"
+            "ELEMENTAL_MASTERY"
           ]
         }
       ],
@@ -2445,7 +2607,7 @@
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.3,
-        "ENERGY_RECHARGE": 0.2,
+        "ENERGY_RECHARGE": 0.6,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -2513,6 +2675,7 @@
         "prydwen": [],
         "kqm": [],
         "game8": [
+          "we weight ER 0.60, guide does not list it",
           "guide ranks ATK% above CR, we weight 0.80 vs 1.00",
           "guide ranks ATK% above CD, we weight 0.80 vs 1.00",
           "guide ranks EM above CR, we weight 0.30 vs 1.00",
@@ -2562,10 +2725,25 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/emilie",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "CRIT Rate = CRIT DMG > ATK% > ER",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "Dendro DMG%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -2809,10 +2987,14 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/faruzan",
-          "priority": null,
+          "priority": "ER",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -2853,7 +3035,10 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "we weight CR 0.60, guide does not list it",
+          "we weight CD 0.60, guide does not list it"
+        ],
         "kqm": [],
         "game8": []
       }
@@ -3152,12 +3337,7 @@
         {
           "weight": 0.8,
           "keys": [
-            "HP_PERCENT"
-          ]
-        },
-        {
-          "weight": 0.7,
-          "keys": [
+            "HP_PERCENT",
             "ENERGY_RECHARGE"
           ]
         },
@@ -3175,7 +3355,7 @@
         "HP_PERCENT": 0.8,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.2,
-        "ENERGY_RECHARGE": 0.7,
+        "ENERGY_RECHARGE": 0.8,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -3297,10 +3477,24 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/gaming",
-          "priority": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > EM > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -3336,7 +3530,9 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide ranks EM above ATK%, we weight 0.30 vs 0.80"
+        ],
         "kqm": [],
         "game8": [
           "guide ranks ER above CR, we weight 0.30 vs 1.00",
@@ -3488,10 +3684,20 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/gorou",
-          "priority": null,
+          "priority": "ER > CRIT Rate >> DEF%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "DEF_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -3521,7 +3727,10 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide lists CR, we weight it 0.00",
+          "guide ranks CR above DEF%, we weight 0.00 vs 1.00"
+        ],
         "kqm": [],
         "game8": [
           "guide lists CR, we weight it 0.00"
@@ -3618,31 +3827,26 @@
         {
           "weight": 1,
           "keys": [
+            "ATK_PERCENT",
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.2,
+          "keys": [
             "CRIT_RATE",
             "CRIT_DMG"
-          ]
-        },
-        {
-          "weight": 0.8,
-          "keys": [
-            "ATK_PERCENT"
-          ]
-        },
-        {
-          "weight": 0.5,
-          "keys": [
-            "ENERGY_RECHARGE"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 1,
-        "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.8,
+        "CRIT_RATE": 0.2,
+        "CRIT_DMG": 0.2,
+        "ATK_PERCENT": 1,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0,
-        "ENERGY_RECHARGE": 0.5,
+        "ENERGY_RECHARGE": 1,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -3693,15 +3897,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
-        ]
+        "game8": []
       }
     },
     {
@@ -3867,14 +4065,14 @@
         {
           "weight": 1,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
+            "ATK_PERCENT"
           ]
         },
         {
-          "weight": 0.7,
+          "weight": 0.9,
           "keys": [
-            "ATK_PERCENT"
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         },
         {
@@ -3891,9 +4089,9 @@
         }
       ],
       "weights": {
-        "CRIT_RATE": 1,
-        "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.7,
+        "CRIT_RATE": 0.9,
+        "CRIT_DMG": 0.9,
+        "ATK_PERCENT": 1,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.5,
@@ -3952,10 +4150,7 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide ranks ATK% above CR, we weight 0.70 vs 1.00",
-          "guide ranks ATK% above CD, we weight 0.70 vs 1.00"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": []
       }
@@ -4100,10 +4295,19 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/jean",
-          "priority": null,
+          "priority": "ER > ATK% = CRIT Rate = EM",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT",
+              "CRIT_RATE",
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -4139,7 +4343,10 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide lists EM, we weight it 0.00",
+          "we weight CD 0.60, guide does not list it"
+        ],
         "kqm": [],
         "game8": [
           "guide lists EM, we weight it 0.00"
@@ -4325,19 +4532,14 @@
           "weight": 0.8,
           "keys": [
             "CRIT_RATE",
-            "CRIT_DMG"
+            "CRIT_DMG",
+            "ATK_PERCENT"
           ]
         },
         {
           "weight": 0.7,
           "keys": [
             "ENERGY_RECHARGE"
-          ]
-        },
-        {
-          "weight": 0.6,
-          "keys": [
-            "ATK_PERCENT"
           ]
         },
         {
@@ -4350,7 +4552,7 @@
       "weights": {
         "CRIT_RATE": 0.8,
         "CRIT_DMG": 0.8,
-        "ATK_PERCENT": 0.6,
+        "ATK_PERCENT": 0.8,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.3,
@@ -4412,13 +4614,10 @@
       "flags": {
         "prydwen": [],
         "kqm": [
-          "we weight ER 0.70, guide does not list it",
-          "guide ranks ATK% above CD, we weight 0.60 vs 0.80",
-          "guide ranks ATK% above CR, we weight 0.60 vs 0.80"
+          "we weight ER 0.70, guide does not list it"
         ],
         "game8": [
-          "we weight ER 0.70, guide does not list it",
-          "guide ranks ATK% above CR, we weight 0.60 vs 0.80"
+          "we weight ER 0.70, guide does not list it"
         ]
       }
     },
@@ -4831,10 +5030,22 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/kinich",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "CRIT Rate = CRIT DMG > ATK%",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "Dendro DMG% > ATK%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -5001,10 +5212,25 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/klee",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > ATK%",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "Pyro DMG% > ATK%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -5451,14 +5677,14 @@
         {
           "weight": 1,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
+            "DEF_PERCENT"
           ]
         },
         {
-          "weight": 0.8,
+          "weight": 0.9,
           "keys": [
-            "DEF_PERCENT"
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         },
         {
@@ -5466,15 +5692,21 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 1,
-        "CRIT_DMG": 1,
+        "CRIT_RATE": 0.9,
+        "CRIT_DMG": 0.9,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 0,
-        "DEF_PERCENT": 0.8,
-        "ELEMENTAL_MASTERY": 0,
+        "DEF_PERCENT": 1,
+        "ELEMENTAL_MASTERY": 0.3,
         "ENERGY_RECHARGE": 0.4,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -5536,16 +5768,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists EM, we weight it 0.00",
-          "guide ranks DEF% above CR, we weight 0.80 vs 1.00",
-          "guide ranks DEF% above CD, we weight 0.80 vs 1.00"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists EM, we weight it 0.00",
-          "guide ranks EM above ER, we weight 0.00 vs 0.40"
-        ]
+        "game8": []
       }
     },
     {
@@ -5919,7 +6144,8 @@
         {
           "weight": 0.8,
           "keys": [
-            "ATK_PERCENT"
+            "ATK_PERCENT",
+            "ELEMENTAL_MASTERY"
           ]
         },
         {
@@ -5935,7 +6161,7 @@
         "ATK_PERCENT": 0.8,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0,
+        "ELEMENTAL_MASTERY": 0.8,
         "ENERGY_RECHARGE": 0.3,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -5992,13 +6218,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists EM, we weight it 0.00"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists EM, we weight it 0.00"
-        ]
+        "game8": []
       }
     },
     {
@@ -6060,6 +6282,97 @@
           "url": "https://game8.co/games/Genshin-Impact/archives/390096",
           "priority": null,
           "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": []
+      }
+    },
+    {
+      "name": "Mitya",
+      "avatarId": "10000136",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG",
+            "ELEMENTAL_MASTERY"
+          ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 1,
+        "CRIT_DMG": 1,
+        "ATK_PERCENT": 0,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 1,
+        "ENERGY_RECHARGE": 0.4,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/mitya",
+          "priority": "ER > CRIT Rate = CRIT DMG = EM",
+          "mainStats": {
+            "SANDS": "Elemental Mastery",
+            "GOBLET": "Elemental Mastery",
+            "CIRCLET": "CRIT Rate / CRIT DMG / Elemental Mastery"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG",
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": null,
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606906",
+          "priority": "CRIT DMG > CRIT Rate > Elemental Mastery > Energy Recharge",
+          "tiers": [
+            [
+              "CRIT_DMG"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         }
@@ -6219,10 +6532,28 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/mualani",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > HP% > EM",
+          "mainStats": {
+            "SANDS": "HP% > Elemental Mastery",
+            "GOBLET": "Hydro DMG% > HP% > Elemental Mastery",
+            "CIRCLET": "CRIT DMG > HP%"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -6307,10 +6638,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/nahida",
-          "priority": null,
+          "priority": "ER > EM > CRIT Rate = CRIT DMG",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -6444,13 +6786,7 @@
           ]
         },
         {
-          "weight": 0.7,
-          "keys": [
-            "ATK_PERCENT"
-          ]
-        },
-        {
-          "weight": 0.4,
+          "weight": 0.8,
           "keys": [
             "ELEMENTAL_MASTERY"
           ]
@@ -6458,6 +6794,7 @@
         {
           "weight": 0.3,
           "keys": [
+            "ATK_PERCENT",
             "ENERGY_RECHARGE"
           ]
         }
@@ -6465,10 +6802,10 @@
       "weights": {
         "CRIT_RATE": 1,
         "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.7,
+        "ATK_PERCENT": 0.3,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0.4,
+        "ELEMENTAL_MASTERY": 0.8,
         "ENERGY_RECHARGE": 0.3,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -6525,14 +6862,11 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight ATK% 0.70, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": [
-          "we weight ATK% 0.70, guide does not list it",
-          "guide ranks EM above CR, we weight 0.40 vs 1.00",
-          "guide ranks EM above CD, we weight 0.40 vs 1.00"
+          "guide ranks EM above CR, we weight 0.80 vs 1.00",
+          "guide ranks EM above CD, we weight 0.80 vs 1.00"
         ]
       }
     },
@@ -6554,7 +6888,7 @@
           ]
         },
         {
-          "weight": 0.5,
+          "weight": 0.8,
           "keys": [
             "ENERGY_RECHARGE"
           ]
@@ -6573,7 +6907,7 @@
         "HP_PERCENT": 0.9,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.2,
-        "ENERGY_RECHARGE": 0.5,
+        "ENERGY_RECHARGE": 0.8,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -6609,16 +6943,19 @@
         },
         "game8": {
           "url": "https://game8.co/games/Genshin-Impact/archives/393054",
-          "priority": "ATK% > Energy Recharge > ATK",
+          "priority": "HP% > CRIT Rate > CRIT DMG > Energy Recharge%",
           "tiers": [
             [
-              "ATK_PERCENT"
+              "HP_PERCENT"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "CRIT_DMG"
             ],
             [
               "ENERGY_RECHARGE"
-            ],
-            [
-              "ATK_PERCENT"
             ]
           ],
           "unknown": [],
@@ -6626,16 +6963,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide ranks ER above HP%, we weight 0.50 vs 0.90"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists ATK%, we weight it 0.00",
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it",
-          "we weight HP% 0.90, guide does not list it"
-        ]
+        "game8": []
       }
     },
     {
@@ -6645,31 +6975,31 @@
         {
           "weight": 1,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
+            "ATK_PERCENT"
           ]
         },
         {
           "weight": 0.8,
           "keys": [
-            "ATK_PERCENT"
+            "ENERGY_RECHARGE"
           ]
         },
         {
-          "weight": 0.3,
+          "weight": 0.2,
           "keys": [
-            "ENERGY_RECHARGE"
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 1,
-        "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.8,
+        "CRIT_RATE": 0.2,
+        "CRIT_DMG": 0.2,
+        "ATK_PERCENT": 1,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0,
-        "ENERGY_RECHARGE": 0.3,
+        "ENERGY_RECHARGE": 0.8,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -6720,15 +7050,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
-        ]
+        "game8": []
       }
     },
     {
@@ -6779,10 +7103,24 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/nilou",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "HP% > HP > EM",
+          "mainStats": {
+            "SANDS": "HP%",
+            "GOBLET": "HP%",
+            "CIRCLET": "HP%"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -6815,7 +7153,10 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "we weight CR 0.60, guide does not list it",
+          "we weight CD 0.60, guide does not list it"
+        ],
         "kqm": [],
         "game8": [
           "we weight CR 0.60, guide does not list it",
@@ -6925,6 +7266,7 @@
         {
           "weight": 0.5,
           "keys": [
+            "ATK_PERCENT",
             "ENERGY_RECHARGE"
           ]
         }
@@ -6932,7 +7274,7 @@
       "weights": {
         "CRIT_RATE": 0.9,
         "CRIT_DMG": 0.9,
-        "ATK_PERCENT": 0,
+        "ATK_PERCENT": 0.5,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 1,
         "ELEMENTAL_MASTERY": 0,
@@ -7005,13 +7347,106 @@
       "flags": {
         "prydwen": [],
         "kqm": [
-          "guide lists ATK%, we weight it 0.00",
-          "guide lists flat ATK, we weight it 0.00",
-          "guide ranks ATK% above flat DEF, we weight 0.00 vs 0.20"
+          "guide lists flat ATK, we weight it 0.00"
         ],
-        "game8": [
-          "guide lists ATK%, we weight it 0.00"
-        ]
+        "game8": []
+      }
+    },
+    {
+      "name": "Odette",
+      "avatarId": "10000150",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        },
+        {
+          "weight": 0.8,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "ELEMENTAL_MASTERY",
+            "ENERGY_RECHARGE"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 1,
+        "CRIT_DMG": 1,
+        "ATK_PERCENT": 0.8,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0.3,
+        "ENERGY_RECHARGE": 0.3,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.32,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/odette",
+          "priority": "ATK% = CRIT Rate = CRIT DMG > EM",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "ATK%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ATK_PERCENT",
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": "https://keqingmains.com/odette/",
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606893",
+          "priority": "CRIT DMG > CRIT Rate > ATK% > Elemental Mastery",
+          "tiers": [
+            [
+              "CRIT_DMG"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": []
       }
     },
     {
@@ -7202,27 +7637,33 @@
           ]
         },
         {
-          "weight": 0.7,
+          "weight": 0.6,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.5,
           "keys": [
             "HEALING_BONUS"
           ]
         },
         {
-          "weight": 0.6,
+          "weight": 0.3,
           "keys": [
-            "ENERGY_RECHARGE"
+            "CRIT_RATE"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.3,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 1,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0,
         "ENERGY_RECHARGE": 0.6,
-        "HEALING_BONUS": 0.7,
+        "HEALING_BONUS": 0.5,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
         "FLAT_ATK": 0.3,
@@ -7280,15 +7721,11 @@
       },
       "flags": {
         "prydwen": [
-          "guide lists CR, we weight it 0.00",
-          "we weight ER 0.60, guide does not list it",
-          "we weight Heal 0.70, guide does not list it"
+          "we weight ER 0.60, guide does not list it"
         ],
         "kqm": [],
         "game8": [
-          "guide lists CR, we weight it 0.00",
-          "guide lists CD, we weight it 0.00",
-          "we weight Heal 0.70, guide does not list it"
+          "guide lists CD, we weight it 0.00"
         ]
       }
     },
@@ -7334,10 +7771,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/raiden-shogun",
-          "priority": null,
+          "priority": "CRIT Rate = CRIT DMG > ER > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -7563,15 +8011,15 @@
           ]
         },
         {
-          "weight": 0.35,
+          "weight": 0.4,
           "keys": [
-            "ENERGY_RECHARGE"
+            "ELEMENTAL_MASTERY"
           ]
         },
         {
-          "weight": 0.2,
+          "weight": 0.3,
           "keys": [
-            "ELEMENTAL_MASTERY"
+            "ENERGY_RECHARGE"
           ]
         }
       ],
@@ -7581,8 +8029,8 @@
         "ATK_PERCENT": 1,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0.2,
-        "ENERGY_RECHARGE": 0.35,
+        "ELEMENTAL_MASTERY": 0.4,
+        "ENERGY_RECHARGE": 0.3,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 1,
@@ -7650,9 +8098,7 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide ranks EM above ER, we weight 0.20 vs 0.35"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": []
       }
@@ -7949,10 +8395,27 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/shenhe",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "ER > ATK% > ATK > CRIT Rate",
+          "mainStats": {
+            "SANDS": "ATK% / Energy Recharge",
+            "GOBLET": "ATK%",
+            "CIRCLET": "ATK% / CRIT Rate"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "CRIT_RATE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -8385,16 +8848,19 @@
         },
         "game8": {
           "url": "https://game8.co/games/Genshin-Impact/archives/305862",
-          "priority": "ATK% > CRIT Rate > CRIT DMG > Elemental Mastery",
+          "priority": "CRIT DMG > CRIT Rate > ATK% > Energy Recharge > Elemental Mastery",
           "tiers": [
             [
-              "ATK_PERCENT"
+              "CRIT_DMG"
             ],
             [
               "CRIT_RATE"
             ],
             [
-              "CRIT_DMG"
+              "ATK_PERCENT"
+            ],
+            [
+              "ENERGY_RECHARGE"
             ],
             [
               "ELEMENTAL_MASTERY"
@@ -8408,8 +8874,7 @@
         "prydwen": [],
         "kqm": [],
         "game8": [
-          "guide ranks ATK% above CR, we weight 0.80 vs 1.00",
-          "guide ranks ATK% above CD, we weight 0.80 vs 1.00"
+          "guide ranks ER above EM, we weight 0.20 vs 0.40"
         ]
       }
     },
@@ -8575,6 +9040,97 @@
       }
     },
     {
+      "name": "Valeriy",
+      "avatarId": "10000137",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.7,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "CRIT_RATE"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 0.3,
+        "CRIT_DMG": 0,
+        "ATK_PERCENT": 0.7,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0,
+        "ENERGY_RECHARGE": 1,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.28,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/valeriy",
+          "priority": "ER > ATK% > CRIT Rate",
+          "mainStats": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "CRIT_RATE"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": null,
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606889",
+          "priority": "ATK% > ATK > Energy Recharge",
+          "tiers": [
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": [
+          "guide ranks ATK% above ER, we weight 0.70 vs 1.00"
+        ]
+      }
+    },
+    {
       "name": "Varesa",
       "avatarId": "10000111",
       "ours": [
@@ -8646,8 +9202,11 @@
         },
         "game8": {
           "url": "https://game8.co/games/Genshin-Impact/archives/500244",
-          "priority": "CRIT DMG > CRIT Rate > ATK% > Energy Recharge > Elemental Mastery",
+          "priority": "Energy Recharge (only until requirement) > CRIT DMG > CRIT Rate > ATK% > Elemental Mastery",
           "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
             [
               "CRIT_DMG"
             ],
@@ -8656,9 +9215,6 @@
             ],
             [
               "ATK_PERCENT"
-            ],
-            [
-              "ENERGY_RECHARGE"
             ],
             [
               "ELEMENTAL_MASTERY"
@@ -8671,9 +9227,7 @@
       "flags": {
         "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide ranks ER above EM, we weight 0.20 vs 0.40"
-        ]
+        "game8": []
       }
     },
     {
@@ -8782,29 +9336,24 @@
           ]
         },
         {
-          "weight": 0.8,
-          "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
-          ]
-        },
-        {
           "weight": 0.7,
           "keys": [
+            "CRIT_RATE",
+            "ATK_PERCENT",
             "ENERGY_RECHARGE"
           ]
         },
         {
-          "weight": 0.6,
+          "weight": 0.5,
           "keys": [
-            "ATK_PERCENT"
+            "CRIT_DMG"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0.8,
-        "CRIT_DMG": 0.8,
-        "ATK_PERCENT": 0.6,
+        "CRIT_RATE": 0.7,
+        "CRIT_DMG": 0.5,
+        "ATK_PERCENT": 0.7,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 1,
@@ -8819,10 +9368,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/venti",
-          "priority": null,
+          "priority": "ER > CRIT Rate = CRIT DMG > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -8873,16 +9433,204 @@
         }
       },
       "flags": {
-        "prydwen": [],
-        "kqm": [
-          "guide lists flat ATK, we weight it 0.10",
-          "guide ranks ATK% above CD, we weight 0.60 vs 0.80"
+        "prydwen": [
+          "we weight EM 1.00, guide does not list it",
+          "guide ranks CD above ATK%, we weight 0.50 vs 0.70"
         ],
+        "kqm": [
+          "guide lists flat ATK, we weight it 0.10"
+        ],
+        "game8": []
+      }
+    },
+    {
+      "name": "Vesna",
+      "avatarId": "10000143",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        },
+        {
+          "weight": 0.75,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
+        },
+        {
+          "weight": 0.2,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 1,
+        "CRIT_DMG": 1,
+        "ATK_PERCENT": 0.75,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0.4,
+        "ENERGY_RECHARGE": 0.2,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.3,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/vesna",
+          "priority": "CRIT Rate = CRIT DMG > ATK% > EM > ER",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "ATK%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": null,
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606901",
+          "priority": "CRIT DMG > CRIT Rate > ATK% > Elemental Mastery",
+          "tiers": [
+            [
+              "CRIT_DMG"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": []
+      }
+    },
+    {
+      "name": "Vodyanitsa",
+      "avatarId": "10000140",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "HP_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.2,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 0.2,
+        "CRIT_DMG": 0.2,
+        "ATK_PERCENT": 0,
+        "HP_PERCENT": 1,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0,
+        "ENERGY_RECHARGE": 0,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0,
+        "FLAT_HP": 0.3,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/vodyanitsa",
+          "priority": "HP% > HP",
+          "mainStats": {
+            "SANDS": "HP%",
+            "GOBLET": "HP%",
+            "CIRCLET": "HP%"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "HP_PERCENT"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": "https://keqingmains.com/vodyanitsa/",
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606400",
+          "priority": "HP% > Energy Recharge",
+          "tiers": [
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
         "game8": [
-          "guide ranks ER above CR, we weight 0.70 vs 0.80",
-          "guide ranks ER above CD, we weight 0.70 vs 0.80",
-          "guide ranks ATK% above CR, we weight 0.60 vs 0.80",
-          "guide ranks ATK% above CD, we weight 0.60 vs 0.80"
+          "guide lists ER, we weight it 0.00"
         ]
       }
     },
@@ -9323,12 +10071,7 @@
         {
           "weight": 1,
           "keys": [
-            "DEF_PERCENT"
-          ]
-        },
-        {
-          "weight": 0.8,
-          "keys": [
+            "DEF_PERCENT",
             "ENERGY_RECHARGE"
           ]
         },
@@ -9346,7 +10089,7 @@
         "HP_PERCENT": 0,
         "DEF_PERCENT": 1,
         "ELEMENTAL_MASTERY": 0,
-        "ENERGY_RECHARGE": 0.8,
+        "ENERGY_RECHARGE": 1,
         "HEALING_BONUS": 0.4,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -9795,19 +10538,19 @@
       "avatarId": "10000077",
       "ours": [
         {
+          "weight": 0.9,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
           "weight": 0.8,
           "keys": [
             "HP_PERCENT"
           ]
         },
         {
-          "weight": 0.7,
-          "keys": [
-            "ENERGY_RECHARGE"
-          ]
-        },
-        {
-          "weight": 0.6,
+          "weight": 0.5,
           "keys": [
             "HEALING_BONUS"
           ]
@@ -9815,19 +10558,20 @@
         {
           "weight": 0.3,
           "keys": [
+            "CRIT_RATE",
             "ELEMENTAL_MASTERY"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.3,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 0.8,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.3,
-        "ENERGY_RECHARGE": 0.7,
-        "HEALING_BONUS": 0.6,
+        "ENERGY_RECHARGE": 0.9,
+        "HEALING_BONUS": 0.5,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
         "FLAT_ATK": 0,
@@ -9891,17 +10635,10 @@
       "flags": {
         "prydwen": [],
         "kqm": [
-          "guide lists CR, we weight it 0.00",
-          "we weight Heal 0.60, guide does not list it",
-          "guide ranks CR above HP%, we weight 0.00 vs 0.80",
-          "guide ranks CR above flat HP, we weight 0.00 vs 0.20",
-          "guide ranks CR above EM, we weight 0.00 vs 0.30"
+          "guide ranks CR above HP%, we weight 0.30 vs 0.80"
         ],
         "game8": [
-          "guide lists CR, we weight it 0.00",
-          "we weight Heal 0.60, guide does not list it",
-          "guide ranks CR above EM, we weight 0.00 vs 0.30",
-          "guide ranks CR above HP%, we weight 0.00 vs 0.80",
+          "guide ranks CR above HP%, we weight 0.30 vs 0.80",
           "guide ranks EM above HP%, we weight 0.30 vs 0.80"
         ]
       }
@@ -10104,30 +10841,31 @@
         {
           "weight": 1,
           "keys": [
-            "ELEMENTAL_MASTERY"
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         },
         {
           "weight": 0.8,
           "keys": [
-            "ENERGY_RECHARGE"
+            "ELEMENTAL_MASTERY"
           ]
         },
         {
           "weight": 0.4,
           "keys": [
-            "HP_PERCENT"
+            "ENERGY_RECHARGE"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
-        "CRIT_DMG": 0,
+        "CRIT_RATE": 1,
+        "CRIT_DMG": 1,
         "ATK_PERCENT": 0,
-        "HP_PERCENT": 0.4,
+        "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 1,
-        "ENERGY_RECHARGE": 0.8,
+        "ELEMENTAL_MASTERY": 0.8,
+        "ENERGY_RECHARGE": 0.4,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
@@ -10184,22 +10922,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists CR, we weight it 0.00",
-          "guide lists CD, we weight it 0.00",
-          "we weight ER 0.80, guide does not list it",
-          "guide ranks CR above EM, we weight 0.00 vs 1.00",
-          "guide ranks CD above EM, we weight 0.00 vs 1.00"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists CR, we weight it 0.00",
-          "guide lists CD, we weight it 0.00",
-          "guide ranks CR above EM, we weight 0.00 vs 1.00",
-          "guide ranks CR above ER, we weight 0.00 vs 0.80",
-          "guide ranks CD above EM, we weight 0.00 vs 1.00",
-          "guide ranks CD above ER, we weight 0.00 vs 0.80"
-        ]
+        "game8": []
       }
     },
     {
@@ -10217,10 +10942,16 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "CRIT_RATE"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.4,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 0,
@@ -10280,13 +11011,8 @@
       },
       "flags": {
         "prydwen": [],
-        "kqm": [
-          "guide lists CR, we weight it 0.00",
-          "guide ranks CR above flat DEF, we weight 0.00 vs 0.30"
-        ],
-        "game8": [
-          "guide lists CR, we weight it 0.00"
-        ]
+        "kqm": [],
+        "game8": []
       }
     },
     {
@@ -10296,20 +11022,14 @@
         {
           "weight": 1,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
-          ]
-        },
-        {
-          "weight": 0.9,
-          "keys": [
             "HP_PERCENT"
           ]
         },
         {
-          "weight": 0.5,
+          "weight": 0.6,
           "keys": [
-            "ATK_PERCENT"
+            "CRIT_RATE",
+            "CRIT_DMG"
           ]
         },
         {
@@ -10317,13 +11037,19 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "ATK_PERCENT"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 1,
-        "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.5,
-        "HP_PERCENT": 0.9,
+        "CRIT_RATE": 0.6,
+        "CRIT_DMG": 0.6,
+        "ATK_PERCENT": 0.3,
+        "HP_PERCENT": 1,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0,
         "ENERGY_RECHARGE": 0.4,
@@ -10337,10 +11063,24 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/zhongli",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "HP% > HP > CRIT Rate",
+          "mainStats": {
+            "SANDS": "HP%",
+            "GOBLET": "HP%",
+            "CIRCLET": "HP% / CRIT Rate"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "CRIT_RATE"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -10377,14 +11117,16 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "we weight CD 0.60, guide does not list it"
+        ],
         "kqm": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
+          "we weight CR 0.60, guide does not list it",
+          "we weight CD 0.60, guide does not list it"
         ],
         "game8": [
-          "we weight CR 1.00, guide does not list it",
-          "we weight CD 1.00, guide does not list it"
+          "we weight CR 0.60, guide does not list it",
+          "we weight CD 0.60, guide does not list it"
         ]
       }
     },
@@ -10410,6 +11152,12 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
         }
       ],
       "weights": {
@@ -10418,7 +11166,7 @@
         "ATK_PERCENT": 0,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0.75,
-        "ELEMENTAL_MASTERY": 0,
+        "ELEMENTAL_MASTERY": 0.3,
         "ENERGY_RECHARGE": 0.4,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -10484,14 +11232,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists EM, we weight it 0.00"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists EM, we weight it 0.00",
-          "guide ranks EM above ER, we weight 0.00 vs 0.40"
-        ]
+        "game8": []
       }
     }
   ]

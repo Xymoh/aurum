@@ -152,6 +152,8 @@ its first frame). Icons no guide lists any more are removed.
 npm run refresh                       # everything
 npm run refresh -- --only=hsr,hsr-weights
 npm run refresh -- --skip=locale
+npm run check-weights                 # weights that contradict their best guide, all three games
+npm run check-weights -- --accept=Mona   # ours is right: hide it until either side changes
 ```
 
 The individual steps:

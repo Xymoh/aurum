@@ -1,0 +1,8 @@
+{
+  "Genshin": {
+    "10000034": "Noelle: KQM \"ER% (until requirement) > CRIT > DEF% > ATK% > Flat DEF > Flat ATK\", guide lists flat ATK, we weight it 0.00",
+    "10000035": "Qiqi: Prydwen \"ATK% > CRIT Rate\", we weight ER 0.60, guide does not list it",
+    "10000072": "Candace: KQM \"ER% (until requirement) > CRIT Rate = CRIT DMG > ATK% > HP% ≥ EM\", guide lists EM, we weight it 0.00; guide ranks CR above HP%, we weight 0.70 vs 0.80; guide ranks CD above HP%, we weight 0.70 vs 0.80; guide ranks ATK% above HP%, we weight 0.40 vs 0.80",
+    "10000077": "Yaoyao: KQM \"ER% > CRIT Rate* > HP% > Flat HP / EM\", guide ranks CR above HP%, we weight 0.30 vs 0.80"
+  }
+}

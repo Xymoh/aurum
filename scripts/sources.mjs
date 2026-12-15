@@ -70,17 +70,42 @@ function sourcePath(game, source, part = null) {
 }
 
 /**
+ * Fields a run read for fewer than half the characters the last run had them
+ * for, as "weapons 98 -> 0". That is a site that changed its layout or blocked
+ * us, not one that deleted its guides. Fields with little to lose are ignored.
+ */
+export function collapsedFields(previous, next) {
+  const covered = (characters, field) =>
+    Object.values(characters).filter((entry) => {
+      const value = entry[field];
+      return Array.isArray(value) ? value.length > 0 : value !== null && value !== undefined;
+    }).length;
+  const fields = new Set(Object.values(previous).flatMap((entry) => Object.keys(entry)));
+  return [...fields].flatMap((field) => {
+    const had = covered(previous, field);
+    const has = covered(next, field);
+    return had >= 10 && has < had / 2 ? [`${field} ${had} -> ${has}`] : [];
+  });
+}
+
+/**
  * Writes one source's entries for a game. With `merge`, entries already in
  * the file survive unless this run read them again (an `--only` run).
+ * Without it, a run that lost most of a field throws and the file stays, so a
+ * broken importer fails its refresh step instead of emptying the published picks.
  */
 export function writeSource(game, source, characters, { merge = false, part = null } = {}) {
   const file = sourcePath(game, source, part);
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  const previous =
-    merge && fs.existsSync(file)
-      ? (JSON.parse(fs.readFileSync(file, "utf8")).characters ?? {})
-      : {};
-  const all = { ...previous, ...characters };
+  const previous = fs.existsSync(file)
+    ? (JSON.parse(fs.readFileSync(file, "utf8")).characters ?? {})
+    : {};
+  const lost = merge ? [] : collapsedFields(previous, characters);
+  if (lost.length)
+    throw new Error(
+      `${source} (${game}) lost most of: ${lost.join(", ")}. The site's layout has probably changed; kept the last good read. If the loss is real, delete ${path.relative(ROOT, file)} and run again.`,
+    );
+  const all = { ...(merge ? previous : {}), ...characters };
   fs.writeFileSync(
     file,
     JSON.stringify({ source, fetchedAt: new Date().toISOString(), characters: all }, null, 2) +

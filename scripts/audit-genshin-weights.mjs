@@ -16,6 +16,9 @@
  * turning "ER (until requirement) > CR = CD > ATK%" into numbers is a
  * judgement call the script should not make silently.
  *
+ * `npm run refresh` runs this, and check-weights.mjs reads the report for its
+ * summary. With --only, the other characters keep their last result.
+ *
  * Usage: node scripts/audit-genshin-weights.mjs [--skip-prydwen] [--only=Name,Name]
  * Output: plans/genshin-weight-audit.md and plans/genshin-weight-audit.json
  * ──────────────────────────────────────────────────────────────────
@@ -23,7 +26,8 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { collapsedFields } from "./sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -44,7 +48,7 @@ const GO = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/genshin-optimize
 
 /** Weight keys, and the many ways guides spell them. */
 const STAT_ALIASES = [
-  ["CRIT_RATE", /^(crit(ical)?\s*rate|cr|crit%|crit rate%)$/i],
+  ["CRIT_RATE", /^(crit(ical)?\s*rate%?|cr|crit%)$/i],
   ["CRIT_DMG", /^(crit(ical)?\s*(dmg|damage)|cd|crit dmg%)$/i],
   ["ATK_PERCENT", /^(atk%?|attack%?)$/i],
   ["HP_PERCENT", /^(hp%?)$/i],
@@ -62,6 +66,7 @@ function normaliseStat(token) {
     .replace(/\(.*?\)/g, "")
     .replace(/\[.*?\]/g, "")
     .replace(/[*†]/g, "")
+    .replace(/\s+until\s.*$/i, "")
     .replace(/\s+/g, " ")
     .trim();
   if (!t) return null;
@@ -73,7 +78,7 @@ function normaliseStat(token) {
  * "ER (until requirement) > CRIT Rate = CRIT DMG > ATK%" -> [["ENERGY_RECHARGE"], ["CRIT_RATE","CRIT_DMG"], ["ATK_PERCENT"]]
  * Unrecognised tokens are kept in `unknown` so nothing is silently dropped.
  */
-function parsePriority(text) {
+export function parsePriority(text) {
   const unknown = [];
   // "ER (until requirement)" is a threshold, not a rank: the guide is saying
   // "get enough, then stop", which our ER caution models separately. Noted
@@ -81,6 +86,11 @@ function parsePriority(text) {
   const erThreshold =
     /\bER%?\s*\((?:until|to|up to)[^)]*\)|\bER%?\s*(?:until|to) (?:requirement|req)/i.test(text);
   const tiers = text
+    // "(ER% until requirement) > …" is a stat in brackets; any other bracket is a
+    // note, dropped before its own "/" can split it.
+    .replace(/^\s*\((ER[^)]*)\)/i, "$1")
+    .replace(/\([^)]*\)/g, "")
+    .replace(/crit rate\s*\/\s*dmg%?/gi, "CRIT")
     .split(/\s*(?:>|>>|→|＞)\s*/)
     .map((tier) =>
       tier.split(/\s*(?:=|≈|≥|>=|\/|~)\s*/).flatMap((tok) => {
@@ -138,7 +148,7 @@ function fmtTiers(tiers) {
  *  - a stat we weight at 0.6+ that the guide does not list at all
  *  - a guide stat ranked above another that we rank clearly below it
  */
-function compare(weights, guideTiers, erThreshold = false) {
+export function compare(weights, guideTiers, erThreshold = false) {
   const flags = [];
   const rank = new Map();
   guideTiers.forEach((tier, i) => tier.forEach((k) => rank.set(k, i)));
@@ -401,6 +411,25 @@ async function main() {
 
   await prydwen?.close();
 
+  const old = fs.existsSync(OUT_JSON) ? JSON.parse(fs.readFileSync(OUT_JSON, "utf8")).results : [];
+  if (ONLY.length) {
+    results.push(...old.filter((r) => !ONLY.includes(r.name)));
+    results.sort((a, b) => a.name.localeCompare(b.name));
+  } else if (!SKIP_PRYDWEN) {
+    const read = (rows) =>
+      Object.fromEntries(
+        rows.map((r) => [
+          r.name,
+          Object.fromEntries(Object.entries(r.sources).map(([s, info]) => [s, info.priority])),
+        ]),
+      );
+    const lost = collapsedFields(read(old), read(results));
+    if (lost.length)
+      throw new Error(
+        `Lost most of: ${lost.join(", ")}. A site's layout has probably changed; kept the last report.`,
+      );
+  }
+
   fs.writeFileSync(
     OUT_JSON,
     JSON.stringify({ generatedAt: new Date().toISOString(), results }, null, 2),
@@ -447,7 +476,9 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

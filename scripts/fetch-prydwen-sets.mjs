@@ -13,10 +13,11 @@
  * order, stat lines and priorities. Commentary, relative DPS figures, usage
  * and appearance rates and tier ratings are read past, never stored.
  *
- * Every guide's build tab renders the same blocks:
+ * The two sections are laid out differently. Star Rail's pages are ranked
+ * tables and labelled panels with their own class names (extractHsrGuide).
+ * Zenless' build tab is blocks under headings (extractGuide), its sets read
+ * from the text:
  *
- *   BEST RELIC SETS            1 / <Name> (4-PC) / … / 2 / <Name> (2-PC)
- *   Best Planetary Sets        1 / <Name> (2-PC) / …
  *   BEST DISK DRIVES SETS      1 / <Name> (4-PC) / … / 2P / <Name> / (Recommended)
  *
  * Set names are matched against each game's sets table; anything that does
@@ -33,8 +34,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { substatTiers } from "./fetch-game8-guides.mjs";
 import { endgameFigure, trimQualifiers } from "./guide-figures.mjs";
-import { emptyEntry, launchBrowser, writeSource } from "./sources.mjs";
+import { emptyEntry, launchBrowser, readSources, writeSource } from "./sources.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -80,16 +82,6 @@ const HSR = {
   weapons: JSON.parse(
     fs.readFileSync(path.join(ROOT, "src", "hsr", "data", "light-cones.json"), "utf8"),
   ),
-  /** Guide headings, matched against each `.content-header`'s text. */
-  headings: {
-    weapons: /^best light cones?$/i,
-    stats: /^(best|relic|main) stats$/i,
-    endgame: /endgame stats/i,
-    traces: /^traces? priority$/i,
-    synergy: /^synerg/i,
-    // The first mode's rows (Memory of Chaos); the switcher renders one mode at a time.
-    teams: /^teams$/i,
-  },
   sets: Object.fromEntries(
     Object.entries(
       JSON.parse(fs.readFileSync(path.join(ROOT, "src", "hsr", "data", "sets.json"), "utf8")),
@@ -101,6 +93,7 @@ const HSR = {
    * Trailblazer has a pair per Path, March 7th has a Path-change form.
    */
   aliases: {
+    aha: "aeon aha",
     "march 7th the hunt": "march 7th|Rogue",
     "march 7th": "march 7th|Knight",
     "march 7th evernight": "evernight",
@@ -111,22 +104,11 @@ const HSR = {
     "trailblazer remembrance": "trailblazer caelus|Memory",
     "trailblazer elation": "trailblazer caelus|Elation",
   },
-  parse(text) {
-    const relicBlock = block(
-      text,
-      /BEST RELIC SETS/i,
-      /Best Planetary Sets|BEST PLANAR|BEST STATS|RELIC STATS/i,
-    );
-    const planarBlock = block(
-      text,
-      /Best Planetary Sets|BEST PLANAR SETS/i,
-      /Best Specialist|BEST STATS|RELIC STATS|MAIN STATS/i,
-    );
-    return {
-      relicSets: rankedPicks(relicBlock).slice(0, MAX_RANKS),
-      ornamentSets: rankedPicks(planarBlock).slice(0, MAX_RANKS),
-    };
-  },
+  extract: extractHsrGuide,
+  parse: (_text, guide) => ({
+    relicSets: hsrSetPicks(guide.relicSets ?? [], 4),
+    ornamentSets: hsrSetPicks(guide.ornamentSets ?? [], 2),
+  }),
 };
 
 const ZZZ = {
@@ -138,6 +120,8 @@ const ZZZ = {
   weapons: JSON.parse(
     fs.readFileSync(path.join(ROOT, "src", "zzz", "data", "weapons.json"), "utf8"),
   ),
+  extract: extractGuide,
+  /** Guide headings, matched against each `.content-header`'s text. */
   headings: {
     // The block also names the team the figures were calculated with
     // ("Dialyn + Yesterday Calls"); only the ranked accordions are picks.
@@ -176,22 +160,18 @@ function block(text, startRe, endRe) {
 }
 
 /**
- * "1 / Name (4-PC) / … / 2 / Name (2-PC)" -> [[{name, pieces}], …] in rank
- * order. The "Flex" rank, a list of 2-piece bonuses to mix, is skipped: it
- * is advice for when you have nothing, not a recommendation.
+ * Star Rail's ranked rows, each the set names it stacks -> [[{name, pieces}], …].
+ * One name is the full set, two are a 2 + 2. A "Flex" row lists 2-piece
+ * bonuses to mix: advice for when you have nothing, not a recommendation.
  */
-function rankedPicks(text) {
-  const picks = [];
-  // Damage dealers are ranked by a relative DPS figure ("100.00%") rather
-  // than a number; both shapes are read.
-  const re = /^\s*(\d+(?:\.\d+)?%?)\s*\n+\s*(.+?) \((4|2)-PC\)\s*$/gm;
-  let m;
-  while ((m = re.exec(text))) {
-    const name = m[2].trim();
-    if (/^flex$/i.test(name)) continue;
-    picks.push([{ name, pieces: Number(m[3]) }]);
-  }
-  return picks;
+export function hsrSetPicks(rows, full) {
+  return rows
+    .filter(
+      (names) =>
+        (names.length === 1 || names.length === 2) && !names.some((n) => /^flex$/i.test(n)),
+    )
+    .map((names) => names.map((name) => ({ name, pieces: names.length === 1 ? full : 2 })))
+    .slice(0, MAX_RANKS);
 }
 
 /**
@@ -317,6 +297,86 @@ function extractGuide(wanted) {
   return out;
 }
 
+/**
+ * A Star Rail substat line -> tiers of scorer keys. Targets ("SPD to 200 or
+ * more", "CRIT Rate until 100% in combat") are cut to the stat, and of two
+ * bracketed builds ("[SPD > EHR] or [SPD > HP%]") the first is read.
+ */
+export function hsrSubstats(line, unknown = new Set()) {
+  const first = line.match(/^\s*\[([^\]]+)\]/)?.[1] ?? line;
+  return substatTiers("hsr", [first.replace(/\s+(?:until+|to)\s[^>=≥/]*/gi, " ")], unknown);
+}
+
+/**
+ * Runs in the page: Star Rail's layout, returned in extractGuide's shape plus
+ * the ranked set rows. The "Specialist" tables have no ranks and are skipped.
+ * Self-contained for the same reason.
+ */
+function extractHsrGuide() {
+  const clean = (s) => (s ?? "").replace(/\s+/g, " ").trim();
+  const linkOf = (a) => ({
+    slug: (a.getAttribute("href") ?? "")
+      .replace(/[?#].*$/, "")
+      .replace(/\/$/, "")
+      .split("/")
+      .pop(),
+    name: clean(a.querySelector(".hsr-synergy-name, .hsr-team-member-name")?.textContent),
+  });
+  const ranked = (card, title) =>
+    [...document.querySelectorAll(card)]
+      .filter((c) => title.test(clean(c.querySelector(".hsr-build-card-title")?.textContent)))
+      .flatMap((c) => [...c.querySelectorAll(".hsr-rank-table.is-ranked tbody tr")]);
+  const setRows = (title) =>
+    ranked(".hsr-relic-card", title).map((row) =>
+      [...row.querySelectorAll(".hsr-gear-name")].map((n) => clean(n.textContent)),
+    );
+  // "SPD > CRIT RATE = CRIT DMG": each panel labels its strip with the whole line.
+  const boxes = (panel, label) =>
+    [...document.querySelectorAll(`.${panel} .hsr-priority-strip`)].map((strip) => ({
+      label,
+      value: clean(strip.getAttribute("aria-label")),
+    }));
+
+  const written = [...document.querySelectorAll(".hsr-character-teams .hsr-team-members")];
+  const common = [...document.querySelectorAll("#hsr-common-teams-panel .lineup")];
+  // Spelled as the other guides do, so the vote does not list one stat twice.
+  const statLabel = (s) =>
+    clean(s)
+      .replace(/^speed$/i, "SPD")
+      .replace(/^crit\b/i, "CRIT");
+
+  return {
+    sections: {
+      weapons: {
+        weapons: ranked(".hsr-light-cone-card", /ranking$/i).map((row) => ({
+          name: clean(row.querySelector(".hsr-gear-name")?.textContent),
+          refinement: clean(row.querySelector(".hsr-gear-badge")?.textContent),
+        })),
+      },
+      stats: { boxes: boxes("substats-panel", "Substats") },
+      traces: { boxes: boxes("skills-panel", "Skills priority") },
+      endgame: {
+        items: [...document.querySelectorAll(".hsr-endgame-row")].map((row) => ({
+          text: `${statLabel(row.querySelector(".hsr-stat-tile")?.textContent)}: ${clean(row.querySelector(".value")?.textContent)}`,
+          sub: [],
+        })),
+        lists: 1,
+      },
+      synergy: { links: [...document.querySelectorAll("a.hsr-synergy-heading")].map(linkOf) },
+      teams: {
+        // The guide's own teams, or the first mode's common lineups when it names none.
+        teams: (written.length ? written : common).map((row) =>
+          [...row.querySelectorAll('a[href*="/characters/"]')].map(linkOf),
+        ),
+      },
+    },
+    relicSets: setRows(/^best relic sets$/i),
+    ornamentSets: setRows(/^best planetary sets$/i),
+    role: clean(document.querySelector(".hsr-rating-role .hsr-role-chip")?.textContent) || null,
+    updated: clean(document.querySelector(".freshness strong")?.textContent) || null,
+  };
+}
+
 /** Zenless's skill-order icons. Anything else is reported, not guessed. */
 const ORDER_ICONS = {
   "angles-right": ">",
@@ -436,10 +496,14 @@ const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "
 /**
  * The guide's own "Last updated" date -> YYYY-MM-DD. Prydwen prints it as
  * day/month-name/year, the month short or long ("31/May/2026",
- * "09/September/2026"). Anything else is null, and the caller reports it.
+ * "09/September/2026"), or on Star Rail's pages "November 28, 2026".
+ * Anything else is null, and the caller reports it.
  */
 export function guideDate(raw) {
-  const m = (raw ?? "").trim().match(/^(\d{1,2})[\/\s.-]+([a-z]{3,})\.?[\/\s.-]+(\d{4})$/i);
+  const m = (raw ?? "")
+    .trim()
+    .replace(/^([a-z]+) (\d{1,2}), (\d{4})$/i, "$2 $1 $3")
+    .match(/^(\d{1,2})[\/\s.-]+([a-z]{3,})\.?[\/\s.-]+(\d{4})$/i);
   if (!m) return null;
   const month = MONTHS.indexOf(m[2].slice(0, 3).toLowerCase()) + 1;
   const day = Number(m[1]);
@@ -460,7 +524,7 @@ async function settle(page) {
  * and the raw "Last updated" date from the page's title block (not the
  * update tracker further down, whose dates are per section).
  */
-async function readBuildTab(page, url, headings) {
+async function readBuildTab(page, url, { extract, headings = {} }) {
   await page.goto(url, { waitUntil: "domcontentloaded" });
   await settle(page);
   await page.waitForTimeout(DELAY_MS);
@@ -483,11 +547,11 @@ async function readBuildTab(page, url, headings) {
   });
   const wanted = Object.fromEntries(Object.entries(headings).map(([k, re]) => [k, re.source]));
   // A page whose layout breaks the extractor still yields its sets.
-  const guide = await page.evaluate(extractGuide, wanted).catch((err) => {
+  const guide = await page.evaluate(extract, wanted).catch((err) => {
     console.log(`\n    picks not read: ${err.message.split("\n")[0]}`);
     return { sections: {}, role: null };
   });
-  return { text, guide, updated };
+  return { text, guide, updated: guide.updated ?? updated };
 }
 
 async function run(game, page) {
@@ -585,8 +649,8 @@ async function run(game, page) {
 
     process.stdout.write(`  ${prydwenName.padEnd(28)} `);
     const source = `${BASE}/${game.section}/characters/${slug}`;
-    const { text, guide, updated } = await readBuildTab(page, source, game.headings);
-    const parsed = game.parse(text);
+    const { text, guide, updated } = await readBuildTab(page, source, game);
+    const parsed = game.parse(text, guide);
     const sourceUpdated = guideDate(updated);
     if (updated === null) undated.push(prydwenName);
     else if (!sourceUpdated) badDates.push(`${prydwenName} ("${updated}")`);
@@ -668,6 +732,8 @@ async function run(game, page) {
   // One entry per character in the local cache; scripts/consensus.mjs
   // publishes the vote across every site, never this file as it is.
   const entries = {};
+  const unknownStats = new Set();
+  const known = game === HSR ? (readSources("hsr").prydwen?.characters ?? {}) : {};
   for (const id of new Set([...Object.keys(picksById), ...Object.keys(characters)])) {
     const p = picksById[id];
     const { source, ...sets } = characters[id] ?? {};
@@ -682,7 +748,9 @@ async function run(game, page) {
             synergies: p.synergies,
             endgameStats: p.endgameStats,
             skillPriority: p.skillPriority,
-            tracePriority: p.tracePriority,
+            // Star Rail's pages stopped printing a trace order: the one last read stands.
+            tracePriority: p.tracePriority ?? known[id]?.tracePriority ?? null,
+            substats: p.substatLine ? hsrSubstats(p.substatLine, unknownStats) : null,
           }
         : {}),
       ...sets,
@@ -698,6 +766,8 @@ async function run(game, page) {
   });
   console.log(`
   ✔ wrote ${Object.keys(entries).length} characters to ${path.relative(ROOT, file)}`);
+  if (game === HSR && unknownStats.size)
+    console.log(`  ⚠ substats not recognised: ${[...unknownStats].join(", ")}`);
   if (unknownSets.size)
     console.log(`  ⚠ set names not in the sets table: ${[...unknownSets].join(", ")}`);
   if (unmatched.length) console.log(`  ⚠ on Prydwen but not matched: ${unmatched.join(", ")}`);

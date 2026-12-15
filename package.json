@@ -30,6 +30,7 @@
     "build-guides": "node scripts/build-genshin-guides.mjs && node scripts/build-hsr-guides.mjs && node scripts/build-zzz-guides.mjs",
     "sync-genshin-tables": "node scripts/sync-genshin-tables.mjs",
     "refresh": "node scripts/refresh.mjs",
+    "check-weights": "node scripts/check-weights.mjs",
     "audit-genshin": "node scripts/audit-genshin-weights.mjs",
     "typecheck": "tsc -b --noEmit && tsc -p tsconfig.node.json --noEmit",
     "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:run",

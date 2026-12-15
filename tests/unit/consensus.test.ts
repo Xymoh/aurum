@@ -2,8 +2,18 @@ import { describe, expect, it } from "vitest";
 // prettier-ignore
 // @ts-expect-error - plain ESM script, no type declarations
 import { consensusPicks, medianTarget, priorityLine, rankedVote, voteMainStats, voteSubstats } from "../../scripts/consensus.mjs";
+import {
+  againstAudit,
+  flatAbovePercent,
+  orderConflicts,
+  unlistedStats,
+  weightChanges,
+  // @ts-expect-error - plain ESM script, no type declarations
+} from "../../scripts/check-weights.mjs";
 // @ts-expect-error - plain ESM script, no type declarations
-import { flatAbovePercent, orderConflicts, weightChanges } from "../../scripts/check-weights.mjs";
+import { guideDate, hsrSetPicks, hsrSubstats } from "../../scripts/fetch-prydwen-sets.mjs";
+// @ts-expect-error - plain ESM script, no type declarations
+import { collapsedFields } from "../../scripts/sources.mjs";
 
 const entry = (fields: Record<string, unknown>) => ({
   name: "Test",
@@ -204,16 +214,91 @@ describe("the refresh's weight report", () => {
   });
 
   it("flags a flat stat above its percent twin, but not a flat stat on its own", () => {
-    const labels = { 12102: "ATK%", 12103: "ATK" };
     const agent = (stats: Record<string, number>) => ({ 1: { name: "A", stats } });
-    expect(flatAbovePercent(agent({ 12102: 0.5, 12103: 0.75 }), labels)).toHaveLength(1);
-    expect(flatAbovePercent(agent({ 12102: 0.75, 12103: 0.75 }), labels)).toEqual([]);
-    expect(flatAbovePercent(agent({ 12103: 0.25 }), labels)).toEqual([]);
+    expect(flatAbovePercent(agent({ 12102: 0.5, 12103: 0.75 }))).toHaveLength(1);
+    expect(flatAbovePercent(agent({ 12102: 0.75, 12103: 0.75 }))).toEqual([]);
+    expect(flatAbovePercent(agent({ 12103: 0.25 }))).toEqual([]);
   });
 
   it("lists moved weights, including ones that appeared or vanished", () => {
     const before = { 1: { name: "A", stats: { x: 1, y: 0.5 } }, 2: { name: "B", stats: { x: 1 } } };
     const after = { 1: { name: "A", stats: { x: 1, z: 0.25 } }, 2: { name: "B", stats: { x: 1 } } };
     expect(weightChanges(before, after)).toEqual(["A (1): y 0.5 -> 0, z 0 -> 0.25"]);
+  });
+});
+
+describe("weights against the guide, Star Rail and Genshin", () => {
+  it("flags a heavy stat the guide never names, but not a light or flat one", () => {
+    const tiers = [["SpeedDelta"], ["CriticalChanceBase"]];
+    const weights = {
+      SpeedDelta: 1,
+      BreakDamageAddedRatioBase: 1,
+      AttackDelta: 1,
+      HPAddedRatio: 0.25,
+    };
+    expect(unlistedStats(tiers, weights)).toEqual(["BreakDamageAddedRatioBase"]);
+  });
+
+  it("reads Genshin from Prydwen, else KQM, never Game8 alone, and ignores ER's rank", () => {
+    const table = {
+      1: { name: "A", stats: { CRIT_RATE: 1, CRIT_DMG: 1, HP_PERCENT: 0.8, ENERGY_RECHARGE: 0.5 } },
+    };
+    const row = (sources: Record<string, string>) => [
+      {
+        avatarId: "1",
+        sources: Object.fromEntries(
+          Object.entries(sources).map(([s, priority]) => [s, { priority }]),
+        ),
+      },
+    ];
+    expect(againstAudit(row({ kqm: "(ER% until requirement) > CRIT > HP%" }), table)).toEqual({});
+    expect(againstAudit(row({ game8: "HP% > CRIT Rate > CRIT DMG" }), table)).toEqual({});
+    const found = againstAudit(
+      row({ prydwen: "HP% > CRIT Rate = CRIT DMG > ER", kqm: "ER > CRIT > HP%" }),
+      table,
+    );
+    expect(found["1"]).toContain("Prydwen");
+    expect(found["1"]).toContain("guide ranks HP% above CR");
+  });
+});
+
+describe("Prydwen's Star Rail pages", () => {
+  it("cuts targets from a substat line and reads the first of two builds", () => {
+    expect(hsrSubstats("SPD to 200 or more > HP% > CRIT DMG >= Effect RES")).toEqual([
+      ["SpeedDelta"],
+      ["HPAddedRatio"],
+      ["CriticalDamageBase"],
+      ["StatusResistanceBase"],
+    ]);
+    expect(hsrSubstats("[SPD > EHR] or [SPD > HP%]")).toEqual([
+      ["SpeedDelta"],
+      ["StatusProbabilityBase"],
+    ]);
+  });
+
+  it("reads one set as full, two as 2 + 2, and skips Flex rows", () => {
+    expect(hsrSetPicks([["A"], ["B", "C"], ["D", "Flex"]], 4)).toEqual([
+      [{ name: "A", pieces: 4 }],
+      [
+        { name: "B", pieces: 2 },
+        { name: "C", pieces: 2 },
+      ],
+    ]);
+  });
+
+  it("reads both date styles", () => {
+    expect(guideDate("November 28, 2026")).toBe("2026-11-28");
+    expect(guideDate("31/May/2026")).toBe("2026-05-31");
+  });
+});
+
+describe("an importer whose site changed", () => {
+  it("names the fields that emptied, and lets small changes through", () => {
+    const roster = (n: number, weapons: string[]) =>
+      Object.fromEntries(Array.from({ length: n }, (_, i) => [i, { weapons, role: null }]));
+    expect(collapsedFields(roster(98, ["x"]), {})).toEqual(["weapons 98 -> 0"]);
+    expect(collapsedFields(roster(98, ["x"]), roster(98, []))).toEqual(["weapons 98 -> 0"]);
+    expect(collapsedFields(roster(98, ["x"]), roster(90, ["x"]))).toEqual([]);
+    expect(collapsedFields({}, roster(3, ["x"]))).toEqual([]);
   });
 });

@@ -14,7 +14,7 @@
  * is listed at the end; their page shows game data until a later refresh.
  *
  * The summary also lists every character whose weights moved and any whose
- * order contradicts Prydwen's, then runs the checks a deploy runs
+ * weights contradict their best guide (check-weights.mjs), then runs the checks a deploy runs
  * (`npm run check`), so a bad refresh is caught before it is pushed.
  *
  * Usage: npm run refresh
@@ -32,8 +32,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { flatAbovePercent, prydwenConflicts, weightChanges } from "./check-weights.mjs";
-import { ZZZ_LABELS } from "./consensus.mjs";
+import { checkWeights, flatAbovePercent, readWeights, weightChanges } from "./check-weights.mjs";
 import { guideBehindKit } from "./guide-kit.mjs";
 import { TRAVELER_ELEMENTS, TRAVELER_IDS, travelerId, travelerName } from "./genshin-traveler.mjs";
 
@@ -107,6 +106,11 @@ const STEPS = [
     label: "Combine every guide's picks into the published ones",
     script: "consensus.mjs",
   },
+  {
+    id: "genshin-audit",
+    label: "Genshin substat priorities to check our weights against (Prydwen, KQM, Game8)",
+    script: "audit-genshin-weights.mjs",
+  },
   // The guide pages merge the picks above with game text, so they run last.
   // Genshin's builder keeps Amber's answers for a day, which would carry
   // yesterday's text into a patch-day run; the other two builders check
@@ -137,12 +141,6 @@ const readJSON = (rel) => {
     return null;
   }
 };
-
-/** A weights table as { id: { name, stats } }, the shape weightChanges() compares. */
-const weightTable = (rows) =>
-  Object.fromEntries(
-    rows.filter(([id, , stats]) => id && stats).map(([id, name, stats]) => [id, { name, stats }]),
-  );
 
 function snapshot() {
   const gi = readJSON("src/data/characters.json") ?? {};
@@ -204,15 +202,7 @@ function snapshot() {
     giPicks: picked("src/data/guide-picks.json"),
     hsrPicks: picked("src/hsr/data/guide-picks.json"),
     zzzPicks: picked("src/zzz/data/guide-picks.json"),
-    weights: {
-      Genshin: weightTable(
-        Object.values(go).map((c) => [c.avatar_id, c.display_name, c.substat_weights]),
-      ),
-      "Star Rail": weightTable(
-        Object.entries(fribbels).map(([id, c]) => [id, hsr[id]?.name ?? id, c.stats]),
-      ),
-      Zenless: weightTable(Object.entries(guideZzz).map(([id, c]) => [id, c.name, c.stats])),
-    },
+    weights: readWeights(),
     giUnmatchedSets: readJSON("src/data/set-recommendations.json")?.unmatchedSets ?? [],
   };
 }
@@ -334,7 +324,7 @@ function main() {
   console.log(changed ? `\nChanged files:\n${changed}` : "\nNo data files changed.");
 
   const moved = Object.entries(after.weights)
-    .map(([game, table]) => [game, weightChanges(before.weights[game], table, ZZZ_LABELS)])
+    .map(([game, table]) => [game, weightChanges(before.weights[game], table)])
     .filter(([, lines]) => lines.length > 0);
   if (moved.length) {
     console.log("\nWeights that moved (scores change for these):");
@@ -343,18 +333,26 @@ function main() {
   }
 
   const todo = [];
-  const misread = flatAbovePercent(after.weights.Zenless, ZZZ_LABELS);
+  const misread = flatAbovePercent(after.weights.Zenless);
   if (misread.length) {
     todo.push(
       `Zenless agents with a flat stat above its % version, usually a misread guide page:\n${misread.map((c) => `      ${c}`).join("\n")}\n` +
         `    Compare the agent's Prydwen page with how scripts/fetch-zzz-weights.mjs reads it.`,
     );
   }
-  const conflicts = prydwenConflicts(after.weights.Zenless, ZZZ_LABELS);
-  if (conflicts.length) {
+  const FIX = {
+    Genshin: "src/data/character-builds.json, then re-run fetch-go-data.js",
+    // The check reads Fribbels' numbers, so it cannot see an override.
+    "Star Rail": "CHARACTER_OVERRIDES in src/hsr/weights.ts, then mark it reviewed",
+    Zenless: "ZZZ_KIT_WEIGHTS in scripts/consensus.mjs, then re-run it",
+  };
+  for (const [game, { open, reviewed }] of Object.entries(checkWeights(after.weights))) {
+    const lines = Object.values(open);
+    if (!lines.length) continue;
     todo.push(
-      `Zenless weights in a different order than Prydwen's:\n${conflicts.map((c) => `      ${c}`).join("\n")}\n` +
-        `    If Prydwen is right, add the agent to ZZZ_KIT_WEIGHTS in scripts/consensus.mjs and re-run it.`,
+      `${game} weights that contradict the guide${reviewed ? ` (${reviewed} more reviewed before)` : ""}:\n${lines.map((l) => `      ${l}`).join("\n")}\n` +
+        `    If the guide is right, correct ${FIX[game]}.\n` +
+        `    If ours is, run: npm run check-weights -- --accept=<Name>`,
     );
   }
   if (after.giUnweighted.length) {
