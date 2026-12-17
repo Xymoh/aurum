@@ -743,11 +743,23 @@
     "weapon": "Sword",
     "icon": "UI_AvatarIcon_Vesna"
   },
+  "10000147": {
+    "name": "Danica",
+    "element": "Electro",
+    "weapon": "Claymore",
+    "icon": "UI_AvatarIcon_Danica"
+  },
   "10000148": {
     "name": "Alyosha",
     "element": "Electro",
     "weapon": "Polearm",
     "icon": "UI_AvatarIcon_Alyosha"
+  },
+  "10000149": {
+    "name": "Anastasya",
+    "element": "Cryo",
+    "weapon": "Bow",
+    "icon": "UI_AvatarIcon_Anastasya"
   },
   "10000150": {
     "name": "Odette",

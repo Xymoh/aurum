@@ -7338,5 +7338,111 @@
     "region": null,
     "source": "genshin-optimizer/frzyc",
     "data_version": "allStat_gen.json - master branch"
+  },
+  "Danica": {
+    "name": "Danica",
+    "display_name": "Danica",
+    "element": "Electro",
+    "weapon_type": "Claymore",
+    "rarity": 5,
+    "avatar_id": "10000147",
+    "scaling_attribute": "",
+    "scaling_stat": "",
+    "ascension_stat": "",
+    "ascension_bonus_curve": [],
+    "substat_weights": {
+      "CRIT_RATE": 0.4,
+      "CRIT_DMG": 0.4,
+      "ATK_PERCENT": 0.9,
+      "HP_PERCENT": 0,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 0.2,
+      "ENERGY_RECHARGE": 1,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0.36,
+      "FLAT_HP": 0,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "ATK_PERCENT",
+        "ENERGY_RECHARGE"
+      ],
+      "GOBLET": [
+        "ATK_PERCENT"
+      ],
+      "CIRCLET": [
+        "ATK_PERCENT",
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    "recommended_sets": [
+      "15017",
+      "15048"
+    ],
+    "er_threshold": 140,
+    "base_stats": {
+      "hp_base": null,
+      "atk_base": null,
+      "def_base": null
+    },
+    "region": null,
+    "source": "character-builds.json (not in Genshin Optimizer yet)",
+    "data_version": "allStat_gen.json - master branch"
+  },
+  "Anastasya": {
+    "name": "Anastasya",
+    "display_name": "Anastasya",
+    "element": "Cryo",
+    "weapon_type": "Bow",
+    "rarity": 5,
+    "avatar_id": "10000149",
+    "scaling_attribute": "",
+    "scaling_stat": "",
+    "ascension_stat": "",
+    "ascension_bonus_curve": [],
+    "substat_weights": {
+      "CRIT_RATE": 1,
+      "CRIT_DMG": 1,
+      "ATK_PERCENT": 0.8,
+      "HP_PERCENT": 0,
+      "DEF_PERCENT": 0,
+      "ELEMENTAL_MASTERY": 0.3,
+      "ENERGY_RECHARGE": 0.5,
+      "HEALING_BONUS": 0,
+      "PHYSICAL_DMG": 0,
+      "ELEMENTAL_DMG": 0,
+      "FLAT_ATK": 0.32,
+      "FLAT_HP": 0,
+      "FLAT_DEF": 0
+    },
+    "main_stats_ideal": {
+      "SANDS": [
+        "ATK_PERCENT"
+      ],
+      "GOBLET": [
+        "ATK_PERCENT"
+      ],
+      "CIRCLET": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    "recommended_sets": [
+      "15049",
+      "15046"
+    ],
+    "er_threshold": null,
+    "base_stats": {
+      "hp_base": null,
+      "atk_base": null,
+      "def_base": null
+    },
+    "region": null,
+    "source": "character-builds.json (not in Genshin Optimizer yet)",
+    "data_version": "allStat_gen.json - master branch"
   }
 }

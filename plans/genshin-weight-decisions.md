@@ -55,3 +55,8 @@ Left alone:
 - **Cyno**: Prydwen ranks ATK% above EM, Game8 lists EM and no ATK%.
 - **Alyosha**: Prydwen puts crit above ATK%, Game8 the reverse.
 - **Gorou**: Prydwen ranks CRIT Rate above DEF%, Game8 DEF% first; DEF% stays on top.
+
+## 2026-12-17 new characters
+
+- **Danica**: ENERGY_RECHARGE 1, ATK_PERCENT 0.9, crit 0.4. Scored as a support: Prydwen "ER >> ATK% > flat ATK" (ATK until 4000), Game8 "ATK% > ER > CR > CD". Crit stays in for the DPS build both describe. ER target 140%: Prydwen's 140-160% with a second Electro, Game8's "at least 140%". The site shows 120%: the target read from the guides wins over this one.
+- **Anastasya** (the Tsaritsa): CRIT 1, ATK_PERCENT 0.8, ENERGY_RECHARGE 0.5, ELEMENTAL_MASTERY 0.3. Prydwen "ER > CR = CD > ATK% > EM", Game8 "CR > CD > ATK% > ER > EM" on-field and ER first off-field. No ER target, since it depends on the role.

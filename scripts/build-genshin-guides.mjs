@@ -653,7 +653,8 @@ function nameOf(id) {
 function amberKey(id, index, mismatches) {
   if (parseTravelerId(id)) return index.items[id] ? id : null;
   const entry = index.items[id];
-  if (!entry || entry.name === CHARACTERS[id].name) return entry ? id : null;
+  // Amber's list lags its own character pages on release day, so an unlisted id is still asked for.
+  if (!entry || entry.name === CHARACTERS[id].name) return id;
   const byName = Object.keys(index.items).find((k) => index.items[k].name === CHARACTERS[id].name);
   mismatches.push(
     `${id} is ${entry.name} in the game data but ${CHARACTERS[id].name} in characters.json${byName ? ` (kit taken from Amber ${byName})` : ""}`,

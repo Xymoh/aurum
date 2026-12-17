@@ -142,6 +142,9 @@ const readJSON = (rel) => {
   }
 };
 
+/** Lumine reads Aether's weights; Manekin and Manekina never appear in a showcase. */
+const UNSCORED = new Set(["10000007", "10000117", "10000118"]);
+
 function snapshot() {
   const gi = readJSON("src/data/characters.json") ?? {};
   const go = readJSON("src/data/genshin-optimizer.json") ?? {};
@@ -158,6 +161,11 @@ function snapshot() {
       .filter((id) => typeof id === "string"),
   );
   if (goIds.has("10000005")) goIds.add("10000007");
+  const weighted = new Set(
+    Object.values(go)
+      .filter((c) => c.substat_weights)
+      .map((c) => c.avatar_id),
+  );
   // The Traveler's guides are per element, on both bodies, with the picks
   // keyed on Aether's: these are the names and ids the reports need for them.
   const travelerFiles = Object.fromEntries(
@@ -177,10 +185,10 @@ function snapshot() {
       ...Object.fromEntries(Object.entries(gi).map(([id, c]) => [id, c.name])),
       ...travelerFiles,
     },
-    giUnweighted: Object.values(go)
-      // No avatar id means GO lists them before release: no showcase can hold them yet.
-      .filter((c) => !c.substat_weights && c.avatar_id)
-      .map((c) => c.display_name),
+    // Read from the roster, not from GO: GO lags releases, so the newest characters are missing there.
+    giUnweighted: Object.keys(gi)
+      .filter((id) => !weighted.has(id) && !UNSCORED.has(id))
+      .map((id) => gi[id].name),
     hsr: new Set(Object.keys(hsr)),
     hsrNames: Object.fromEntries(Object.entries(hsr).map(([id, c]) => [id, c.name])),
     hsrUnweighted: Object.keys(hsr).filter((id) => {
@@ -357,7 +365,7 @@ function main() {
   }
   if (after.giUnweighted.length) {
     todo.push(
-      `Genshin characters scoring on default weights (derived from their ascension stat): ${after.giUnweighted.join(", ")}.\n` +
+      `Genshin characters scoring on default weights (generic, or derived from their ascension stat): ${after.giUnweighted.join(", ")}.\n` +
         `    Once the guide sites cover them, run: node scripts/audit-genshin-weights.mjs --only=<Name>\n` +
         `    then add their weights and ideal main stats to src/data/character-builds.json and re-run fetch-go-data.js.`,
     );

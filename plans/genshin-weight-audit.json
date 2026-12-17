@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:48:09.735Z",
+  "generatedAt": "2026-12-17T17:31:13.395Z",
   "results": [
     {
       "name": "Aino",
@@ -550,6 +550,102 @@
             ]
           ],
           "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": []
+      }
+    },
+    {
+      "name": "Anastasya",
+      "avatarId": "10000149",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        },
+        {
+          "weight": 0.8,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.5,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 1,
+        "CRIT_DMG": 1,
+        "ATK_PERCENT": 0.8,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0.3,
+        "ENERGY_RECHARGE": 0.5,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.32,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/anastasya",
+          "priority": "ER > CRIT Rate = CRIT DMG > ATK% > EM",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "ATK%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": null,
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606902",
+          "priority": "4-Star Alternative",
+          "tiers": [],
+          "unknown": [
+            "4-Star Alternative"
+          ],
           "erThreshold": false
         }
       },
@@ -2213,6 +2309,105 @@
             ],
             [
               "HP_PERCENT"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        }
+      },
+      "flags": {
+        "prydwen": [],
+        "kqm": [],
+        "game8": []
+      }
+    },
+    {
+      "name": "Danica",
+      "avatarId": "10000147",
+      "ours": [
+        {
+          "weight": 1,
+          "keys": [
+            "ENERGY_RECHARGE"
+          ]
+        },
+        {
+          "weight": 0.9,
+          "keys": [
+            "ATK_PERCENT"
+          ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
+        },
+        {
+          "weight": 0.2,
+          "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
+        }
+      ],
+      "weights": {
+        "CRIT_RATE": 0.4,
+        "CRIT_DMG": 0.4,
+        "ATK_PERCENT": 0.9,
+        "HP_PERCENT": 0,
+        "DEF_PERCENT": 0,
+        "ELEMENTAL_MASTERY": 0.2,
+        "ENERGY_RECHARGE": 1,
+        "HEALING_BONUS": 0,
+        "PHYSICAL_DMG": 0,
+        "ELEMENTAL_DMG": 0,
+        "FLAT_ATK": 0.36,
+        "FLAT_HP": 0,
+        "FLAT_DEF": 0
+      },
+      "sources": {
+        "prydwen": {
+          "url": "https://www.prydwen.gg/genshin-impact/characters/danica",
+          "priority": "ER >> ATK% > ATK",
+          "mainStats": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
+          "unknown": [],
+          "erThreshold": false
+        },
+        "kqm": {
+          "url": null,
+          "priority": null,
+          "tiers": null,
+          "unknown": [],
+          "erThreshold": false
+        },
+        "game8": {
+          "url": "https://game8.co/games/Genshin-Impact/archives/606910",
+          "priority": "ATK% > Energy Recharge > CRIT Rate > CRIT DMG",
+          "tiers": [
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "CRIT_RATE"
+            ],
+            [
+              "CRIT_DMG"
             ]
           ],
           "unknown": [],

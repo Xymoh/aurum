@@ -90,6 +90,7 @@ export const NEVER_BUILT = new Set(["10000117", "10000118"]);
 /** The guides' short names where they are not simply a word of Enka's. */
 export const NAME_ALIASES = {
   childe: "tartaglia",
+  tsaritsa: "anastasya",
 };
 
 /**

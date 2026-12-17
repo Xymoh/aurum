@@ -1,8 +1,8 @@
 # Genshin substat weight audit
 
-Generated 2026-12-15 by scripts/audit-genshin-weights.mjs. Guides give an ordering; our table gives magnitudes. A flag means the two disagree in a way that changes a score, and someone should decide which is right.
+Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an ordering; our table gives magnitudes. A flag means the two disagree in a way that changes a score, and someone should decide which is right.
 
-65 of 122 characters flagged.
+65 of 124 characters flagged.
 
 ## Aino
 
@@ -57,6 +57,14 @@ Generated 2026-12-15 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/amber>
 - kqm: no priority found <https://keqingmains.com/amber/>
 - game8: "Energy Recharge > CRIT Rate > CRIT DMG > ATK%" -> ER > CR > CD > ATK% <https://game8.co/games/Genshin-Impact/archives/297535>
+
+## Anastasya (agrees)
+
+- Ours: CR = CD (1) > ATK% (0.8) > ER (0.5) > EM (0.3)
+- prydwen: "ER > CRIT Rate = CRIT DMG > ATK% > EM" -> ER > CR = CD > ATK% > EM <https://www.prydwen.gg/genshin-impact/characters/anastasya>
+  - main stats: ATK% / ATK% / CRIT Rate / CRIT DMG
+- kqm: not found
+- game8: "4-Star Alternative" ->  (unparsed: 4-Star Alternative) <https://game8.co/games/Genshin-Impact/archives/606902>
 
 ## Arataki Itto
 
@@ -210,6 +218,13 @@ Generated 2026-12-15 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/dahlia>
 - kqm: no priority found <https://keqingmains.com/dahlia/>
 - game8: "Energy Recharge > HP%" -> ER > HP% <https://game8.co/games/Genshin-Impact/archives/516026>
+
+## Danica (agrees)
+
+- Ours: ER (1) > ATK% (0.9) > CR = CD (0.4) > EM (0.2)
+- prydwen: "ER >> ATK% > ATK" -> ER > ATK% > ATK% <https://www.prydwen.gg/genshin-impact/characters/danica>
+- kqm: not found
+- game8: "ATK% > Energy Recharge > CRIT Rate > CRIT DMG" -> ATK% > ER > CR > CD <https://game8.co/games/Genshin-Impact/archives/606910>
 
 ## Dehya (agrees)
 

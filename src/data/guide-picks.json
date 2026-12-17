@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T08:20:37.146Z",
+  "fetchedAt": "2026-12-17T17:36:51.804Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
@@ -1036,7 +1036,7 @@
     },
     "10000024": {
       "name": "Beidou",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
@@ -1058,6 +1058,10 @@
           "refinement": null
         },
         {
+          "id": "12409",
+          "refinement": null
+        },
+        {
           "id": "12502",
           "refinement": null
         },
@@ -1066,7 +1070,7 @@
           "refinement": null
         },
         {
-          "id": "12409",
+          "id": "12510",
           "refinement": null
         },
         {
@@ -1074,11 +1078,11 @@
           "refinement": null
         },
         {
-          "id": "12510",
+          "id": "12416",
           "refinement": null
         },
         {
-          "id": "12416",
+          "id": "12512",
           "refinement": null
         }
       ],
@@ -1115,8 +1119,8 @@
           "members": [
             "10000024",
             "10000073",
-            "10000052",
-            "10000025"
+            "10000098",
+            "10000089"
           ]
         }
       ],
@@ -1337,7 +1341,7 @@
     "10000027": {
       "name": "Ningguang",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -1357,6 +1361,10 @@
           "refinement": null
         },
         {
+          "id": "14525",
+          "refinement": null
+        },
+        {
           "id": "14501",
           "refinement": null
         },
@@ -1365,15 +1373,11 @@
           "refinement": null
         },
         {
-          "id": "14405",
-          "refinement": null
-        },
-        {
           "id": "14509",
           "refinement": null
         },
         {
-          "id": "14407",
+          "id": "14405",
           "refinement": null
         },
         {
@@ -1381,7 +1385,7 @@
           "refinement": null
         },
         {
-          "id": "14514",
+          "id": "14407",
           "refinement": null
         }
       ],
@@ -1390,8 +1394,8 @@
           "name": null,
           "members": [
             "10000027",
-            "10000060",
-            "10000030",
+            "10000130",
+            "10000125",
             "10000032"
           ]
         },
@@ -1399,9 +1403,9 @@
           "name": null,
           "members": [
             "10000027",
-            "10000038",
-            "10000023",
-            "10000032"
+            "10000130",
+            "10000121",
+            "10000030"
           ]
         },
         {
@@ -2115,7 +2119,7 @@
     "10000035": {
       "name": "Qiqi",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -2169,18 +2173,25 @@
           "name": null,
           "members": [
             "10000035",
-            "10000133",
+            "10000149",
             "10000058",
             "10000131"
           ],
           "alternates": [
             [],
-            [],
             [
+              "10000133",
+              "10000150",
+              "10000086"
+            ],
+            [
+              "10000147",
+              "10000136",
               "10000024"
             ],
             [
-              "10000103"
+              "10000103",
+              "10000043"
             ]
           ]
         },
@@ -2223,10 +2234,18 @@
         {
           "name": null,
           "members": [
-            "10000026",
-            "10000076",
-            "10000032",
-            "10000035"
+            "10000035",
+            "10000133",
+            "10000058",
+            "10000131"
+          ],
+          "alternates": [
+            [],
+            [],
+            [],
+            [
+              "10000112"
+            ]
           ]
         }
       ],
@@ -2858,7 +2877,7 @@
     "10000043": {
       "name": "Sucrose",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -3050,7 +3069,7 @@
     "10000045": {
       "name": "Rosaria",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-15",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -3237,12 +3256,12 @@
     },
     "10000047": {
       "name": "Kaedehara Kazuha",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
-          "ENERGY_RECHARGE",
-          "ELEMENTAL_MASTERY"
+          "ELEMENTAL_MASTERY",
+          "ENERGY_RECHARGE"
         ],
         "GOBLET": [
           "ELEMENTAL_MASTERY"
@@ -3274,7 +3293,15 @@
           "refinement": null
         },
         {
+          "id": "11436",
+          "refinement": null
+        },
+        {
           "id": "11502",
+          "refinement": null
+        },
+        {
+          "id": "11422",
           "refinement": null
         }
       ],
@@ -4318,7 +4345,7 @@
     "10000058": {
       "name": "Yae Miko",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -4374,18 +4401,26 @@
           "name": null,
           "members": [
             "10000058",
-            "10000133",
-            "10000035",
-            "10000131"
+            "10000149",
+            "10000150",
+            "10000147"
           ],
           "alternates": [
             [],
-            [],
             [
-              "10000039"
+              "10000133",
+              "10000086",
+              "10000005-cryo"
             ],
             [
-              "10000103"
+              "10000035",
+              "10000039",
+              "10000112"
+            ],
+            [
+              "10000131",
+              "10000103",
+              "10000043"
             ]
           ]
         },
@@ -5659,7 +5694,7 @@
     "10000071": {
       "name": "Cyno",
       "sources": 3,
-      "updated": "2026-11-07",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -5713,14 +5748,17 @@
           "name": null,
           "members": [
             "10000071",
-            "10000150",
+            "10000149",
             "10000058",
             "10000137"
           ],
           "alternates": [
             [],
-            [],
             [
+              "10000150"
+            ],
+            [
+              "10000147",
               "10000148"
             ],
             [
@@ -5901,7 +5939,7 @@
     },
     "10000073": {
       "name": "Nahida",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
@@ -5925,6 +5963,10 @@
           "refinement": null
         },
         {
+          "id": "14509",
+          "refinement": null
+        },
+        {
           "id": "14416",
           "refinement": null
         },
@@ -5937,11 +5979,11 @@
           "refinement": null
         },
         {
-          "id": "14509",
+          "id": "14407",
           "refinement": null
         },
         {
-          "id": "14407",
+          "id": "14517",
           "refinement": null
         }
       ],
@@ -5977,9 +6019,17 @@
           "name": null,
           "members": [
             "10000073",
-            "10000087",
-            "10000065",
-            "10000082"
+            "10000098",
+            "10000031",
+            "10000103"
+          ],
+          "alternates": [
+            [],
+            [],
+            [
+              "10000056"
+            ],
+            []
           ]
         }
       ],
@@ -6001,7 +6051,7 @@
     "10000074": {
       "name": "Layla",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -6220,7 +6270,7 @@
     "10000076": {
       "name": "Faruzan",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE"
@@ -6270,7 +6320,7 @@
           "members": [
             "10000076",
             "10000143",
-            "10000150",
+            "10000149",
             "10000140"
           ]
         },
@@ -6964,12 +7014,11 @@
     },
     "10000083": {
       "name": "Lynette",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
-          "ELEMENTAL_MASTERY",
           "ENERGY_RECHARGE"
         ],
         "GOBLET": [
@@ -7003,11 +7052,15 @@
           "refinement": null
         },
         {
+          "id": "11417",
+          "refinement": null
+        },
+        {
           "id": "11413",
           "refinement": null
         },
         {
-          "id": "11417",
+          "id": "11502",
           "refinement": null
         }
       ],
@@ -7066,9 +7119,17 @@
           "name": null,
           "members": [
             "10000083",
-            "10000031",
-            "10000024",
-            "10000025"
+            "10000096",
+            "10000032",
+            "10000030"
+          ],
+          "alternates": [
+            [],
+            [],
+            [],
+            [
+              "10000023"
+            ]
           ]
         }
       ],
@@ -7316,7 +7377,7 @@
     "10000086": {
       "name": "Wriothesley",
       "sources": 3,
-      "updated": "2026-11-07",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -7370,19 +7431,23 @@
           "name": null,
           "members": [
             "10000086",
-            "10000150",
+            "10000149",
             "10000058",
-            "10000024"
+            "10000147"
           ],
           "alternates": [
             [],
-            [],
             [
+              "10000150"
+            ],
+            [
+              "10000024",
               "10000136"
             ],
             [
               "10000035",
-              "10000039"
+              "10000039",
+              "10000148"
             ]
           ]
         },
@@ -7558,7 +7623,7 @@
     "10000088": {
       "name": "Charlotte",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-24",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -7653,7 +7718,7 @@
     "10000089": {
       "name": "Furina",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-24",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -8024,10 +8089,6 @@
           "refinement": null
         },
         {
-          "id": "12511",
-          "refinement": null
-        },
-        {
           "id": "12430",
           "refinement": null
         },
@@ -8036,11 +8097,15 @@
           "refinement": null
         },
         {
+          "id": "12511",
+          "refinement": null
+        },
+        {
           "id": "12405",
           "refinement": null
         },
         {
-          "id": "12426",
+          "id": "12516",
           "refinement": null
         }
       ],
@@ -8473,7 +8538,7 @@
     "10000096": {
       "name": "Arlecchino",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-01",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9075,7 +9140,7 @@
     "10000101": {
       "name": "Kinich",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-24",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9191,7 +9256,7 @@
     "10000102": {
       "name": "Mualani",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-24",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -9244,16 +9309,16 @@
           "name": null,
           "members": [
             "10000102",
-            "10000089",
-            "10000023",
-            "10000103"
+            "10000041",
+            "10000106",
+            "10000131"
           ]
         },
         {
           "name": null,
           "members": [
             "10000102",
-            "10000072",
+            "10000089",
             "10000023",
             "10000103"
           ]
@@ -9303,7 +9368,7 @@
     "10000103": {
       "name": "Xilonen",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-19",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -9400,7 +9465,7 @@
     "10000104": {
       "name": "Chasca",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-24",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9453,9 +9518,9 @@
           "name": null,
           "members": [
             "10000104",
-            "10000106",
-            "10000105",
-            "10000107"
+            "10000116",
+            "10000125",
+            "10000150"
           ]
         },
         {
@@ -9471,8 +9536,8 @@
           "name": null,
           "members": [
             "10000104",
-            "10000123",
-            "10000031",
+            "10000106",
+            "10000105",
             "10000107"
           ]
         },
@@ -9973,7 +10038,7 @@
     "10000109": {
       "name": "Yumemizuki Mizuki",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -10027,13 +10092,14 @@
           "name": null,
           "members": [
             "10000109",
-            "10000150",
+            "10000149",
             "10000140",
             "10000043"
           ],
           "alternates": [
             [],
             [
+              "10000150",
               "10000005-cryo"
             ],
             [
@@ -10189,7 +10255,7 @@
     "10000111": {
       "name": "Varesa",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-11-19",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10726,7 +10792,7 @@
     },
     "10000115": {
       "name": "Dahlia",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
@@ -10759,19 +10825,19 @@
           "refinement": null
         },
         {
-          "id": "11403",
-          "refinement": null
-        },
-        {
-          "id": "11426",
-          "refinement": null
-        },
-        {
           "id": "11516",
           "refinement": null
         },
         {
-          "id": "11306",
+          "id": "11403",
+          "refinement": null
+        },
+        {
+          "id": "11503",
+          "refinement": null
+        },
+        {
+          "id": "11426",
           "refinement": null
         }
       ],
@@ -10798,8 +10864,8 @@
           "name": null,
           "members": [
             "10000115",
-            "10000049",
-            "10000025",
+            "10000075",
+            "10000076",
             "10000032"
           ]
         },
@@ -10807,8 +10873,8 @@
           "name": null,
           "members": [
             "10000115",
-            "10000075",
-            "10000076",
+            "10000049",
+            "10000025",
             "10000032"
           ]
         }
@@ -11058,8 +11124,8 @@
     },
     "10000120": {
       "name": "Flins",
-      "sources": 2,
-      "updated": "2026-11-06",
+      "sources": 3,
+      "updated": "2026-11-08",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -11099,11 +11165,11 @@
           "refinement": null
         },
         {
-          "id": "13501",
+          "id": "13424",
           "refinement": null
         },
         {
-          "id": "13424",
+          "id": "13504",
           "refinement": null
         }
       ],
@@ -11125,6 +11191,49 @@
               "10000031"
             ],
             []
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000120",
+            "10000116",
+            "10000060",
+            "10000043"
+          ],
+          "alternates": [
+            [],
+            [],
+            [
+              "10000041"
+            ],
+            []
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000120",
+            "10000116",
+            "10000089",
+            "10000103"
+          ],
+          "alternates": [
+            [],
+            [],
+            [],
+            [
+              "10000124"
+            ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000120",
+            "10000031",
+            "10000125",
+            "10000043"
           ]
         }
       ],
@@ -11158,7 +11267,7 @@
     "10000121": {
       "name": "Aino",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -11272,7 +11381,7 @@
     "10000122": {
       "name": "Nefer",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-03",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -11379,7 +11488,7 @@
     },
     "10000123": {
       "name": "Durin",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-11-06",
       "mainStats": {
         "SANDS": [
@@ -11413,11 +11522,11 @@
           "refinement": null
         },
         {
-          "id": "11515",
+          "id": "11424",
           "refinement": null
         },
         {
-          "id": "11424",
+          "id": "11515",
           "refinement": null
         },
         {
@@ -11425,7 +11534,7 @@
           "refinement": null
         },
         {
-          "id": "11414",
+          "id": "11401",
           "refinement": null
         }
       ],
@@ -11460,9 +11569,19 @@
           "name": null,
           "members": [
             "10000123",
-            "10000020",
+            "10000111",
             "10000031",
             "10000090"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000052",
+              "10000020",
+              "10000029"
+            ],
+            [],
+            []
           ]
         }
       ],
@@ -11706,8 +11825,8 @@
     },
     "10000126": {
       "name": "Zibai",
-      "sources": 2,
-      "updated": "2026-11-06",
+      "sources": 3,
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -11734,11 +11853,11 @@
           "refinement": null
         },
         {
-          "id": "11516",
+          "id": "11302",
           "refinement": null
         },
         {
-          "id": "11302",
+          "id": "11516",
           "refinement": null
         },
         {
@@ -11746,11 +11865,11 @@
           "refinement": null
         },
         {
-          "id": "11515",
+          "id": "11415",
           "refinement": null
         },
         {
-          "id": "11415",
+          "id": "11515",
           "refinement": null
         }
       ],
@@ -11804,6 +11923,23 @@
             "10000055",
             "10000130"
           ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000126",
+            "10000130",
+            "10000055",
+            "10000125"
+          ],
+          "alternates": [
+            [],
+            [],
+            [
+              "10000103"
+            ],
+            []
+          ]
         }
       ],
       "synergies": [],
@@ -11836,7 +11972,7 @@
     "10000127": {
       "name": "Illuga",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -11935,7 +12071,7 @@
     "10000128": {
       "name": "Varka",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-04",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -12224,7 +12360,7 @@
     "10000130": {
       "name": "Linnea",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -12237,7 +12373,7 @@
           "CRIT_DMG"
         ]
       },
-      "role": "Lunar-Crystallize Sub-DPS",
+      "role": "Sub-DPS",
       "weapons": [
         {
           "id": "15516",
@@ -12252,11 +12388,11 @@
           "refinement": null
         },
         {
-          "id": "15503",
+          "id": "15507",
           "refinement": null
         },
         {
-          "id": "15507",
+          "id": "15503",
           "refinement": null
         },
         {
@@ -12264,11 +12400,11 @@
           "refinement": null
         },
         {
-          "id": "15402",
-          "refinement": null
+          "id": "15436",
+          "refinement": 5
         },
         {
-          "id": "15511",
+          "id": "15402",
           "refinement": null
         }
       ],
@@ -12280,24 +12416,18 @@
             "10000126",
             "10000125",
             "10000127"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "10000130",
-            "10000091",
-            "10000125",
-            "10000089"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "10000130",
-            "10000057",
-            "10000125",
-            "10000055"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000091",
+              "10000057"
+            ],
+            [],
+            [
+              "10000089",
+              "10000055"
+            ]
           ]
         },
         {
@@ -12306,6 +12436,32 @@
             "10000126",
             "10000121",
             "10000055",
+            "10000130"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000126",
+            "10000130",
+            "10000125",
+            "10000055"
+          ],
+          "alternates": [
+            [],
+            [],
+            [],
+            [
+              "10000127"
+            ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000122",
+            "10000119",
+            "10000125",
             "10000130"
           ]
         }
@@ -12340,7 +12496,7 @@
     "10000131": {
       "name": "Nicole",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-04",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -12589,7 +12745,7 @@
     "10000133": {
       "name": "Sandrone",
       "sources": 3,
-      "updated": "2026-11-07",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -12643,8 +12799,8 @@
           "members": [
             "10000133",
             "10000058",
-            "10000150",
-            "10000148"
+            "10000149",
+            "10000147"
           ],
           "alternates": [
             [],
@@ -12652,11 +12808,23 @@
               "10000136"
             ],
             [
+              "10000150",
               "10000112"
             ],
             [
+              "10000035",
+              "10000148",
               "10000131"
             ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000133",
+            "10000150",
+            "10000058",
+            "10000148"
           ]
         },
         {
@@ -12694,25 +12862,6 @@
               "10000112"
             ]
           ]
-        },
-        {
-          "name": null,
-          "members": [
-            "10000133",
-            "10000058",
-            "10000035",
-            "10000112"
-          ],
-          "alternates": [
-            [],
-            [],
-            [],
-            [
-              "10000131",
-              "10000024",
-              "10000039"
-            ]
-          ]
         }
       ],
       "synergies": [],
@@ -12745,7 +12894,7 @@
     "10000136": {
       "name": "Mitya",
       "sources": 2,
-      "updated": "2026-11-10",
+      "updated": "2026-12-09",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -12760,6 +12909,10 @@
       },
       "role": "Stellar Conduct DPS",
       "weapons": [
+        {
+          "id": "14525",
+          "refinement": null
+        },
         {
           "id": "14521",
           "refinement": null
@@ -12777,19 +12930,15 @@
           "refinement": null
         },
         {
-          "id": "14518",
-          "refinement": null
-        },
-        {
           "id": "14402",
           "refinement": null
         },
         {
-          "id": "14432",
+          "id": "14518",
           "refinement": null
         },
         {
-          "id": "14517",
+          "id": "14432",
           "refinement": null
         }
       ],
@@ -12799,8 +12948,8 @@
           "members": [
             "10000136",
             "10000058",
-            "10000150",
-            "10000137"
+            "10000149",
+            "10000147"
           ],
           "alternates": [
             [],
@@ -12809,12 +12958,23 @@
               "10000086"
             ],
             [
+              "10000150",
               "10000005-cryo"
             ],
             [
+              "10000137",
               "10000148",
               "10000035"
             ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000136",
+            "10000137",
+            "10000058",
+            "10000150"
           ]
         }
       ],
@@ -12844,10 +13004,11 @@
     "10000137": {
       "name": "Valeriy",
       "sources": 2,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
-          "ATK_PERCENT"
+          "ATK_PERCENT",
+          "ENERGY_RECHARGE"
         ],
         "GOBLET": [
           "ATK_PERCENT"
@@ -12871,6 +13032,10 @@
           "refinement": null
         },
         {
+          "id": "11425",
+          "refinement": null
+        },
+        {
           "id": "11432",
           "refinement": null
         },
@@ -12879,7 +13044,7 @@
           "refinement": null
         },
         {
-          "id": "11425",
+          "id": "11517",
           "refinement": null
         }
       ],
@@ -12889,7 +13054,7 @@
           "members": [
             "10000137",
             "10000136",
-            "10000150",
+            "10000149",
             "10000058"
           ],
           "alternates": [
@@ -12898,12 +13063,22 @@
               "10000071"
             ],
             [
+              "10000150",
               "10000005-cryo"
             ],
             [
               "10000148",
               "10000035"
             ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000136",
+            "10000137",
+            "10000058",
+            "10000150"
           ]
         }
       ],
@@ -12925,7 +13100,7 @@
     "10000140": {
       "name": "Vodyanitsa",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -12987,7 +13162,7 @@
           "members": [
             "10000140",
             "10000143",
-            "10000005-cryo",
+            "10000149",
             "10000150"
           ],
           "alternates": [
@@ -12995,8 +13170,12 @@
             [
               "10000109"
             ],
-            [],
-            []
+            [
+              "10000005-cryo"
+            ],
+            [
+              "10000035"
+            ]
           ]
         },
         {
@@ -13032,7 +13211,7 @@
     "10000143": {
       "name": "Vesna",
       "sources": 2,
-      "updated": "2026-11-06",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13081,14 +13260,18 @@
           "name": null,
           "members": [
             "10000143",
+            "10000149",
             "10000150",
-            "10000005-cryo",
             "10000076"
           ],
           "alternates": [
             [],
-            [],
-            [],
+            [
+              "10000005-cryo"
+            ],
+            [
+              "10000035"
+            ],
             [
               "10000140"
             ]
@@ -13131,10 +13314,107 @@
       "skillPriority": "Elemental Skill > Elemental Burst > Normal Attack",
       "tracePriority": null
     },
+    "10000147": {
+      "name": "Danica",
+      "sources": 1,
+      "updated": "2026-12-16",
+      "mainStats": {
+        "SANDS": [
+          "ATK_PERCENT",
+          "ENERGY_RECHARGE"
+        ],
+        "GOBLET": [
+          "ATK_PERCENT"
+        ],
+        "CIRCLET": [
+          "CRIT_RATE",
+          "CRIT_DMG"
+        ]
+      },
+      "role": "Stellar-Conduct DPS",
+      "weapons": [
+        {
+          "id": "12517",
+          "refinement": null
+        },
+        {
+          "id": "12435",
+          "refinement": null
+        },
+        {
+          "id": "12511",
+          "refinement": null
+        },
+        {
+          "id": "12514",
+          "refinement": null
+        },
+        {
+          "id": "12515",
+          "refinement": null
+        },
+        {
+          "id": "12418",
+          "refinement": null
+        },
+        {
+          "id": "12436",
+          "refinement": null
+        }
+      ],
+      "teams": [
+        {
+          "name": null,
+          "members": [
+            "10000147",
+            "10000149",
+            "10000150",
+            "10000148"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000136",
+              "10000071",
+              "10000086",
+              "10000133",
+              "10000005-cryo"
+            ],
+            [],
+            [
+              "10000137",
+              "10000035"
+            ]
+          ]
+        }
+      ],
+      "synergies": [],
+      "substatLine": null,
+      "endgameStats": [
+        {
+          "label": "ATK",
+          "value": "2,300+ (On-Field) / 3,000~4,000 (Off-Field)"
+        },
+        {
+          "label": "Energy Recharge",
+          "value": "120 ~ 140% (On-Field) / 140 ~ 160% (Off-Field) / 100% ~ 110% (C1)"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "50%~60%"
+        },
+        {
+          "label": "CRIT DMG",
+          "value": "180%+"
+        }
+      ],
+      "skillPriority": "Elemental Skill > Elemental Burst > Normal Attack",
+      "tracePriority": null
+    },
     "10000148": {
       "name": "Alyosha",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -13180,21 +13460,35 @@
           "members": [
             "10000148",
             "10000133",
-            "10000150",
+            "10000149",
             "10000058"
           ],
           "alternates": [
             [],
             [
-              "10000071"
-            ],
-            [
+              "10000086",
+              "10000071",
               "10000005-cryo"
             ],
             [
+              "10000150",
+              "10000035",
+              "10000039"
+            ],
+            [
               "10000031",
+              "10000147",
               "10000043"
             ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000133",
+            "10000150",
+            "10000058",
+            "10000148"
           ]
         },
         {
@@ -13226,23 +13520,6 @@
             "10000043",
             "10000148"
           ]
-        },
-        {
-          "name": null,
-          "members": [
-            "10000133",
-            "10000005-cryo",
-            "10000035",
-            "10000148"
-          ],
-          "alternates": [
-            [
-              "10000071"
-            ],
-            [],
-            [],
-            []
-          ]
         }
       ],
       "synergies": [],
@@ -13264,10 +13541,153 @@
       "skillPriority": "Elemental Burst > Elemental Skill > Normal Attack",
       "tracePriority": null
     },
+    "10000149": {
+      "name": "Anastasya",
+      "sources": 1,
+      "updated": "2026-12-16",
+      "mainStats": {
+        "SANDS": [
+          "ATK_PERCENT"
+        ],
+        "GOBLET": [
+          "ATK_PERCENT"
+        ],
+        "CIRCLET": [
+          "CRIT_DMG",
+          "CRIT_RATE"
+        ]
+      },
+      "role": null,
+      "weapons": [
+        {
+          "id": "15517",
+          "refinement": null
+        },
+        {
+          "id": "15437",
+          "refinement": null
+        },
+        {
+          "id": "15435",
+          "refinement": null
+        },
+        {
+          "id": "15509",
+          "refinement": null
+        },
+        {
+          "id": "15507",
+          "refinement": null
+        },
+        {
+          "id": "15501",
+          "refinement": null
+        },
+        {
+          "id": "15417",
+          "refinement": null
+        }
+      ],
+      "teams": [
+        {
+          "name": null,
+          "members": [
+            "10000149",
+            "10000150",
+            "10000136",
+            "10000147"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000005-cryo"
+            ],
+            [
+              "10000058",
+              "10000024"
+            ],
+            [
+              "10000148",
+              "10000035",
+              "10000039"
+            ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000149",
+            "10000133",
+            "10000136",
+            "10000147"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000071",
+              "10000086"
+            ],
+            [
+              "10000058",
+              "10000005-cryo"
+            ],
+            [
+              "10000148",
+              "10000035",
+              "10000039"
+            ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000149",
+            "10000143",
+            "10000150",
+            "10000140"
+          ],
+          "alternates": [
+            [],
+            [
+              "10000109"
+            ],
+            [
+              "10000005-cryo"
+            ],
+            [
+              "10000076",
+              "10000043"
+            ]
+          ]
+        }
+      ],
+      "synergies": [],
+      "substatLine": null,
+      "endgameStats": [
+        {
+          "label": "ATK",
+          "value": "2,000~3,000"
+        },
+        {
+          "label": "Energy Recharge",
+          "value": "100 ~ 120% (On-Field) / 130 ~ 150% (Off-Field)"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "40%~50% (Epochal Advent) / 70~80% (Otherwise)"
+        },
+        {
+          "label": "CRIT DMG",
+          "value": "220%+"
+        }
+      ],
+      "skillPriority": "Elemental Skill > Elemental Burst > Normal Attack",
+      "tracePriority": null
+    },
     "10000150": {
       "name": "Odette",
       "sources": 3,
-      "updated": "2026-11-07",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13320,19 +13740,21 @@
           "name": null,
           "members": [
             "10000150",
-            "10000133",
-            "10000148",
+            "10000149",
+            "10000147",
             "10000058"
           ],
           "alternates": [
             [],
             [
+              "10000133",
               "10000086",
               "10000071",
               "10000136",
               "10000005-cryo"
             ],
             [
+              "10000148",
               "10000137",
               "10000131",
               "10000112",
@@ -13346,8 +13768,8 @@
           "members": [
             "10000150",
             "10000143",
-            "10000035",
-            "10000043"
+            "10000149",
+            "10000140"
           ],
           "alternates": [
             [],
@@ -13355,11 +13777,22 @@
               "10000109"
             ],
             [
+              "10000035",
               "10000005-cryo"
             ],
             [
+              "10000043",
               "10000076"
             ]
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000133",
+            "10000150",
+            "10000058",
+            "10000148"
           ]
         },
         {
@@ -13379,15 +13812,6 @@
               "10000024",
               "10000039"
             ]
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "10000086",
-            "10000150",
-            "10000058",
-            "10000131"
           ]
         }
       ],
@@ -13446,7 +13870,7 @@
           "refinement": null
         },
         {
-          "id": "11503",
+          "id": "11521",
           "refinement": null
         },
         {
@@ -13458,15 +13882,15 @@
           "refinement": null
         },
         {
+          "id": "11503",
+          "refinement": null
+        },
+        {
           "id": "11401",
           "refinement": null
         },
         {
           "id": "11518",
-          "refinement": null
-        },
-        {
-          "id": "11516",
           "refinement": null
         }
       ],
@@ -13508,7 +13932,7 @@
     "10000005-cryo": {
       "name": "Traveler (Cryo)",
       "sources": 2,
-      "updated": "2026-11-07",
+      "updated": "2026-12-16",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13524,6 +13948,10 @@
       "role": "Stellar Glimmer DPS",
       "weapons": [
         {
+          "id": "11521",
+          "refinement": null
+        },
+        {
           "id": "11505",
           "refinement": null
         },
@@ -13532,11 +13960,11 @@
           "refinement": null
         },
         {
-          "id": "11520",
+          "id": "11302",
           "refinement": null
         },
         {
-          "id": "11302",
+          "id": "11520",
           "refinement": null
         },
         {
@@ -13557,19 +13985,22 @@
           "name": null,
           "members": [
             "10000005-cryo",
-            "10000150",
+            "10000149",
             "10000058",
-            "10000148"
+            "10000147"
           ],
           "alternates": [
             [],
-            [],
             [
-              "10000136",
-              "10000043"
+              "10000150"
             ],
             [
-              "10000035"
+              "10000136"
+            ],
+            [
+              "10000148",
+              "10000035",
+              "10000043"
             ]
           ]
         },
@@ -13577,17 +14008,20 @@
           "name": null,
           "members": [
             "10000005-cryo",
-            "10000150",
+            "10000149",
             "10000143",
-            "10000043"
+            "10000140"
           ],
           "alternates": [
             [],
-            [],
+            [
+              "10000150"
+            ],
             [
               "10000109"
             ],
             [
+              "10000043",
               "10000076"
             ]
           ]
@@ -13677,15 +14111,15 @@
           "refinement": null
         },
         {
+          "id": "11521",
+          "refinement": null
+        },
+        {
           "id": "11502",
           "refinement": null
         },
         {
           "id": "11413",
-          "refinement": null
-        },
-        {
-          "id": "11306",
           "refinement": null
         }
       ],
@@ -13840,7 +14274,7 @@
           "refinement": null
         },
         {
-          "id": "11514",
+          "id": "11521",
           "refinement": null
         },
         {
@@ -13853,6 +14287,10 @@
         },
         {
           "id": "11426",
+          "refinement": null
+        },
+        {
+          "id": "11514",
           "refinement": null
         },
         {
@@ -13906,13 +14344,11 @@
     },
     "10000005-hydro": {
       "name": "Traveler (Hydro)",
-      "sources": 2,
+      "sources": 3,
       "updated": "2026-08-12",
       "mainStats": {
         "SANDS": [
-          "ATK_PERCENT",
-          "HP_PERCENT",
-          "ENERGY_RECHARGE"
+          "ATK_PERCENT"
         ],
         "GOBLET": [
           "HYDRO_DMG"
@@ -13949,6 +14385,10 @@
           "refinement": null
         },
         {
+          "id": "11521",
+          "refinement": null
+        },
+        {
           "id": "11418",
           "refinement": null
         }
@@ -13975,17 +14415,17 @@
         {
           "name": null,
           "members": [
-            "10000070",
-            "10000073",
             "10000005-hydro",
-            "10000077"
+            "10000089",
+            "10000023",
+            "10000032"
           ]
         },
         {
           "name": null,
           "members": [
+            "10000070",
             "10000073",
-            "10000052",
             "10000005-hydro",
             "10000077"
           ]
