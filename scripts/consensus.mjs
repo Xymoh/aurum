@@ -249,6 +249,22 @@ const allIds = (sources) => [
   ...new Set(Object.values(sources).flatMap((file) => Object.keys(file.characters ?? {}))),
 ];
 
+/**
+ * Sets moved to the top of a Genshin character's list, over the vote.
+ * Prydwen's Genshin set rankings are not read, so Game8 can decide alone.
+ * Danica: Game8 leads with Heart of the Furnace, but she is scored as a
+ * support, where Prydwen calls Tenacity generally her best: the team has
+ * better holders for the Furnace (Odette, Mitya, Anastasya).
+ */
+const GENSHIN_LEAD_SETS = { 10000147: "15017" };
+
+/** The ranked sets with the 4-piece of `setId` first, added if the vote lacks it. */
+export function leadWith(setId, ranked) {
+  if (!setId) return ranked;
+  const isLead = (parts) => parts.length === 1 && parts[0].setId === setId;
+  return [[{ setId, pieces: 4 }], ...ranked.filter((parts) => !isLead(parts))].slice(0, CAPS.sets);
+}
+
 function genshin(sources) {
   const picks = {};
   const sets = {};
@@ -256,7 +272,7 @@ function genshin(sources) {
     const entries = entriesFor(sources, id);
     const p = consensusPicks(entries, { mainStats: true });
     picks[id] = p;
-    const ranked = voteSets(entries, "sets");
+    const ranked = leadWith(GENSHIN_LEAD_SETS[id], voteSets(entries, "sets"));
     const erTarget = medianTarget(entries.map(({ entry }) => entry.erTarget));
     if (ranked.length) {
       sets[id] = {

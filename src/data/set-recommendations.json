@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T17:36:51.810Z",
+  "fetchedAt": "2026-12-17T17:42:52.037Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
@@ -4551,13 +4551,13 @@
       "sets": [
         [
           {
-            "setId": "15048",
+            "setId": "15017",
             "pieces": 4
           }
         ],
         [
           {
-            "setId": "15017",
+            "setId": "15048",
             "pieces": 4
           }
         ],

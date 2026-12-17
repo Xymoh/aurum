@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 // prettier-ignore
 // @ts-expect-error - plain ESM script, no type declarations
-import { consensusPicks, medianTarget, priorityLine, rankedVote, voteMainStats, voteSubstats } from "../../scripts/consensus.mjs";
+import { consensusPicks, leadWith, medianTarget, priorityLine, rankedVote, voteMainStats, voteSubstats } from "../../scripts/consensus.mjs";
 import {
   againstAudit,
   flatAbovePercent,
@@ -300,5 +300,14 @@ describe("an importer whose site changed", () => {
     expect(collapsedFields(roster(98, ["x"]), roster(98, []))).toEqual(["weapons 98 -> 0"]);
     expect(collapsedFields(roster(98, ["x"]), roster(90, ["x"]))).toEqual([]);
     expect(collapsedFields({}, roster(3, ["x"]))).toEqual([]);
+  });
+});
+
+describe("a set put first by hand", () => {
+  it("moves to the top without a duplicate, and changes nothing when there is none", () => {
+    const four = (setId: string) => [{ setId, pieces: 4 }];
+    const ranked = [four("15048"), four("15017"), four("15046")];
+    expect(leadWith("15017", ranked)).toEqual([four("15017"), four("15048"), four("15046")]);
+    expect(leadWith(undefined, ranked)).toBe(ranked);
   });
 });
