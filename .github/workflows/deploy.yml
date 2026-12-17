@@ -83,27 +83,3 @@ jobs:
           # An exact release, bumped on purpose: this step holds the API token.
           wranglerVersion: "4.146.0"
           command: pages deploy dist --project-name=aurum --branch=main --commit-hash=${{ github.sha }} --commit-dirty=true
-
-  # The old xymoh.github.io/aurum/ address: one page that forwards every
-  # path to the same path on aurumgg.com.
-  # Runs only once the new site deployed, so the old address never forwards to nothing.
-  legacy-redirect:
-    if: github.event_name != 'pull_request'
-    needs: deploy
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - run: mkdir out && cp legacy-redirect/index.html out/index.html && cp legacy-redirect/index.html out/404.html
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: out
-      - id: deployment
-        uses: actions/deploy-pages@v4

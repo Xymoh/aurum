@@ -361,9 +361,11 @@ linted, type-checked, tested and built; a push to `main` then:
    previews (Discord, X) the player's nickname, characters and splash art;
    browsers get the same app shell as before. It counts against the same
    Workers Free allowance (100k requests a day) as the relay.
-3. Republishes the old GitHub Pages address (`xymoh.github.io/aurum/`) as
-   `legacy-redirect/index.html`, which forwards every path to the same path
-   on aurumgg.com.
+
+The old GitHub Pages address (`xymoh.github.io/aurum/`) serves
+`legacy-redirect/index.html`, which forwards every path to the same path on
+aurumgg.com. Its own workflow, `legacy-redirect.yml`, republishes it only when
+that page changes.
 
 The deploy uses the same `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
 secrets as the Enka relay below; the token needs the "Cloudflare Pages:

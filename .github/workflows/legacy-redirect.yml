@@ -1,0 +1,38 @@
+name: Legacy redirect
+
+# The old xymoh.github.io/aurum/ address: one page that forwards every path to
+# the same path on aurumgg.com. GitHub Pages keeps serving the last deployed
+# copy, so this runs only when the page changes, or by hand from the Actions tab.
+on:
+  push:
+    branches: [main]
+    paths: ["legacy-redirect/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: legacy-redirect
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: mkdir out && cp legacy-redirect/index.html out/index.html && cp legacy-redirect/index.html out/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+      - id: deployment
+        uses: actions/deploy-pages@v4
