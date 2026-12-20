@@ -94,8 +94,13 @@ export function heaviest(entries, pick) {
  * Main stats per slot: ranked vote, keeping every stat within 40% of the
  * slot's best, so a stat one site lists as an alternative survives only
  * when others back it.
+ *
+ * With `keepLead`, every stat the most trusted source lists is kept too.
+ * Zenless needs that: a disc whose main stat is off the list is not graded
+ * at all, and Game8 often names one stat where Prydwen names two ("ATK% >=
+ * PEN Ratio"), which left PEN Ratio a "wrong main".
  */
-export function voteMainStats(entries, field = "mainStats") {
+export function voteMainStats(entries, field = "mainStats", { keepLead = false } = {}) {
   const slots = new Set(entries.flatMap(({ entry }) => Object.keys(entry[field] ?? {})));
   if (slots.size === 0) return null;
   const out = {};
@@ -106,7 +111,10 @@ export function voteMainStats(entries, field = "mainStats") {
         .map(({ weight, entry }) => ({ weight, items: entry[field][slot] })),
     );
     const top = ranked[0]?.score ?? 0;
-    out[slot] = ranked.filter((r) => r.score >= top * 0.4).map((r) => r.item);
+    const lead = keepLead ? (entries[0]?.entry[field]?.[slot] ?? []) : [];
+    out[slot] = ranked
+      .filter((r) => r.score >= top * 0.4 || lead.includes(r.item))
+      .map((r) => r.item);
   }
   return out;
 }
@@ -399,7 +407,8 @@ function zzz(sources) {
     const stats = voted && { ...voted, ...ZZZ_KIT_WEIGHTS[id] };
     if (stats && Object.keys(stats).length) {
       // Disc 4-6 main stats arrive as slot -> ids; the scorer keys them by number.
-      const parts = voteMainStats(entries) ?? scoring[id]?.parts ?? { 4: [], 5: [], 6: [] };
+      const parts = voteMainStats(entries, "mainStats", { keepLead: true }) ??
+        scoring[id]?.parts ?? { 4: [], 5: [], 6: [] };
       const thresholds = heaviest(entries, (e) =>
         e.thresholds && Object.keys(e.thresholds).length ? e.thresholds : null,
       );

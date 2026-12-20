@@ -87,7 +87,8 @@ function parsePriority(text) {
   const thresholds = {};
   const unknown = [];
   // "ATK/Flat ATK" spells out the flat one, so the bare name means ATK%.
-  const namesFlat = /\bflat\b/i.test(text);
+  // Only a flat ATK, HP or DEF counts: Sunna's "ATK > … > Flat PEN" means flat ATK.
+  const namesFlat = /\bflat\s*(?:atk|attack|hp|def)/i.test(text);
   const tiers = text
     .split(/\s*(?:>=|≥|>|→)\s*/)
     .map((tier) =>

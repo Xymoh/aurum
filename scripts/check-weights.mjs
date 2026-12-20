@@ -92,7 +92,11 @@ function againstPrydwen(game, table) {
   for (const [id, { name, stats }] of Object.entries(table)) {
     const tiers = guides[id]?.substats;
     if (!tiers?.length) continue;
+    const named = tiers.flat();
+    const twice = [...new Set(named.filter((s, i) => named.indexOf(s) !== i))];
     const reasons = [
+      // A guide never ranks a stat against itself: the page was misread.
+      ...twice.map((s) => `the guide line reads ${label(s)} twice, check how it was parsed`),
       ...orderConflicts(tiers, stats).map(
         ([a, b]) => `${label(a)} ${stats[a] ?? 0} below ${label(b)} ${stats[b]}`,
       ),

@@ -90,6 +90,18 @@ describe("voteMainStats", () => {
     expect(stats).toEqual({ SANDS: ["ATK_PERCENT", "ELEMENTAL_MASTERY"], GOBLET: ["PYRO_DMG"] });
   });
 
+  it("keeps every stat the most trusted source lists when asked to (Zenless)", () => {
+    // Yuzuha's disc 5: Prydwen "ATK% >= PEN Ratio", Game8 ATK% only.
+    const ballots = [
+      { weight: 3, entry: entry({ mainStats: { 5: ["12102", "23103"] } }) },
+      { weight: 2, entry: entry({ mainStats: { 5: ["12102"] } }) },
+    ];
+    expect(voteMainStats(ballots)).toEqual({ 5: ["12102"] });
+    expect(voteMainStats(ballots, "mainStats", { keepLead: true })).toEqual({
+      5: ["12102", "23103"],
+    });
+  });
+
   it("is null when no source names any", () => {
     expect(voteMainStats([{ weight: 3, entry: entry({}) }])).toBeNull();
   });
