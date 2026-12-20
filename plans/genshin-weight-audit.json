@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:31:13.395Z",
+  "generatedAt": "2026-12-17T18:22:03.829Z",
   "results": [
     {
       "name": "Aino",
@@ -8,35 +8,37 @@
         {
           "weight": 1,
           "keys": [
-            "ELEMENTAL_MASTERY"
-          ]
-        },
-        {
-          "weight": 0.7,
-          "keys": [
+            "ELEMENTAL_MASTERY",
             "ENERGY_RECHARGE"
           ]
         },
         {
-          "weight": 0.4,
+          "weight": 0.6,
           "keys": [
-            "HP_PERCENT"
+            "CRIT_RATE"
+          ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "CRIT_DMG",
+            "ATK_PERCENT"
           ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
-        "CRIT_DMG": 0,
-        "ATK_PERCENT": 0,
-        "HP_PERCENT": 0.4,
+        "CRIT_RATE": 0.6,
+        "CRIT_DMG": 0.3,
+        "ATK_PERCENT": 0.3,
+        "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 1,
-        "ENERGY_RECHARGE": 0.7,
+        "ENERGY_RECHARGE": 1,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
-        "FLAT_ATK": 0,
-        "FLAT_HP": 0.1,
+        "FLAT_ATK": 0.1,
+        "FLAT_HP": 0,
         "FLAT_DEF": 0
       },
       "sources": {
@@ -89,16 +91,11 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists CR, we weight it 0.00",
-          "guide lists ATK%, we weight it 0.00"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": [
-          "guide lists CR, we weight it 0.00",
-          "guide lists CD, we weight it 0.00",
-          "guide ranks CR above ER, we weight 0.00 vs 0.70",
-          "guide ranks CD above ER, we weight 0.00 vs 0.70"
+          "guide ranks CR above ER, we weight 0.60 vs 1.00",
+          "guide ranks CD above ER, we weight 0.30 vs 1.00"
         ]
       }
     },
@@ -156,16 +153,14 @@
           "priority": "CRIT Rate/DMG% > DEF% > (ATK% if using Burst)",
           "tiers": [
             [
-              "CRIT_RATE"
+              "CRIT_RATE",
+              "CRIT_DMG"
             ],
             [
               "DEF_PERCENT"
             ]
           ],
-          "unknown": [
-            "DMG%",
-            "(ATK% if using Burst)"
-          ],
+          "unknown": [],
           "erThreshold": false
         },
         "game8": {
@@ -188,9 +183,7 @@
       },
       "flags": {
         "prydwen": [],
-        "kqm": [
-          "we weight CD 1.00, guide does not list it"
-        ],
+        "kqm": [],
         "game8": []
       }
     },
@@ -2606,10 +2599,16 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "CRIT_RATE"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.4,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 1,
@@ -2671,13 +2670,9 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide lists CR, we weight it 0.00"
-        ],
+        "prydwen": [],
         "kqm": [],
-        "game8": [
-          "guide lists CR, we weight it 0.00"
-        ]
+        "game8": []
       }
     },
     {
@@ -3643,13 +3638,18 @@
         {
           "weight": 0.8,
           "keys": [
+            "ELEMENTAL_MASTERY"
+          ]
+        },
+        {
+          "weight": 0.6,
+          "keys": [
             "ATK_PERCENT"
           ]
         },
         {
           "weight": 0.3,
           "keys": [
-            "ELEMENTAL_MASTERY",
             "ENERGY_RECHARGE"
           ]
         }
@@ -3657,10 +3657,10 @@
       "weights": {
         "CRIT_RATE": 1,
         "CRIT_DMG": 1,
-        "ATK_PERCENT": 0.8,
+        "ATK_PERCENT": 0.6,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0.3,
+        "ELEMENTAL_MASTERY": 0.8,
         "ENERGY_RECHARGE": 0.3,
         "HEALING_BONUS": 0,
         "PHYSICAL_DMG": 0,
@@ -3725,15 +3725,13 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "guide ranks EM above ATK%, we weight 0.30 vs 0.80"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": [
+          "guide ranks ER above EM, we weight 0.30 vs 0.80",
           "guide ranks ER above CR, we weight 0.30 vs 1.00",
-          "guide ranks ER above ATK%, we weight 0.30 vs 0.80",
-          "guide ranks EM above CR, we weight 0.30 vs 1.00",
-          "guide ranks EM above ATK%, we weight 0.30 vs 0.80"
+          "guide ranks ER above ATK%, we weight 0.30 vs 0.60",
+          "guide ranks EM above CR, we weight 0.80 vs 1.00"
         ]
       }
     },
@@ -3859,10 +3857,16 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.4,
+          "keys": [
+            "CRIT_RATE"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.4,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 0,
@@ -3923,13 +3927,10 @@
       },
       "flags": {
         "prydwen": [
-          "guide lists CR, we weight it 0.00",
-          "guide ranks CR above DEF%, we weight 0.00 vs 1.00"
+          "guide ranks CR above DEF%, we weight 0.40 vs 1.00"
         ],
         "kqm": [],
-        "game8": [
-          "guide lists CR, we weight it 0.00"
-        ]
+        "game8": []
       }
     },
     {
@@ -4468,6 +4469,7 @@
         {
           "weight": 0.4,
           "keys": [
+            "ELEMENTAL_MASTERY",
             "HEALING_BONUS"
           ]
         }
@@ -4478,7 +4480,7 @@
         "ATK_PERCENT": 0.8,
         "HP_PERCENT": 0,
         "DEF_PERCENT": 0,
-        "ELEMENTAL_MASTERY": 0,
+        "ELEMENTAL_MASTERY": 0.4,
         "ENERGY_RECHARGE": 0.7,
         "HEALING_BONUS": 0.4,
         "PHYSICAL_DMG": 0,
@@ -4539,13 +4541,10 @@
       },
       "flags": {
         "prydwen": [
-          "guide lists EM, we weight it 0.00",
           "we weight CD 0.60, guide does not list it"
         ],
         "kqm": [],
-        "game8": [
-          "guide lists EM, we weight it 0.00"
-        ]
+        "game8": []
       }
     },
     {
@@ -4774,6 +4773,9 @@
           "priority": "(ER% until requirement) > ATK% > CRIT DMG > CRIT Rate",
           "tiers": [
             [
+              "ENERGY_RECHARGE"
+            ],
+            [
               "ATK_PERCENT"
             ],
             [
@@ -4783,9 +4785,7 @@
               "CRIT_RATE"
             ]
           ],
-          "unknown": [
-            "(ER% until requirement)"
-          ],
+          "unknown": [],
           "erThreshold": true
         },
         "game8": {
@@ -4808,9 +4808,7 @@
       },
       "flags": {
         "prydwen": [],
-        "kqm": [
-          "we weight ER 0.70, guide does not list it"
-        ],
+        "kqm": [],
         "game8": [
           "we weight ER 0.70, guide does not list it"
         ]
@@ -4934,6 +4932,7 @@
         {
           "weight": 0.2,
           "keys": [
+            "HP_PERCENT",
             "ELEMENTAL_MASTERY"
           ]
         }
@@ -4942,7 +4941,7 @@
         "CRIT_RATE": 1,
         "CRIT_DMG": 1,
         "ATK_PERCENT": 0.8,
-        "HP_PERCENT": 0,
+        "HP_PERCENT": 0.2,
         "DEF_PERCENT": 0,
         "ELEMENTAL_MASTERY": 0.2,
         "ENERGY_RECHARGE": 0.35,
@@ -5010,12 +5009,8 @@
       },
       "flags": {
         "prydwen": [],
-        "kqm": [
-          "guide lists HP%, we weight it 0.00"
-        ],
-        "game8": [
-          "guide lists HP%, we weight it 0.00"
-        ]
+        "kqm": [],
+        "game8": []
       }
     },
     {
@@ -5804,10 +5799,16 @@
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.3,
+          "keys": [
+            "CRIT_RATE"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0,
+        "CRIT_RATE": 0.3,
         "CRIT_DMG": 0,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 1,
@@ -5836,17 +5837,19 @@
           "priority": "ER% until requirement > HP% > CRIT Rate (w/ Favonius) > Flat HP",
           "tiers": [
             [
+              "ENERGY_RECHARGE"
+            ],
+            [
               "HP_PERCENT"
+            ],
+            [
+              "CRIT_RATE"
             ],
             [
               "FLAT_HP"
             ]
           ],
-          "unknown": [
-            "ER% until requirement",
-            "CRIT Rate (w",
-            "Favonius)"
-          ],
+          "unknown": [],
           "erThreshold": true
         },
         "game8": {
@@ -5859,9 +5862,7 @@
       },
       "flags": {
         "prydwen": [],
-        "kqm": [
-          "we weight ER 0.70, guide does not list it"
-        ],
+        "kqm": [],
         "game8": []
       }
     },
@@ -6856,6 +6857,9 @@
           "priority": "ER until requirement > as close to 900-1000 total EM as possible* > Dendro DMG% > CRIT > EM",
           "tiers": [
             [
+              "ENERGY_RECHARGE"
+            ],
+            [
               "CRIT_RATE",
               "CRIT_DMG"
             ],
@@ -6864,7 +6868,6 @@
             ]
           ],
           "unknown": [
-            "ER until requirement",
             "as close to 900-1000 total EM as possible*",
             "Dendro DMG%"
           ],
@@ -7267,22 +7270,22 @@
           ]
         },
         {
-          "weight": 0.6,
-          "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
-          ]
-        },
-        {
           "weight": 0.3,
           "keys": [
             "ENERGY_RECHARGE"
           ]
+        },
+        {
+          "weight": 0.2,
+          "keys": [
+            "CRIT_RATE",
+            "CRIT_DMG"
+          ]
         }
       ],
       "weights": {
-        "CRIT_RATE": 0.6,
-        "CRIT_DMG": 0.6,
+        "CRIT_RATE": 0.2,
+        "CRIT_DMG": 0.2,
         "ATK_PERCENT": 0,
         "HP_PERCENT": 1,
         "DEF_PERCENT": 0,
@@ -7292,7 +7295,7 @@
         "PHYSICAL_DMG": 0,
         "ELEMENTAL_DMG": 0,
         "FLAT_ATK": 0,
-        "FLAT_HP": 0.2,
+        "FLAT_HP": 0.4,
         "FLAT_DEF": 0
       },
       "sources": {
@@ -7348,16 +7351,11 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight CR 0.60, guide does not list it",
-          "we weight CD 0.60, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [],
         "game8": [
-          "we weight CR 0.60, guide does not list it",
-          "we weight CD 0.60, guide does not list it",
           "guide ranks ER above EM, we weight 0.30 vs 0.80",
-          "guide ranks flat HP above EM, we weight 0.20 vs 0.80"
+          "guide ranks flat HP above EM, we weight 0.40 vs 0.80"
         ]
       }
     },
@@ -10692,7 +10690,7 @@
           "priority": "Rotation (unless otherwise stated): Xingqiu EQ > Bennett EQ N1 > Yanfei EQ 3xN3C E C > Xingqiu EQ > Bennett EQ N1 > Yanfei E N1C 3xN3C E C",
           "tiers": [],
           "unknown": [
-            "Rotation (unless otherwise stated): Xingqiu EQ",
+            "Rotation : Xingqiu EQ",
             "Bennett EQ N1",
             "Yanfei EQ 3xN3C E C",
             "Xingqiu EQ",
@@ -10812,7 +10810,8 @@
               "ENERGY_RECHARGE"
             ],
             [
-              "CRIT_RATE"
+              "CRIT_RATE",
+              "CRIT_DMG"
             ],
             [
               "ELEMENTAL_MASTERY"
@@ -10821,9 +10820,7 @@
               "HP_PERCENT"
             ]
           ],
-          "unknown": [
-            "DMG"
-          ],
+          "unknown": [],
           "erThreshold": false
         }
       },
@@ -10833,7 +10830,10 @@
           "guide ranks CR above HP%, we weight 0.30 vs 0.80"
         ],
         "game8": [
+          "guide lists CD, we weight it 0.00",
           "guide ranks CR above HP%, we weight 0.30 vs 0.80",
+          "guide ranks CD above EM, we weight 0.00 vs 0.30",
+          "guide ranks CD above HP%, we weight 0.00 vs 0.80",
           "guide ranks EM above HP%, we weight 0.30 vs 0.80"
         ]
       }
@@ -11223,8 +11223,7 @@
         {
           "weight": 0.6,
           "keys": [
-            "CRIT_RATE",
-            "CRIT_DMG"
+            "CRIT_RATE"
           ]
         },
         {
@@ -11236,13 +11235,14 @@
         {
           "weight": 0.3,
           "keys": [
+            "CRIT_DMG",
             "ATK_PERCENT"
           ]
         }
       ],
       "weights": {
         "CRIT_RATE": 0.6,
-        "CRIT_DMG": 0.6,
+        "CRIT_DMG": 0.3,
         "ATK_PERCENT": 0.3,
         "HP_PERCENT": 1,
         "DEF_PERCENT": 0,
@@ -11286,11 +11286,12 @@
             [
               "HP_PERCENT",
               "FLAT_HP"
+            ],
+            [
+              "CRIT_RATE"
             ]
           ],
-          "unknown": [
-            "CritRate% (If using Favonious Lance)"
-          ],
+          "unknown": [],
           "erThreshold": false
         },
         "game8": {
@@ -11312,16 +11313,12 @@
         }
       },
       "flags": {
-        "prydwen": [
-          "we weight CD 0.60, guide does not list it"
-        ],
+        "prydwen": [],
         "kqm": [
-          "we weight CR 0.60, guide does not list it",
-          "we weight CD 0.60, guide does not list it"
+          "guide ranks flat HP above CR, we weight 0.20 vs 0.60"
         ],
         "game8": [
-          "we weight CR 0.60, guide does not list it",
-          "we weight CD 0.60, guide does not list it"
+          "we weight CR 0.60, guide does not list it"
         ]
       }
     },

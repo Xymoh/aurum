@@ -2,27 +2,22 @@
 
 Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an ordering; our table gives magnitudes. A flag means the two disagree in a way that changes a score, and someone should decide which is right.
 
-65 of 124 characters flagged.
+61 of 124 characters flagged.
 
 ## Aino
 
-- Ours: EM (1) > ER (0.7) > HP% (0.4)
+- Ours: EM = ER (1) > CR (0.6) > CD = ATK% (0.3)
 - prydwen: "ER >>> CRIT Rate = EM > ATK%" -> ER > CR = EM > ATK% <https://www.prydwen.gg/genshin-impact/characters/aino>
-  - ⚠ guide lists CR, we weight it 0.00
-  - ⚠ guide lists ATK%, we weight it 0.00
 - kqm: no priority found <https://keqingmains.com/aino/>
 - game8: "Elemental Mastery > CRIT Rate > CRIT DMG > Energy Recharge" -> EM > CR > CD > ER <https://game8.co/games/Genshin-Impact/archives/537903>
-  - ⚠ guide lists CR, we weight it 0.00
-  - ⚠ guide lists CD, we weight it 0.00
-  - ⚠ guide ranks CR above ER, we weight 0.00 vs 0.70
-  - ⚠ guide ranks CD above ER, we weight 0.00 vs 0.70
+  - ⚠ guide ranks CR above ER, we weight 0.60 vs 1.00
+  - ⚠ guide ranks CD above ER, we weight 0.30 vs 1.00
 
-## Albedo
+## Albedo (agrees)
 
 - Ours: CR = CD (1) > DEF% (0.9) > ER (0.3)
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/albedo>
-- kqm: "CRIT Rate/DMG% > DEF% > (ATK% if using Burst)" -> CR > DEF% (unparsed: DMG%, (ATK% if using Burst)) <https://keqingmains.com/albedo/>
-  - ⚠ we weight CD 1.00, guide does not list it
+- kqm: "CRIT Rate/DMG% > DEF% > (ATK% if using Burst)" -> CR = CD > DEF% <https://keqingmains.com/albedo/>
 - game8: "DEF% > CRIT Rate > CRIT DMG" -> DEF% > CR > CD <https://game8.co/games/Genshin-Impact/archives/312182>
 
 ## Alhaitham
@@ -242,15 +237,13 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
   - ⚠ guide ranks EM above ATK%, we weight 0.50 vs 0.70
   - ⚠ guide ranks ER above ATK%, we weight 0.20 vs 0.70
 
-## Diona
+## Diona (agrees)
 
-- Ours: HP% (1) > ER (0.8)
+- Ours: HP% (1) > ER (0.8) > CR (0.4)
 - prydwen: "ER > HP% = CRIT Rate" -> ER > HP% = CR <https://www.prydwen.gg/genshin-impact/characters/diona>
   - main stats: Energy Recharge > HP% / HP% / HP% / CRIT Rate
-  - ⚠ guide lists CR, we weight it 0.00
 - kqm: no priority found <https://keqingmains.com/diona/>
 - game8: "Energy Recharge > HP% > CRIT Rate" -> ER > HP% > CR <https://game8.co/games/Genshin-Impact/archives/305872>
-  - ⚠ guide lists CR, we weight it 0.00
 
 ## Dori
 
@@ -342,15 +335,14 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 ## Gaming
 
-- Ours: CR = CD (1) > ATK% (0.8) > EM = ER (0.3)
+- Ours: CR = CD (1) > EM (0.8) > ATK% (0.6) > ER (0.3)
 - prydwen: "ER > CRIT Rate = CRIT DMG > EM > ATK%" -> ER > CR = CD > EM > ATK% <https://www.prydwen.gg/genshin-impact/characters/gaming>
-  - ⚠ guide ranks EM above ATK%, we weight 0.30 vs 0.80
 - kqm: no priority found <https://keqingmains.com/gaming/>
 - game8: "CRIT DMG > Energy Recharge > Elemental Mastery > CRIT Rate > ATK%" -> CD > ER > EM > CR > ATK% <https://game8.co/games/Genshin-Impact/archives/437446>
+  - ⚠ guide ranks ER above EM, we weight 0.30 vs 0.80
   - ⚠ guide ranks ER above CR, we weight 0.30 vs 1.00
-  - ⚠ guide ranks ER above ATK%, we weight 0.30 vs 0.80
-  - ⚠ guide ranks EM above CR, we weight 0.30 vs 1.00
-  - ⚠ guide ranks EM above ATK%, we weight 0.30 vs 0.80
+  - ⚠ guide ranks ER above ATK%, we weight 0.30 vs 0.60
+  - ⚠ guide ranks EM above CR, we weight 0.80 vs 1.00
 
 ## Ganyu
 
@@ -362,13 +354,11 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 ## Gorou
 
-- Ours: DEF% (1) > ER (0.9)
+- Ours: DEF% (1) > ER (0.9) > CR (0.4)
 - prydwen: "ER > CRIT Rate >> DEF%" -> ER > CR > DEF% <https://www.prydwen.gg/genshin-impact/characters/gorou>
-  - ⚠ guide lists CR, we weight it 0.00
-  - ⚠ guide ranks CR above DEF%, we weight 0.00 vs 1.00
+  - ⚠ guide ranks CR above DEF%, we weight 0.40 vs 1.00
 - kqm: no priority found <https://keqingmains.com/gorou/>
 - game8: "DEF% > Energy Recharge > CRIT Rate" -> DEF% > ER > CR <https://game8.co/games/Genshin-Impact/archives/336726>
-  - ⚠ guide lists CR, we weight it 0.00
 
 ## Hu Tao (agrees)
 
@@ -420,13 +410,11 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 ## Jean
 
-- Ours: ATK% (0.8) > ER (0.7) > CR = CD (0.6) > Heal (0.4)
+- Ours: ATK% (0.8) > ER (0.7) > CR = CD (0.6) > EM = Heal (0.4)
 - prydwen: "ER > ATK% = CRIT Rate = EM" -> ER > ATK% = CR = EM <https://www.prydwen.gg/genshin-impact/characters/jean>
-  - ⚠ guide lists EM, we weight it 0.00
   - ⚠ we weight CD 0.60, guide does not list it
 - kqm: no priority found <https://keqingmains.com/jean/>
 - game8: "ATK% > Energy Recharge > CRIT DMG > CRIT Rate > Elemental Mastery" -> ATK% > ER > CD > CR > EM <https://game8.co/games/Genshin-Impact/archives/297536>
-  - ⚠ guide lists EM, we weight it 0.00
 
 ## Kachina
 
@@ -453,8 +441,7 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 - Ours: CR = CD = ATK% (0.8) > ER (0.7) > EM (0.3)
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/kaeya>
-- kqm: "(ER% until requirement) > ATK% > CRIT DMG > CRIT Rate" -> ATK% > CD > CR (unparsed: (ER% until requirement)) <https://keqingmains.com/kaeya/>
-  - ⚠ we weight ER 0.70, guide does not list it
+- kqm: "(ER% until requirement) > ATK% > CRIT DMG > CRIT Rate" -> ER > ATK% > CD > CR <https://keqingmains.com/kaeya/>
 - game8: "CRIT DMG > ATK% > CRIT Rate" -> CD > ATK% > CR <https://game8.co/games/Genshin-Impact/archives/297516>
   - ⚠ we weight ER 0.70, guide does not list it
 
@@ -468,14 +455,12 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
   - ⚠ guide ranks ER above CR, we weight 0.50 vs 0.85
   - ⚠ guide ranks ATK% above CR, we weight 0.70 vs 0.85
 
-## Kamisato Ayato
+## Kamisato Ayato (agrees)
 
-- Ours: CR = CD (1) > ATK% (0.8) > ER (0.35) > EM (0.2)
+- Ours: CR = CD (1) > ATK% (0.8) > ER (0.35) > HP% = EM (0.2)
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/kamisato-ayato>
 - kqm: "ER% (until requirement) > CRIT > ATK% > HP%" -> ER > CR = CD > ATK% > HP% <https://keqingmains.com/ayato/>
-  - ⚠ guide lists HP%, we weight it 0.00
 - game8: "Energy Recharge > CRIT Rate > CRIT DMG > ATK% > HP%" -> ER > CR > CD > ATK% > HP% <https://game8.co/games/Genshin-Impact/archives/345514>
-  - ⚠ guide lists HP%, we weight it 0.00
 
 ## Kaveh (agrees)
 
@@ -545,12 +530,11 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
   - ⚠ guide ranks CR above ER, we weight 0.50 vs 0.80
   - ⚠ guide ranks CD above ER, we weight 0.50 vs 0.80
 
-## Layla
+## Layla (agrees)
 
-- Ours: HP% (1) > ER (0.7)
+- Ours: HP% (1) > ER (0.7) > CR (0.3)
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/layla>
-- kqm: "ER% until requirement > HP% > CRIT Rate (w/ Favonius) > Flat HP" -> HP% > flat HP (unparsed: ER% until requirement, CRIT Rate (w, Favonius)) <https://keqingmains.com/layla/>
-  - ⚠ we weight ER 0.70, guide does not list it
+- kqm: "ER% until requirement > HP% > CRIT Rate (w/ Favonius) > Flat HP" -> ER > HP% > CR > flat HP <https://keqingmains.com/layla/>
 - game8: no priority found <https://game8.co/games/Genshin-Impact/archives/386486>
 
 ## Linnea (agrees)
@@ -637,7 +621,7 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 - Ours: EM (1) > CR = CD (0.9) > ER (0.4)
 - prydwen: "ER > EM > CRIT Rate = CRIT DMG" -> ER > EM > CR = CD <https://www.prydwen.gg/genshin-impact/characters/nahida>
-- kqm: "ER until requirement > as close to 900-1000 total EM as possible* > Dendro DMG% > CRIT > EM" -> CR = CD > EM (unparsed: ER until requirement, as close to 900-1000 total EM as possible*, Dendro DMG%) <https://keqingmains.com/nahida/>
+- kqm: "ER until requirement > as close to 900-1000 total EM as possible* > Dendro DMG% > CRIT > EM" -> ER > CR = CD > EM (unparsed: as close to 900-1000 total EM as possible*, Dendro DMG%) <https://keqingmains.com/nahida/>
 - game8: no priority found <https://game8.co/games/Genshin-Impact/archives/383713>
 
 ## Navia
@@ -674,17 +658,13 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 ## Nilou
 
-- Ours: HP% (1) > EM (0.8) > CR = CD (0.6) > ER (0.3)
+- Ours: HP% (1) > EM (0.8) > ER (0.3) > CR = CD (0.2)
 - prydwen: "HP% > HP > EM" -> HP% > HP% > EM <https://www.prydwen.gg/genshin-impact/characters/nilou>
   - main stats: HP% / HP% / HP%
-  - ⚠ we weight CR 0.60, guide does not list it
-  - ⚠ we weight CD 0.60, guide does not list it
 - kqm: no priority found <https://keqingmains.com/nilou/>
 - game8: "HP% > Energy Recharge > Flat HP > Elemental Mastery" -> HP% > ER > flat HP > EM <https://game8.co/games/Genshin-Impact/archives/383715>
-  - ⚠ we weight CR 0.60, guide does not list it
-  - ⚠ we weight CD 0.60, guide does not list it
   - ⚠ guide ranks ER above EM, we weight 0.30 vs 0.80
-  - ⚠ guide ranks flat HP above EM, we weight 0.20 vs 0.80
+  - ⚠ guide ranks flat HP above EM, we weight 0.40 vs 0.80
 
 ## Ningguang (agrees)
 
@@ -981,7 +961,7 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 - Ours: CR = CD (1) > ATK% (0.7) > EM (0.5) > ER (0.3)
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/yanfei>
-- kqm: "Rotation (unless otherwise stated): Xingqiu EQ > Bennett EQ N1 > Yanfei EQ 3xN3C E C > Xingqiu EQ > Bennett EQ N1 > Yanfei E N1C 3xN3C E C" ->  (unparsed: Rotation (unless otherwise stated): Xingqiu EQ, Bennett EQ N1, Yanfei EQ 3xN3C E C, Xingqiu EQ, Bennett EQ N1, Yanfei E N1C 3xN3C E C) <https://keqingmains.com/yanfei/>
+- kqm: "Rotation (unless otherwise stated): Xingqiu EQ > Bennett EQ N1 > Yanfei EQ 3xN3C E C > Xingqiu EQ > Bennett EQ N1 > Yanfei E N1C 3xN3C E C" ->  (unparsed: Rotation : Xingqiu EQ, Bennett EQ N1, Yanfei EQ 3xN3C E C, Xingqiu EQ, Bennett EQ N1, Yanfei E N1C 3xN3C E C) <https://keqingmains.com/yanfei/>
 - game8: "ATK% > CRIT DMG > CRIT Rate" -> ATK% > CD > CR <https://game8.co/games/Genshin-Impact/archives/328765>
   - ⚠ guide ranks ATK% above CD, we weight 0.70 vs 1.00
   - ⚠ guide ranks ATK% above CR, we weight 0.70 vs 1.00
@@ -992,8 +972,11 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 - prydwen: no build guide <https://www.prydwen.gg/genshin-impact/characters/yaoyao>
 - kqm: "ER% > CRIT Rate* > HP% > Flat HP / EM" -> ER > CR > HP% > flat HP = EM <https://keqingmains.com/yaoyao/>
   - ⚠ guide ranks CR above HP%, we weight 0.30 vs 0.80
-- game8: "Energy Recharge > CRIT Rate / DMG > Elemental Mastery > HP%" -> ER > CR > EM > HP% (unparsed: DMG) <https://game8.co/games/Genshin-Impact/archives/314174>
+- game8: "Energy Recharge > CRIT Rate / DMG > Elemental Mastery > HP%" -> ER > CR = CD > EM > HP% <https://game8.co/games/Genshin-Impact/archives/314174>
+  - ⚠ guide lists CD, we weight it 0.00
   - ⚠ guide ranks CR above HP%, we weight 0.30 vs 0.80
+  - ⚠ guide ranks CD above EM, we weight 0.00 vs 0.30
+  - ⚠ guide ranks CD above HP%, we weight 0.00 vs 0.80
   - ⚠ guide ranks EM above HP%, we weight 0.30 vs 0.80
 
 ## Yelan
@@ -1031,16 +1014,13 @@ Generated 2026-12-17 by scripts/audit-genshin-weights.mjs. Guides give an orderi
 
 ## Zhongli
 
-- Ours: HP% (1) > CR = CD (0.6) > ER (0.4) > ATK% (0.3)
+- Ours: HP% (1) > CR (0.6) > ER (0.4) > CD = ATK% (0.3)
 - prydwen: "HP% > HP > CRIT Rate" -> HP% > HP% > CR <https://www.prydwen.gg/genshin-impact/characters/zhongli>
   - main stats: HP% / HP% / HP% / CRIT Rate
-  - ⚠ we weight CD 0.60, guide does not list it
-- kqm: "HP%/Flat HP > CritRate% (If using Favonious Lance)" -> HP% = flat HP (unparsed: CritRate% (If using Favonious Lance)) <https://keqingmains.com/zhongli/>
-  - ⚠ we weight CR 0.60, guide does not list it
-  - ⚠ we weight CD 0.60, guide does not list it
+- kqm: "HP%/Flat HP > CritRate% (If using Favonious Lance)" -> HP% = flat HP > CR <https://keqingmains.com/zhongli/>
+  - ⚠ guide ranks flat HP above CR, we weight 0.20 vs 0.60
 - game8: "HP% > HP > Energy Recharge" -> HP% > HP% > ER <https://game8.co/games/Genshin-Impact/archives/305858>
   - ⚠ we weight CR 0.60, guide does not list it
-  - ⚠ we weight CD 0.60, guide does not list it
 
 ## Zibai (agrees)
 

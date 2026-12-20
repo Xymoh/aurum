@@ -1,19 +1,15 @@
 {
-  "fetchedAt": "2026-12-15T08:20:37.174Z",
+  "fetchedAt": "2026-12-17T18:15:31.990Z",
   "characters": {
     "1001": {
       "name": "March 7th",
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Shield",
+      "role": "Sustain",
       "weapons": [
         {
           "id": "23023",
-          "refinement": 1
-        },
-        {
-          "id": "23005",
           "refinement": 1
         },
         {
@@ -21,16 +17,16 @@
           "refinement": 5
         },
         {
-          "id": "21009",
-          "refinement": 5
+          "id": "23005",
+          "refinement": null
         },
         {
           "id": "21002",
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
+          "id": "21009",
+          "refinement": null
         },
         {
           "id": "24002",
@@ -39,15 +35,19 @@
         {
           "id": "21030",
           "refinement": null
+        },
+        {
+          "id": "21016",
+          "refinement": null
         }
       ],
       "teams": [
         {
           "name": null,
           "members": [
+            "1401",
             "1510",
-            "1507",
-            "1512",
+            "1006",
             "1001"
           ]
         },
@@ -89,19 +89,19 @@
         },
         {
           "label": "DEF",
-          "value": "1800 - 2200+ (EHR build) / 2800 - 3400+ (no freeze build)"
+          "value": "1800 - 2200+ / 2800 - 3400+"
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143 / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
-          "label": "EFFECT HIT RATE",
-          "value": "64% - 92% (recommended) / 0% (if no freeze build)"
+          "label": "Effect Hit Rate",
+          "value": "64% - 92% / 0%"
         }
       ],
       "skillPriority": "Skill > Ultimate = Talent = Basic",
@@ -112,7 +112,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Main DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "23001",
@@ -147,6 +147,15 @@
         {
           "name": null,
           "members": [
+            "1213",
+            "1002",
+            "1313",
+            "1414"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1002",
             "1207",
             "8003",
@@ -173,8 +182,8 @@
         }
       ],
       "synergies": [
-        "1313",
-        "1101"
+        "1101",
+        "1313"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -191,7 +200,7 @@
           "value": "2100 - 2500+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 75%+"
         },
         {
@@ -200,7 +209,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143 / 160"
+          "value": "Base Speed / 134 / 143 / 160"
         }
       ],
       "skillPriority": "Skill = Ultimate > Talent > Basic",
@@ -251,15 +260,6 @@
           "name": null,
           "members": [
             "1003",
-            "1504",
-            "1507",
-            "1301"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1003",
             "1009",
             "8003",
             "1110"
@@ -281,6 +281,15 @@
             "1013",
             "1309",
             "1304"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1003",
+            "1225",
+            "1303",
+            "1222"
           ]
         }
       ],
@@ -305,7 +314,7 @@
           "value": "2500 - 2900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -325,7 +334,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23043",
@@ -345,18 +354,6 @@
         },
         {
           "id": "23007",
-          "refinement": 1
-        },
-        {
-          "id": "23024",
-          "refinement": 1
-        },
-        {
-          "id": "23029",
-          "refinement": 1
-        },
-        {
-          "id": "23004",
           "refinement": 1
         }
       ],
@@ -383,18 +380,18 @@
           "name": null,
           "members": [
             "1510",
-            "1507",
+            "1313",
             "1004",
-            "1217"
+            "1414"
           ]
         },
         {
           "name": null,
           "members": [
             "1510",
-            "1306",
-            "1004",
-            "1414"
+            "1507",
+            "1512",
+            "1004"
           ]
         }
       ],
@@ -406,12 +403,16 @@
       "substatLine": null,
       "endgameStats": [
         {
-          "label": "SPD",
-          "value": "135 - 160+"
+          "label": "ATK",
+          "value": "2200-2600+"
         },
         {
           "label": "Effect Hit Rate",
-          "value": "75%+"
+          "value": "70-80%"
+        },
+        {
+          "label": "SPD",
+          "value": "135 - 160+"
         },
         {
           "label": "ATK%",
@@ -457,15 +458,11 @@
           "refinement": 5
         },
         {
-          "id": "21001",
-          "refinement": 5
-        },
-        {
-          "id": "21008",
-          "refinement": 5
-        },
-        {
           "id": "21061",
+          "refinement": null
+        },
+        {
+          "id": "24003",
           "refinement": null
         }
       ],
@@ -476,7 +473,7 @@
             "1410",
             "1307",
             "1005",
-            "1414"
+            "1217"
           ]
         },
         {
@@ -493,7 +490,7 @@
             "1410",
             "1307",
             "1005",
-            "1217"
+            "1304"
           ]
         },
         {
@@ -502,7 +499,7 @@
             "1410",
             "1307",
             "1005",
-            "1304"
+            "1309"
           ]
         }
       ],
@@ -529,7 +526,7 @@
           "value": "2500 - 3000+"
         },
         {
-          "label": "EHR",
+          "label": "Effect Hit Rate",
           "value": "75%"
         },
         {
@@ -549,7 +546,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Offensive Debuffer",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23043",
@@ -572,16 +569,8 @@
           "refinement": 1
         },
         {
-          "id": "23024",
-          "refinement": 1
-        },
-        {
-          "id": "21001",
-          "refinement": 1
-        },
-        {
-          "id": "21044",
-          "refinement": 5
+          "id": "23004",
+          "refinement": null
         }
       ],
       "teams": [
@@ -605,19 +594,19 @@
         {
           "name": null,
           "members": [
-            "1407",
-            "1413",
+            "1308",
             "1006",
-            "1409"
+            "1004",
+            "1304"
           ]
         },
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
+            "1505",
             "1006",
-            "1306"
+            "1502",
+            "1217"
           ]
         }
       ],
@@ -648,8 +637,12 @@
           "value": "160+"
         },
         {
-          "label": "Speed",
-          "value": "160+"
+          "label": "ATK",
+          "value": "2000 - 2500+"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "50%+"
         }
       ],
       "skillPriority": "Ultimate > Skill > Talent > Basic",
@@ -660,7 +653,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Lightning Main DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "24000",
@@ -692,9 +685,27 @@
           "name": null,
           "members": [
             "1008",
+            "1015",
+            "1508",
+            "1306"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1008",
             "1207",
             "1009",
             "8003"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1008",
+            "1507",
+            "1512",
+            "1306"
           ]
         },
         {
@@ -708,12 +719,12 @@
         }
       ],
       "synergies": [
-        "1414",
         "1304",
+        "1414",
         "1104",
         "1313",
-        "1306",
-        "1101"
+        "1101",
+        "1306"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -730,7 +741,7 @@
           "value": "2400 - 2800+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "60% - 70%+"
         },
         {
@@ -739,7 +750,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143"
+          "value": "Base Speed / 134 / 143"
         }
       ],
       "skillPriority": "Skill > Ultimate = Talent > Basic",
@@ -750,7 +761,7 @@
       "sources": 2,
       "updated": "2026-12-02",
       "mainStats": null,
-      "role": "Offensive Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "21018",
@@ -767,10 +778,6 @@
         {
           "id": "21004",
           "refinement": null
-        },
-        {
-          "id": "21011",
-          "refinement": 5
         },
         {
           "id": "21032",
@@ -804,18 +811,18 @@
           "name": null,
           "members": [
             "1506",
-            "1009",
             "8009",
-            "1503"
+            "1009",
+            "1217"
           ]
         },
         {
           "name": null,
           "members": [
             "1506",
-            "1009",
             "8009",
-            "1217"
+            "1009",
+            "1004"
           ]
         }
       ],
@@ -836,10 +843,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160+"
+          "value": "134 / 143 / 160+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -851,7 +858,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "AoE Sub DPS",
+      "role": "Support DPS",
       "weapons": [
         {
           "id": "23010",
@@ -892,7 +899,7 @@
           "members": [
             "1401",
             "1013",
-            "1512",
+            "1306",
             "1414"
           ]
         },
@@ -911,16 +918,16 @@
             "1401",
             "1013",
             "1403",
-            "1414"
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
-            "1013",
             "1401",
+            "1013",
             "1309",
-            "1222"
+            "1414"
           ]
         }
       ],
@@ -947,7 +954,7 @@
           "value": "2000 - 2400+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -956,7 +963,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (pure FUA build) / 134+"
+          "value": "Base Speed / 134+"
         }
       ],
       "skillPriority": "Skill = Talent > Ultimate > Basic",
@@ -1026,7 +1033,7 @@
           "members": [
             "1014",
             "1509",
-            "1507",
+            "8007",
             "1217"
           ]
         },
@@ -1035,8 +1042,8 @@
           "members": [
             "1014",
             "1509",
-            "1403",
-            "1217"
+            "1507",
+            "1409"
           ]
         }
       ],
@@ -1063,7 +1070,7 @@
           "value": "2600 - 3000+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "100%"
         },
         {
@@ -1143,7 +1150,7 @@
             "1015",
             "1508",
             "1306",
-            "1217"
+            "1409"
           ]
         },
         {
@@ -1151,7 +1158,7 @@
           "members": [
             "1015",
             "1508",
-            "1309",
+            "8007",
             "1306"
           ]
         }
@@ -1179,8 +1186,8 @@
           "value": "2800 - 3200+"
         },
         {
-          "label": "CRIT RATE",
-          "value": "100% (After Team Buffs)"
+          "label": "CRIT Rate",
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
@@ -1199,7 +1206,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23034",
@@ -1214,15 +1221,15 @@
           "refinement": 5
         },
         {
-          "id": "21018",
-          "refinement": 5
-        },
-        {
           "id": "23021",
           "refinement": null
         },
         {
           "id": "21032",
+          "refinement": null
+        },
+        {
+          "id": "21018",
           "refinement": null
         }
       ],
@@ -1230,10 +1237,10 @@
         {
           "name": null,
           "members": [
-            "1408",
+            "1510",
             "1101",
-            "1412",
-            "1313"
+            "1313",
+            "1414"
           ]
         },
         {
@@ -1250,17 +1257,17 @@
           "members": [
             "1408",
             "1101",
-            "1412",
-            "1306"
+            "1309",
+            "1403"
           ]
         },
         {
           "name": null,
           "members": [
-            "1408",
+            "1308",
             "1101",
-            "1313",
-            "1414"
+            "1507",
+            "1217"
           ]
         }
       ],
@@ -1284,10 +1291,10 @@
         },
         {
           "label": "SPD",
-          "value": "160+ (0 Speed Carry)"
+          "value": "160+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -1339,7 +1346,16 @@
           "name": null,
           "members": [
             "1102",
-            "1512",
+            "1306",
+            "1403",
+            "1208"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1102",
+            "1412",
             "1306",
             "1414"
           ]
@@ -1357,18 +1373,9 @@
           "name": null,
           "members": [
             "1102",
-            "1309",
-            "1306",
-            "1414"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1102",
-            "1507",
             "1512",
-            "1409"
+            "1306",
+            "1208"
           ]
         }
       ],
@@ -1392,7 +1399,7 @@
           "value": "2900 - 3300+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80%+"
         },
         {
@@ -1412,7 +1419,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "DPS",
+      "role": "Support DPS",
       "weapons": [
         {
           "id": "23000",
@@ -1443,20 +1450,11 @@
           "refinement": 5
         },
         {
-          "id": "20013",
-          "refinement": 5
+          "id": "21040",
+          "refinement": null
         }
       ],
       "teams": [
-        {
-          "name": null,
-          "members": [
-            "1401",
-            "1103",
-            "1403",
-            "1304"
-          ]
-        },
         {
           "name": null,
           "members": [
@@ -1487,10 +1485,10 @@
       ],
       "synergies": [
         "1401",
-        "1313",
         "1309",
-        "1306",
+        "1313",
         "1101",
+        "1306",
         "1303"
       ],
       "substatLine": null,
@@ -1508,7 +1506,7 @@
           "value": "2200 - 2600+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 75%+"
         },
         {
@@ -1547,12 +1545,12 @@
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
-        },
-        {
           "id": "24002",
           "refinement": 5
+        },
+        {
+          "id": "21016",
+          "refinement": null
         },
         {
           "id": "21023",
@@ -1563,10 +1561,28 @@
         {
           "name": null,
           "members": [
+            "1410",
+            "1307",
+            "1005",
+            "1104"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1104",
             "1002",
             "1103",
             "1110"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "8009",
+            "1511",
+            "1502",
+            "1104"
           ]
         }
       ],
@@ -1585,10 +1601,10 @@
         },
         {
           "label": "SPD",
-          "value": "100 / 121 / 134+ (Best)"
+          "value": "100 / 121 / 134+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -1602,9 +1618,9 @@
     "1105": {
       "name": "Natasha",
       "sources": 2,
-      "updated": "2026-11-26",
+      "updated": "2026-12-11",
       "mainStats": null,
-      "role": "Healer",
+      "role": "Sustain",
       "weapons": [
         {
           "id": "23017",
@@ -1619,10 +1635,6 @@
           "refinement": 5
         },
         {
-          "id": "21021",
-          "refinement": 1
-        },
-        {
           "id": "21014",
           "refinement": 5
         },
@@ -1631,11 +1643,11 @@
           "refinement": null
         },
         {
-          "id": "20015",
-          "refinement": 5
+          "id": "21007",
+          "refinement": null
         },
         {
-          "id": "21007",
+          "id": "21021",
           "refinement": null
         }
       ],
@@ -1643,9 +1655,9 @@
         {
           "name": null,
           "members": [
-            "1410",
-            "1307",
-            "1005",
+            "1102",
+            "1512",
+            "1306",
             "1105"
           ]
         }
@@ -1663,10 +1675,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143 / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -1680,21 +1692,21 @@
     "1106": {
       "name": "Pela",
       "sources": 2,
-      "updated": "2026-11-26",
+      "updated": "2026-12-11",
       "mainStats": null,
-      "role": "Debuffer Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23043",
           "refinement": 1
         },
         {
-          "id": "22000",
-          "refinement": 5
-        },
-        {
           "id": "21015",
           "refinement": 1
+        },
+        {
+          "id": "22000",
+          "refinement": null
         },
         {
           "id": "23007",
@@ -1717,10 +1729,10 @@
         {
           "name": null,
           "members": [
-            "1413",
-            "1415",
-            "8007",
-            "1106"
+            "1501",
+            "1106",
+            "1306",
+            "1217"
           ]
         },
         {
@@ -1735,9 +1747,9 @@
         {
           "name": null,
           "members": [
-            "1106",
             "1308",
-            "1218",
+            "1106",
+            "1403",
             "1304"
           ]
         },
@@ -1745,9 +1757,9 @@
           "name": null,
           "members": [
             "1106",
-            "1212",
-            "1101",
-            "1203"
+            "1308",
+            "1218",
+            "1304"
           ]
         }
       ],
@@ -1771,10 +1783,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160+"
+          "value": "134 / 143 / 160+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -1853,8 +1865,8 @@
           "name": null,
           "members": [
             "1107",
+            "1504",
             "1507",
-            "1403",
             "1409"
           ]
         }
@@ -1881,7 +1893,7 @@
           "value": "3200 - 3600+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "60% - 70%+"
         },
         {
@@ -1890,7 +1902,7 @@
         },
         {
           "label": "SPD",
-          "value": "90 / 100 (Long Fights)"
+          "value": "90 / 100"
         }
       ],
       "skillPriority": "Talent > Skill = Ultimate > Basic",
@@ -1901,7 +1913,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "DoT Sub DPS",
+      "role": "Support DPS",
       "weapons": [
         {
           "id": "21001",
@@ -1975,10 +1987,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "EFFECT HIT RATE",
+          "label": "Effect Hit Rate",
           "value": "67% - 80%"
         }
       ],
@@ -1990,7 +2002,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Fire DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "24000",
@@ -2068,7 +2080,7 @@
           "value": "2400 - 2800+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "60% - 70%+"
         },
         {
@@ -2077,7 +2089,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143"
+          "value": "Base Speed / 134 / 143"
         }
       ],
       "skillPriority": "Skill > Ultimate > Talent > Basic",
@@ -2088,7 +2100,7 @@
       "sources": 2,
       "updated": "2026-12-02",
       "mainStats": null,
-      "role": "Support",
+      "role": "Sustain",
       "weapons": [
         {
           "id": "23017",
@@ -2107,14 +2119,6 @@
           "refinement": 5
         },
         {
-          "id": "21021",
-          "refinement": 1
-        },
-        {
-          "id": "20015",
-          "refinement": 5
-        },
-        {
           "id": "21028",
           "refinement": null
         },
@@ -2127,9 +2131,9 @@
         {
           "name": null,
           "members": [
-            "1508",
-            "1512",
-            "1306",
+            "1513",
+            "1006",
+            "1403",
             "1110"
           ]
         },
@@ -2181,10 +2185,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143 / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -2196,7 +2200,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Bleed Debuffer",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "23043",
@@ -2232,6 +2236,15 @@
         }
       ],
       "teams": [
+        {
+          "name": null,
+          "members": [
+            "1111",
+            "1410",
+            "1005",
+            "1217"
+          ]
+        },
         {
           "name": null,
           "members": [
@@ -2284,14 +2297,14 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "EFFECT HIT RATE",
+          "label": "Effect Hit Rate",
           "value": "67%"
         },
         {
-          "label": "BREAK EFFECT",
+          "label": "Break Effect",
           "value": "0% - 120%"
         }
       ],
@@ -2338,6 +2351,15 @@
         {
           "name": null,
           "members": [
+            "1504",
+            "1112",
+            "1507",
+            "1217"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1220",
             "1112",
             "1309",
@@ -2356,27 +2378,18 @@
         {
           "name": null,
           "members": [
+            "1220",
             "1112",
-            "1507",
-            "1403",
-            "1217"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1504",
-            "1112",
-            "1507",
-            "1217"
+            "1306",
+            "1403"
           ]
         }
       ],
       "synergies": [
         "1309",
         "1221",
-        "1220",
         "1305",
+        "1220",
         "1107",
         "1003"
       ],
@@ -2395,7 +2408,7 @@
           "value": "2100 - 2800+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80% - 90%+"
         },
         {
@@ -2404,7 +2417,7 @@
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143+"
+          "value": "134 / 143+"
         }
       ],
       "skillPriority": "Skill >= Talent > Ultimate > Basic",
@@ -2415,7 +2428,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Basic ATK Main DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "23028",
@@ -2509,7 +2522,7 @@
           "value": "2500 - 2900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -2518,7 +2531,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134+"
+          "value": "Base Speed / 134+"
         }
       ],
       "skillPriority": "Basic > Skill = Talent > Ultimate",
@@ -2529,7 +2542,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "21018",
@@ -2552,10 +2565,6 @@
           "refinement": null
         },
         {
-          "id": "21011",
-          "refinement": 5
-        },
-        {
           "id": "23021",
           "refinement": null
         }
@@ -2564,10 +2573,10 @@
         {
           "name": null,
           "members": [
-            "1504",
-            "1507",
+            "1408",
+            "1306",
             "1202",
-            "1409"
+            "1414"
           ]
         },
         {
@@ -2582,17 +2591,17 @@
         {
           "name": null,
           "members": [
-            "1505",
+            "1510",
+            "8007",
             "1202",
-            "1502",
-            "1217"
+            "1004"
           ]
         },
         {
           "name": null,
           "members": [
             "1408",
-            "1412",
+            "8007",
             "1313",
             "1202"
           ]
@@ -2600,8 +2609,8 @@
       ],
       "synergies": [
         "1302",
-        "1221",
-        "1107"
+        "1107",
+        "1221"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -2619,10 +2628,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160+"
+          "value": "134 / 143 / 160+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -2649,10 +2658,6 @@
           "refinement": 1
         },
         {
-          "id": "21007",
-          "refinement": 5
-        },
-        {
           "id": "23017",
           "refinement": null
         },
@@ -2665,17 +2670,21 @@
           "refinement": null
         },
         {
-          "id": "20015",
-          "refinement": 5
+          "id": "21000",
+          "refinement": null
+        },
+        {
+          "id": "21007",
+          "refinement": null
         }
       ],
       "teams": [
         {
           "name": null,
           "members": [
-            "1513",
             "1504",
             "1507",
+            "1403",
             "1203"
           ]
         },
@@ -2691,18 +2700,18 @@
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
-            "1306",
+            "1513",
+            "1507",
+            "1403",
             "1203"
           ]
         },
         {
           "name": null,
           "members": [
-            "1407",
-            "1413",
-            "1415",
+            "1410",
+            "1307",
+            "1005",
             "1203"
           ]
         }
@@ -2734,7 +2743,7 @@
           "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -2783,10 +2792,7 @@
           "members": [
             "1204",
             "1512",
-            "8007",
             "1306",
-            "1507",
-            "1313",
             "1217"
           ]
         },
@@ -2796,15 +2802,6 @@
             "1204",
             "1202",
             "8007",
-            "1217"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1204",
-            "1306",
-            "1512",
             "1217"
           ]
         }
@@ -2825,15 +2822,15 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "90%-100% (with buffs up)"
+          "value": "90%-100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "140% - 160% (pre-combat)"
+          "value": "140% - 160%"
         },
         {
           "label": "SPD",
-          "value": "Base SPD (preferred)"
+          "value": "Base SPD"
         }
       ],
       "skillPriority": "Talent > Skill = Ultimate > Basic",
@@ -2885,7 +2882,7 @@
           "members": [
             "1205",
             "1507",
-            "1403",
+            "1512",
             "1409"
           ]
         },
@@ -2912,7 +2909,7 @@
           "members": [
             "1205",
             "1507",
-            "1512",
+            "1403",
             "1409"
           ]
         }
@@ -2936,7 +2933,7 @@
           "value": "800 - 900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80% - 100%"
         },
         {
@@ -2956,7 +2953,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Physical Main DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "23027",
@@ -2988,15 +2985,6 @@
         }
       ],
       "teams": [
-        {
-          "name": null,
-          "members": [
-            "1206",
-            "1225",
-            "1321",
-            "1222"
-          ]
-        },
         {
           "name": null,
           "members": [
@@ -3037,7 +3025,7 @@
           "value": "1900 - 2700+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "60% - 70%+"
         },
         {
@@ -3046,7 +3034,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143 / 160"
+          "value": "Base Speed / 134 / 143 / 160"
         }
       ],
       "skillPriority": "Skill > Ultimate > Talent > Basic",
@@ -3057,7 +3045,7 @@
       "sources": 2,
       "updated": "2026-12-02",
       "mainStats": null,
-      "role": "CRIT Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "21004",
@@ -3072,10 +3060,6 @@
           "refinement": 5
         },
         {
-          "id": "21011",
-          "refinement": 5
-        },
-        {
           "id": "21018",
           "refinement": null
         },
@@ -3085,6 +3069,10 @@
         },
         {
           "id": "21025",
+          "refinement": null
+        },
+        {
+          "id": "21011",
           "refinement": null
         }
       ],
@@ -3133,7 +3121,7 @@
           "value": "700 - 1300+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -3172,10 +3160,6 @@
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
-        },
-        {
           "id": "20010",
           "refinement": null
         }
@@ -3184,9 +3168,9 @@
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
-            "1306",
+            "1506",
+            "1511",
+            "1502",
             "1208"
           ]
         },
@@ -3202,18 +3186,18 @@
         {
           "name": null,
           "members": [
-            "1506",
-            "1501",
-            "1502",
+            "1508",
+            "1412",
+            "1306",
             "1208"
           ]
         },
         {
           "name": null,
           "members": [
-            "1505",
-            "8009",
-            "1502",
+            "1102",
+            "1306",
+            "1403",
             "1208"
           ]
         }
@@ -3230,23 +3214,19 @@
       "endgameStats": [
         {
           "label": "HP",
-          "value": "6500 - 8000 (With Matrix active)"
+          "value": "6500 - 8000"
         },
         {
           "label": "DEF",
           "value": "1400 - 1600"
         },
         {
-          "label": "SPEED",
-          "value": "134 (Recommended) / 143 / 160"
-        },
-        {
-          "label": "ENERGY REGEN",
-          "value": "19.44%+"
-        },
-        {
           "label": "SPD",
-          "value": "134"
+          "value": "134 / 143 / 160"
+        },
+        {
+          "label": "Energy Regen",
+          "value": "19.44%+"
         },
         {
           "label": "Effect RES",
@@ -3333,8 +3313,8 @@
       "synergies": [
         "1304",
         "1104",
-        "1313",
-        "1101"
+        "1101",
+        "1313"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -3351,7 +3331,7 @@
           "value": "2500 - 2900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "20%"
         },
         {
@@ -3360,7 +3340,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143"
+          "value": "Base Speed / 134 / 143"
         }
       ],
       "skillPriority": "Skill > Ultimate > Talent > Basic",
@@ -3371,7 +3351,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "DPS",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23043",
@@ -3386,10 +3366,6 @@
           "refinement": null
         },
         {
-          "id": "21008",
-          "refinement": 5
-        },
-        {
           "id": "21015",
           "refinement": 1
         },
@@ -3402,11 +3378,24 @@
           "refinement": null
         },
         {
-          "id": "24003",
-          "refinement": 5
+          "id": "23007",
+          "refinement": null
+        },
+        {
+          "id": "21008",
+          "refinement": null
         }
       ],
       "teams": [
+        {
+          "name": null,
+          "members": [
+            "1308",
+            "1210",
+            "1507",
+            "1512"
+          ]
+        },
         {
           "name": null,
           "members": [
@@ -3450,10 +3439,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended)"
+          "value": "134 / 143"
         },
         {
-          "label": "EFFECT HIT RATE",
+          "label": "Effect Hit Rate",
           "value": "67%"
         }
       ],
@@ -3480,10 +3469,6 @@
           "refinement": 5
         },
         {
-          "id": "21021",
-          "refinement": 1
-        },
-        {
           "id": "21055",
           "refinement": 5
         },
@@ -3496,8 +3481,12 @@
           "refinement": 5
         },
         {
-          "id": "20015",
-          "refinement": 5
+          "id": "21021",
+          "refinement": null
+        },
+        {
+          "id": "20001",
+          "refinement": null
         }
       ],
       "teams": [
@@ -3513,18 +3502,9 @@
         {
           "name": null,
           "members": [
-            "1413",
-            "1415",
-            "8007",
-            "1211"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1513",
-            "1504",
-            "1507",
+            "1310",
+            "1225",
+            "1321",
             "1211"
           ]
         },
@@ -3534,6 +3514,15 @@
             "1413",
             "1415",
             "1512",
+            "1211"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1014",
+            "1509",
+            "1313",
             "1211"
           ]
         }
@@ -3553,10 +3542,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143 / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -3600,8 +3589,8 @@
           "name": null,
           "members": [
             "1212",
-            "1507",
             "1512",
+            "1403",
             "1409"
           ]
         },
@@ -3618,8 +3607,8 @@
           "name": null,
           "members": [
             "1212",
-            "1313",
-            "1403",
+            "1507",
+            "1512",
             "1409"
           ]
         },
@@ -3627,7 +3616,7 @@
           "name": null,
           "members": [
             "1212",
-            "1205",
+            "1507",
             "1403",
             "1409"
           ]
@@ -3652,12 +3641,12 @@
           "value": "800 - 900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "50%"
         },
         {
           "label": "CRIT DMG",
-          "value": "110 - 150%+ (Before Trace Buff)"
+          "value": "110 - 150%+"
         },
         {
           "label": "SPD",
@@ -3710,7 +3699,6 @@
             "1213",
             "1306",
             "1512",
-            "1507",
             "1217"
           ]
         },
@@ -3729,16 +3717,6 @@
             "1213",
             "1306",
             "1313",
-            "1217",
-            "1414"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1213",
-            "1306",
-            "1512",
             "1217"
           ]
         }
@@ -3766,7 +3744,7 @@
           "value": "2200 - 2600+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "75% - 85%+"
         },
         {
@@ -3775,7 +3753,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya)"
+          "value": "Base Speed"
         }
       ],
       "skillPriority": "Basic > Skill = Talent = Ultimate",
@@ -3786,7 +3764,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break Effect",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "21042",
@@ -3838,16 +3816,16 @@
             "1214",
             "1225",
             "1303",
-            "1222"
+            "1321"
           ]
         },
         {
           "name": null,
           "members": [
             "1214",
-            "1212",
+            "1225",
             "1303",
-            "1217"
+            "1222"
           ]
         }
       ],
@@ -3874,7 +3852,7 @@
           "value": "2000 - 2400+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "60% - 70%+"
         },
         {
@@ -3883,7 +3861,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134 (Recommended) / 143 / 160"
+          "value": "Base Speed / 134 / 143 / 160"
         }
       ],
       "skillPriority": "Skill = Talent > Ultimate > Basic",
@@ -3892,9 +3870,9 @@
     "1215": {
       "name": "Hanya",
       "sources": 2,
-      "updated": "2026-11-26",
+      "updated": "2026-12-11",
       "mainStats": null,
-      "role": "SPD Buffer",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "21018",
@@ -3981,7 +3959,7 @@
           "value": "165 - 175+"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "19.44%+"
         }
       ],
@@ -4032,9 +4010,9 @@
         {
           "name": null,
           "members": [
-            "1410",
-            "1307",
-            "1005",
+            "1014",
+            "1509",
+            "1512",
             "1217"
           ]
         },
@@ -4050,18 +4028,18 @@
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
-            "1512",
+            "1505",
+            "8009",
+            "1502",
             "1217"
           ]
         },
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
-            "1507",
+            "1015",
+            "1508",
+            "1306",
             "1217"
           ]
         }
@@ -4069,10 +4047,10 @@
       "synergies": [
         "1402",
         "1307",
+        "1302",
         "1014",
-        "1221",
         "1108",
-        "1302"
+        "1221"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -4086,10 +4064,10 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 (Recommended) / 160"
+          "value": "134 / 143 / 160"
         },
         {
-          "label": "ENERGY REGEN",
+          "label": "Energy Regen",
           "value": "119.44%+"
         },
         {
@@ -4105,7 +4083,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Debuffer Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23029",
@@ -4124,15 +4102,15 @@
           "refinement": 5
         },
         {
-          "id": "22000",
-          "refinement": 5
+          "id": "23007",
+          "refinement": null
         },
         {
           "id": "24003",
-          "refinement": 5
+          "refinement": null
         },
         {
-          "id": "23007",
+          "id": "22000",
           "refinement": null
         }
       ],
@@ -4140,10 +4118,10 @@
         {
           "name": null,
           "members": [
-            "1410",
-            "1005",
+            "1407",
             "1218",
-            "1414"
+            "1403",
+            "1409"
           ]
         },
         {
@@ -4157,18 +4135,18 @@
         {
           "name": null,
           "members": [
-            "1410",
-            "1005",
+            "1308",
             "1218",
-            "1217"
+            "1507",
+            "1301"
           ]
         },
         {
           "name": null,
           "members": [
-            "1513",
-            "1504",
+            "1308",
             "1218",
+            "1006",
             "1304"
           ]
         }
@@ -4242,7 +4220,7 @@
             "1220",
             "1504",
             "1507",
-            "1403"
+            "1409"
           ]
         },
         {
@@ -4260,7 +4238,7 @@
             "1220",
             "1504",
             "1507",
-            "1414"
+            "1217"
           ]
         },
         {
@@ -4269,7 +4247,7 @@
             "1220",
             "1504",
             "1507",
-            "1217"
+            "1403"
           ]
         }
       ],
@@ -4305,7 +4283,7 @@
         },
         {
           "label": "SPD",
-          "value": "134 / 143 / 160+"
+          "value": "112+ / 134+"
         }
       ],
       "skillPriority": "Ultimate > Talent > Skill > Basic",
@@ -4356,9 +4334,9 @@
           "name": null,
           "members": [
             "1221",
-            "1512",
-            "1403",
-            "1217"
+            "1507",
+            "1313",
+            "1414"
           ]
         },
         {
@@ -4374,18 +4352,18 @@
           "name": null,
           "members": [
             "1221",
+            "1504",
             "1507",
-            "1313",
-            "1414"
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
             "1221",
-            "1504",
-            "1512",
-            "1414"
+            "1406",
+            "1309",
+            "1217"
           ]
         }
       ],
@@ -4412,7 +4390,7 @@
           "value": "3200 - 3400+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "90% - 100%+"
         },
         {
@@ -4421,7 +4399,7 @@
         },
         {
           "label": "SPD",
-          "value": "94 (Base Speed)"
+          "value": "94"
         }
       ],
       "skillPriority": "Ultimate > Talent > Skill = Basic",
@@ -4489,18 +4467,18 @@
         {
           "name": null,
           "members": [
-            "1310",
-            "8005",
-            "1321",
+            "1504",
+            "1507",
+            "1403",
             "1222"
           ]
         },
         {
           "name": null,
           "members": [
-            "1308",
+            "1510",
             "1507",
-            "1403",
+            "1004",
             "1222"
           ]
         }
@@ -4528,12 +4506,12 @@
           "value": "2000-2200+"
         },
         {
-          "label": "BREAK EFFECT",
+          "label": "Break Effect",
           "value": "100%+"
         },
         {
           "label": "SPD",
-          "value": "151 (Minimum) - 160+"
+          "value": "151 - 160+"
         },
         {
           "label": "Break Effect (During Combat)",
@@ -4548,7 +4526,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "DPS",
+      "role": "Support DPS",
       "weapons": [
         {
           "id": "23016",
@@ -4599,8 +4577,8 @@
           "members": [
             "1513",
             "1223",
-            "1406",
-            "1409"
+            "1218",
+            "1304"
           ]
         },
         {
@@ -4609,7 +4587,7 @@
             "1513",
             "1223",
             "1403",
-            "1409"
+            "1208"
           ]
         }
       ],
@@ -4628,7 +4606,7 @@
           "value": "2400-2600+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80-100%"
         },
         {
@@ -4667,15 +4645,11 @@
           "refinement": null
         },
         {
-          "id": "23027",
-          "refinement": 1
-        },
-        {
-          "id": "21047",
-          "refinement": 5
-        },
-        {
           "id": "23031",
+          "refinement": null
+        },
+        {
+          "id": "21003",
           "refinement": null
         }
       ],
@@ -4703,8 +4677,8 @@
           "members": [
             "1510",
             "1224",
-            "1306",
-            "1414"
+            "1507",
+            "1217"
           ]
         },
         {
@@ -4712,7 +4686,7 @@
           "members": [
             "1510",
             "1224",
-            "8007",
+            "1507",
             "1512"
           ]
         }
@@ -4740,7 +4714,7 @@
           "value": "2200 - 2500+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "75% - 85%"
         },
         {
@@ -4760,7 +4734,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23035",
@@ -4775,15 +4749,15 @@
           "refinement": 1
         },
         {
-          "id": "24003",
-          "refinement": 5
+          "id": "23050",
+          "refinement": null
         },
         {
           "id": "22000",
-          "refinement": 5
+          "refinement": null
         },
         {
-          "id": "23050",
+          "id": "24003",
           "refinement": null
         },
         {
@@ -4815,7 +4789,7 @@
           "members": [
             "1310",
             "1225",
-            "1303",
+            "8005",
             "1321"
           ]
         },
@@ -4824,7 +4798,7 @@
           "members": [
             "1310",
             "1225",
-            "8005",
+            "1507",
             "1321"
           ]
         }
@@ -4848,20 +4822,20 @@
           "value": "900-1400+"
         },
         {
-          "label": "Break Effect%",
-          "value": "190%+ (on the stat screen)"
+          "label": "Break Effect",
+          "value": "190%+"
         },
         {
-          "label": "Effect Hit Rating",
+          "label": "Effect Hit Rate",
           "value": "67%"
         },
         {
           "label": "Energy Regen",
-          "value": "100% - 124.44%+ (Read energy notes)"
+          "value": "100% - 124.44%+"
         },
         {
           "label": "SPD",
-          "value": "142-160+ (Breakpoint at 160)"
+          "value": "142-160+"
         }
       ],
       "skillPriority": "Talent > Skill = Ultimate = Basic",
@@ -4872,7 +4846,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break Effect Healer",
+      "role": "Sustain",
       "weapons": [
         {
           "id": "23032",
@@ -4891,10 +4865,6 @@
           "refinement": null
         },
         {
-          "id": "20015",
-          "refinement": 5
-        },
-        {
           "id": "21035",
           "refinement": 5
         },
@@ -4903,8 +4873,12 @@
           "refinement": 5
         },
         {
-          "id": "21007",
-          "refinement": 5
+          "id": "20015",
+          "refinement": null
+        },
+        {
+          "id": "21048",
+          "refinement": null
         }
       ],
       "teams": [
@@ -4929,18 +4903,18 @@
         {
           "name": null,
           "members": [
-            "1310",
-            "8005",
-            "1321",
+            "1510",
+            "1507",
+            "1004",
             "1301"
           ]
         },
         {
           "name": null,
           "members": [
-            "1513",
-            "1504",
-            "1507",
+            "1410",
+            "1307",
+            "1005",
             "1301"
           ]
         }
@@ -4965,15 +4939,11 @@
         },
         {
           "label": "SPD",
-          "value": "134 (Recommended) / 143 / 160"
-        },
-        {
-          "label": "Break Effect%",
-          "value": "60% (no more than 150%)"
+          "value": "134 / 143 / 160"
         },
         {
           "label": "Break Effect",
-          "value": "150%"
+          "value": "60%"
         }
       ],
       "skillPriority": "Talent > Skill > Basic > Ultimate",
@@ -5012,15 +4982,6 @@
         }
       ],
       "teams": [
-        {
-          "name": null,
-          "members": [
-            "1401",
-            "1302",
-            "1403",
-            "1414"
-          ]
-        },
         {
           "name": null,
           "members": [
@@ -5072,16 +5033,16 @@
           "value": "2600 - 3000+"
         },
         {
-          "label": "CRIT RATE",
-          "value": "75% - 80% (Including Talent)"
+          "label": "CRIT Rate",
+          "value": "75% - 80%"
         },
         {
           "label": "CRIT DMG",
-          "value": "150% - 160%+ (With buffs up)"
+          "value": "150% - 160%+"
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134"
+          "value": "Base Speed / 134"
         }
       ],
       "skillPriority": "Ultimate > Skill = Talent > Basic",
@@ -5092,7 +5053,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break DMG Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23019",
@@ -5111,11 +5072,11 @@
           "refinement": 5
         },
         {
-          "id": "21018",
-          "refinement": 5
+          "id": "23003",
+          "refinement": null
         },
         {
-          "id": "23003",
+          "id": "21018",
           "refinement": null
         }
       ],
@@ -5142,15 +5103,15 @@
           "name": null,
           "members": [
             "1310",
-            "8005",
             "1303",
-            "1321"
+            "1321",
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
-            "1315",
+            "1222",
             "1225",
             "1303",
             "1321"
@@ -5158,10 +5119,10 @@
         }
       ],
       "synergies": [
-        "1310",
-        "8005",
         "1315",
+        "8005",
         "1317",
+        "1310",
         "1214",
         "1321"
       ],
@@ -5177,15 +5138,15 @@
         },
         {
           "label": "SPD",
-          "value": "109 / 121 / 134 (Recommended)"
+          "value": "109 / 121 / 134"
         },
         {
-          "label": "Energy Regeneration Rate",
+          "label": "Energy Regen",
           "value": "119.44%+"
         },
         {
           "label": "Break Effect",
-          "value": "180%+ (with A2 active)"
+          "value": "180%+"
         },
         {
           "label": "HP%",
@@ -5219,10 +5180,6 @@
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
-        },
-        {
           "id": "21002",
           "refinement": 5
         },
@@ -5231,17 +5188,21 @@
           "refinement": null
         },
         {
-          "id": "21009",
-          "refinement": 5
+          "id": "21016",
+          "refinement": null
+        },
+        {
+          "id": "21039",
+          "refinement": null
         }
       ],
       "teams": [
         {
           "name": null,
           "members": [
-            "1410",
-            "1307",
-            "1005",
+            "1015",
+            "1508",
+            "1306",
             "1304"
           ]
         },
@@ -5257,26 +5218,26 @@
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
-            "1306",
+            "1506",
+            "1511",
+            "1502",
             "1304"
           ]
         },
         {
           "name": null,
           "members": [
-            "1506",
-            "1501",
-            "1502",
+            "1410",
+            "1307",
+            "1005",
             "1304"
           ]
         }
       ],
       "synergies": [
-        "1220",
-        "1223",
         "1305",
+        "1223",
+        "1220",
         "1112",
         "1221",
         "1309"
@@ -5292,8 +5253,8 @@
           "value": "4000+"
         },
         {
-          "label": "CRIT RATE",
-          "value": "60-90%+ (including the Trace)"
+          "label": "CRIT Rate",
+          "value": "60-90%+"
         },
         {
           "label": "CRIT DMG",
@@ -5370,18 +5331,18 @@
           "name": null,
           "members": [
             "1305",
-            "1513",
             "1504",
-            "1304"
+            "1507",
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
             "1305",
-            "1507",
-            "1512",
-            "1414"
+            "1513",
+            "1504",
+            "1304"
           ]
         }
       ],
@@ -5408,16 +5369,16 @@
           "value": "2700 - 3100+"
         },
         {
-          "label": "SPD",
-          "value": "Base Speed / 134 (Recommended) / 143 / 161"
-        },
-        {
           "label": "CRIT Rate",
-          "value": "70%+ (Outside of combat)"
+          "value": "90% - 100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "150%+ (Outside of combat)"
+          "value": "180% - 200%+"
+        },
+        {
+          "label": "SPD",
+          "value": "Base Speed / 134 / 143 / 161"
         }
       ],
       "skillPriority": "Talent > Skill > Ultimate > Basic",
@@ -5428,7 +5389,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "CRIT DMG Buffer",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23034",
@@ -5459,9 +5420,9 @@
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
+            "1510",
             "1306",
+            "1313",
             "1414"
           ]
         },
@@ -5479,17 +5440,17 @@
           "members": [
             "1510",
             "1306",
-            "1313",
+            "1004",
             "1414"
           ]
         },
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
+            "1510",
+            "1507",
             "1306",
-            "1217"
+            "1414"
           ]
         }
       ],
@@ -5559,10 +5520,6 @@
           "refinement": null
         },
         {
-          "id": "23047",
-          "refinement": 1
-        },
-        {
           "id": "21001",
           "refinement": null
         },
@@ -5578,7 +5535,7 @@
             "1410",
             "1307",
             "1005",
-            "1414"
+            "1217"
           ]
         },
         {
@@ -5596,7 +5553,7 @@
             "1410",
             "1307",
             "1005",
-            "1217"
+            "1304"
           ]
         },
         {
@@ -5605,7 +5562,7 @@
             "1410",
             "1307",
             "1005",
-            "1304"
+            "1309"
           ]
         }
       ],
@@ -5632,16 +5589,12 @@
           "value": "3100+"
         },
         {
-          "label": "EFFECT HIT RATING",
+          "label": "Effect Hit Rate",
           "value": "120%"
         },
         {
           "label": "SPD",
           "value": "134/160"
-        },
-        {
-          "label": "Effect Hit Rate",
-          "value": "120%"
         }
       ],
       "skillPriority": "Talent > Ultimate = Skill = Basic",
@@ -5686,8 +5639,7 @@
             "1308",
             "1507",
             "1504",
-            "1409",
-            "1414"
+            "1409"
           ]
         },
         {
@@ -5705,10 +5657,7 @@
             "1308",
             "1507",
             "1004",
-            "1406",
-            "1218",
-            "1409",
-            "1217"
+            "1409"
           ]
         },
         {
@@ -5717,7 +5666,6 @@
             "1308",
             "1507",
             "1512",
-            "1403",
             "1409"
           ]
         }
@@ -5745,7 +5693,7 @@
           "value": "2900-3200+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80-90%+"
         },
         {
@@ -5765,7 +5713,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23026",
@@ -5781,29 +5729,25 @@
         },
         {
           "id": "23019",
-          "refinement": 1
+          "refinement": null
         },
         {
           "id": "21046",
-          "refinement": 5
+          "refinement": null
         },
         {
           "id": "20012",
-          "refinement": 5
-        },
-        {
-          "id": "23038",
-          "refinement": 1
+          "refinement": null
         }
       ],
       "teams": [
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
+            "1014",
+            "1509",
             "1309",
-            "1306"
+            "1414"
           ]
         },
         {
@@ -5818,19 +5762,19 @@
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1505",
             "1309",
-            "1217"
+            "1502",
+            "1414"
           ]
         },
         {
           "name": null,
           "members": [
-            "1015",
-            "1309",
-            "1306",
-            "1414"
+            "1408",
+            "1412",
+            "1415",
+            "1309"
           ]
         }
       ],
@@ -5861,7 +5805,7 @@
           "value": "120+"
         },
         {
-          "label": "Energy Regeneration Rate",
+          "label": "Energy Regen",
           "value": "19.44%+"
         },
         {
@@ -5932,7 +5876,7 @@
           "members": [
             "1310",
             "1225",
-            "1303",
+            "8005",
             "1321"
           ]
         },
@@ -5940,9 +5884,9 @@
           "name": null,
           "members": [
             "1310",
-            "1225",
             "8005",
-            "1321"
+            "1321",
+            "1301"
           ]
         }
       ],
@@ -5985,7 +5929,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Ice DPS",
+      "role": "Damage dealer",
       "weapons": [
         {
           "id": "24000",
@@ -6055,10 +5999,10 @@
         }
       ],
       "synergies": [
-        "1313",
-        "1303",
         "1101",
+        "1303",
         "1306",
+        "1313",
         "1009",
         "1215"
       ],
@@ -6077,7 +6021,7 @@
           "value": "2000 - 2400+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -6086,7 +6030,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle/Bronya) / 134+"
+          "value": "Base Speed / 134+"
         }
       ],
       "skillPriority": "Ultimate = Skill > Talent > Basic",
@@ -6097,7 +6041,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "CRIT Buffer",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23034",
@@ -6109,10 +6053,6 @@
         },
         {
           "id": "21025",
-          "refinement": 5
-        },
-        {
-          "id": "21018",
           "refinement": 5
         },
         {
@@ -6150,16 +6090,16 @@
           "name": null,
           "members": [
             "1510",
-            "1512",
             "1313",
+            "1004",
             "1414"
           ]
         },
         {
           "name": null,
           "members": [
-            "1408",
-            "1412",
+            "1510",
+            "8007",
             "1313",
             "1414"
           ]
@@ -6192,12 +6132,8 @@
           "value": "119.44 - 124.44%+"
         },
         {
-          "label": "SPD (-1 SPD Build)",
+          "label": "SPD",
           "value": "134"
-        },
-        {
-          "label": "SPD (Hyperspeed)",
-          "value": "160+"
         }
       ],
       "skillPriority": "Skill = Ultimate = Talent > Basic",
@@ -6247,10 +6183,10 @@
         {
           "name": null,
           "members": [
-            "1401",
+            "1513",
             "1314",
-            "1403",
-            "1304"
+            "1512",
+            "1414"
           ]
         },
         {
@@ -6265,10 +6201,10 @@
         {
           "name": null,
           "members": [
-            "1513",
             "1314",
-            "1321",
-            "1414"
+            "1507",
+            "1512",
+            "1222"
           ]
         },
         {
@@ -6304,7 +6240,7 @@
           "value": "2700-3000+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "75% - 100%"
         },
         {
@@ -6313,7 +6249,7 @@
         },
         {
           "label": "SPD",
-          "value": "103 (Base Speed) / 134"
+          "value": "103 / 134"
         }
       ],
       "skillPriority": "Talent > Ult > Skill = Basic",
@@ -6361,8 +6297,17 @@
           "members": [
             "1315",
             "1225",
-            "1303",
-            "1321"
+            "1321",
+            "1414"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1315",
+            "1225",
+            "1321",
+            "1222"
           ]
         },
         {
@@ -6379,17 +6324,8 @@
           "members": [
             "1315",
             "1225",
-            "1321",
-            "1301"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1315",
-            "1225",
-            "1321",
-            "1222"
+            "8005",
+            "1321"
           ]
         }
       ],
@@ -6465,15 +6401,6 @@
           "members": [
             "1317",
             "1225",
-            "8005",
-            "1321"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1317",
-            "1225",
             "1321",
             "1222"
           ]
@@ -6493,7 +6420,16 @@
             "1317",
             "1225",
             "1321",
-            "1304"
+            "1301"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1317",
+            "1225",
+            "1303",
+            "1321"
           ]
         }
       ],
@@ -6536,7 +6472,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": "Break Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23050",
@@ -6587,7 +6523,7 @@
           "members": [
             "1310",
             "1225",
-            "1303",
+            "8005",
             "1321"
           ]
         },
@@ -6595,9 +6531,9 @@
           "name": null,
           "members": [
             "1310",
-            "1225",
             "8005",
-            "1321"
+            "1321",
+            "1301"
           ]
         }
       ],
@@ -6628,7 +6564,7 @@
           "value": "200-250%+"
         },
         {
-          "label": "Effect Hit Rate (Some EHR Light Cones)",
+          "label": "Effect Hit Rate",
           "value": "67%"
         }
       ],
@@ -6677,6 +6613,15 @@
           "members": [
             "1401",
             "1405",
+            "1512",
+            "1414"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1401",
+            "1405",
             "1403",
             "1414"
           ]
@@ -6694,18 +6639,9 @@
           "name": null,
           "members": [
             "1401",
-            "1405",
-            "1403",
-            "1409"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1401",
-            "1405",
-            "1512",
-            "1414"
+            "1510",
+            "1507",
+            "1004"
           ]
         }
       ],
@@ -6732,7 +6668,7 @@
           "value": "850+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "90 - 100%"
         },
         {
@@ -6741,7 +6677,7 @@
         },
         {
           "label": "SPD",
-          "value": "134"
+          "value": "Base Speed / 134 / 160"
         }
       ],
       "skillPriority": "Talent >= Skill = Ultimate > Basic",
@@ -6784,9 +6720,9 @@
           "name": null,
           "members": [
             "1402",
-            "1415",
-            "1512",
-            "1414"
+            "1309",
+            "1403",
+            "1409"
           ]
         },
         {
@@ -6802,9 +6738,9 @@
           "name": null,
           "members": [
             "1402",
-            "1415",
+            "1509",
             "1512",
-            "1409"
+            "1217"
           ]
         },
         {
@@ -6812,8 +6748,8 @@
           "members": [
             "1402",
             "1415",
-            "1512",
-            "1217"
+            "1313",
+            "1414"
           ]
         }
       ],
@@ -6829,7 +6765,7 @@
       "endgameStats": [
         {
           "label": "ATK",
-          "value": "1900 - 2200+ (Pre Combat)"
+          "value": "1900 - 2200+"
         },
         {
           "label": "HP",
@@ -6840,7 +6776,7 @@
           "value": "900+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "80 - 100%"
         },
         {
@@ -6860,7 +6796,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": null,
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23038",
@@ -6872,11 +6808,11 @@
         },
         {
           "id": "21004",
-          "refinement": 5
+          "refinement": null
         },
         {
           "id": "20012",
-          "refinement": 5
+          "refinement": null
         },
         {
           "id": "21046",
@@ -6887,10 +6823,10 @@
         {
           "name": null,
           "members": [
-            "1407",
-            "1413",
+            "1014",
+            "1509",
             "1403",
-            "1409"
+            "1217"
           ]
         },
         {
@@ -6905,8 +6841,8 @@
         {
           "name": null,
           "members": [
-            "1504",
-            "1507",
+            "1407",
+            "1413",
             "1403",
             "1409"
           ]
@@ -6914,10 +6850,10 @@
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1510",
+            "1512",
             "1403",
-            "1217"
+            "1414"
           ]
         }
       ],
@@ -6940,8 +6876,8 @@
           "value": "1100 - 1250+"
         },
         {
-          "label": "CRIT RATE",
-          "value": "80% - 90%+ (In Combat)"
+          "label": "CRIT Rate",
+          "value": "80% - 90%+"
         },
         {
           "label": "CRIT DMG",
@@ -6996,17 +6932,8 @@
           "name": null,
           "members": [
             "1404",
+            "1413",
             "1415",
-            "1403",
-            "1409"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1404",
-            "1415",
-            "1512",
             "1409"
           ]
         },
@@ -7017,6 +6944,15 @@
             "8007",
             "1106",
             "1110"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1404",
+            "1415",
+            "1512",
+            "1409"
           ]
         },
         {
@@ -7044,8 +6980,8 @@
           "value": "8000"
         },
         {
-          "label": "CRIT RATE",
-          "value": "90% - 100% (In Combat)"
+          "label": "CRIT Rate",
+          "value": "90% - 100%"
         },
         {
           "label": "CRIT DMG",
@@ -7102,7 +7038,7 @@
             "1405",
             "1412",
             "1415",
-            "1414"
+            "1512"
           ]
         },
         {
@@ -7117,19 +7053,19 @@
         {
           "name": null,
           "members": [
-            "1401",
             "1405",
-            "1403",
-            "1414"
+            "1512",
+            "1306",
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
+            "1401",
             "1405",
-            "1412",
-            "1415",
-            "1512"
+            "1403",
+            "1414"
           ]
         }
       ],
@@ -7161,7 +7097,7 @@
         },
         {
           "label": "CRIT DMG",
-          "value": "100-120%+ (Before Trace)"
+          "value": "100-120%+"
         },
         {
           "label": "SPD",
@@ -7176,7 +7112,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": "Sub-DPS",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23043",
@@ -7220,19 +7156,19 @@
         {
           "name": null,
           "members": [
-            "1407",
-            "1413",
+            "1510",
             "1406",
-            "1409"
+            "8007",
+            "1004"
           ]
         },
         {
           "name": null,
           "members": [
-            "1410",
-            "1307",
-            "1005",
-            "1406"
+            "1015",
+            "1406",
+            "1306",
+            "1414"
           ]
         }
       ],
@@ -7240,9 +7176,9 @@
         "1220",
         "1006",
         "1308",
-        "1407",
+        "1402",
         "1106",
-        "1402"
+        "1407"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -7256,11 +7192,19 @@
         },
         {
           "label": "SPD",
-          "value": "170+ (In Combat)"
+          "value": "170+"
         },
         {
-          "label": "Effect Hit Rate",
-          "value": "38% / 67%"
+          "label": "ATK",
+          "value": "2200 - 2700"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "100% / 50%"
+        },
+        {
+          "label": "CRIT DMG",
+          "value": "130 - 160%+"
         }
       ],
       "skillPriority": "Talent = Skill > Ultimate > Basic",
@@ -7330,7 +7274,7 @@
           "members": [
             "1407",
             "1413",
-            "1512",
+            "1403",
             "1409"
           ]
         },
@@ -7339,7 +7283,7 @@
           "members": [
             "1407",
             "1413",
-            "1403",
+            "1507",
             "1409"
           ]
         }
@@ -7364,7 +7308,7 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "80-100% (Including Poet)"
+          "value": "80-100%"
         },
         {
           "label": "CRIT DMG",
@@ -7433,9 +7377,9 @@
           "name": null,
           "members": [
             "1408",
-            "1412",
-            "1313",
-            "1414"
+            "1415",
+            "1507",
+            "1512"
           ]
         },
         {
@@ -7443,8 +7387,8 @@
           "members": [
             "1408",
             "1412",
-            "1306",
-            "1313"
+            "1313",
+            "1414"
           ]
         }
       ],
@@ -7476,7 +7420,7 @@
         },
         {
           "label": "CRIT DMG",
-          "value": "160-180%+ (Before Trace)"
+          "value": "160-180%+"
         },
         {
           "label": "SPD",
@@ -7544,8 +7488,8 @@
         {
           "name": null,
           "members": [
-            "1413",
-            "1415",
+            "1504",
+            "1507",
             "1512",
             "1409"
           ]
@@ -7557,7 +7501,7 @@
         "1413",
         "1507",
         "1212",
-        "1401"
+        "1220"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -7575,11 +7519,11 @@
         },
         {
           "label": "SPD",
-          "value": "200+ (in combat)"
+          "value": "200+"
         },
         {
-          "label": "EFFECT RES",
-          "value": "32% (nice to have)"
+          "label": "Effect RES",
+          "value": "32%"
         }
       ],
       "skillPriority": "Ultimate > M.Talent = Skill > Talent = M.Skill > Basic (Healing Focus) or Talent = M.Skill > Ultimate > M.Talent = Skill > Basic (DPS Focus)",
@@ -7628,15 +7572,6 @@
             "1410",
             "1307",
             "1005",
-            "1414"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1410",
-            "1307",
-            "1005",
             "1217"
           ]
         },
@@ -7656,6 +7591,15 @@
             "1307",
             "1005",
             "1304"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1410",
+            "1307",
+            "1005",
+            "1309"
           ]
         }
       ],
@@ -7686,10 +7630,6 @@
           "value": "134 / 160"
         },
         {
-          "label": "EHR",
-          "value": "120%"
-        },
-        {
           "label": "Effect Hit Rate",
           "value": "120%"
         }
@@ -7702,7 +7642,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": "Skill Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23048",
@@ -7717,15 +7657,11 @@
           "refinement": 5
         },
         {
-          "id": "21011",
-          "refinement": 5
-        },
-        {
-          "id": "23021",
-          "refinement": 1
-        },
-        {
           "id": "23034",
+          "refinement": null
+        },
+        {
+          "id": "21011",
           "refinement": null
         },
         {
@@ -7757,8 +7693,8 @@
           "members": [
             "1408",
             "1412",
-            "1313",
-            "1414"
+            "1415",
+            "1313"
           ]
         },
         {
@@ -7766,8 +7702,8 @@
           "members": [
             "1408",
             "1412",
-            "1306",
-            "1313"
+            "1313",
+            "1414"
           ]
         }
       ],
@@ -7795,7 +7731,7 @@
         },
         {
           "label": "SPD",
-          "value": "140+ (Becomes 160+ in combat)"
+          "value": "140+"
         }
       ],
       "skillPriority": "Talent = Skill > Ult >>> Basic",
@@ -7833,10 +7769,6 @@
           "refinement": 1
         },
         {
-          "id": "24005",
-          "refinement": 5
-        },
-        {
           "id": "21050",
           "refinement": null
         }
@@ -7855,14 +7787,6 @@
           "name": null,
           "members": [
             "1413",
-            "8007",
-            "1110"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1413",
             "1415",
             "1512",
             "1409"
@@ -7871,9 +7795,17 @@
         {
           "name": null,
           "members": [
+            "1413",
+            "8007",
+            "1110"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1407",
             "1413",
-            "1512",
+            "1403",
             "1409"
           ]
         }
@@ -7893,8 +7825,12 @@
           "value": "7000 - 8000"
         },
         {
+          "label": "CRIT Rate",
+          "value": "65%"
+        },
+        {
           "label": "CRIT DMG",
-          "value": "160 - 180%+ (Before Trace Buff)"
+          "value": "160 - 180%+"
         },
         {
           "label": "SPD",
@@ -7932,15 +7868,15 @@
           "refinement": null
         },
         {
-          "id": "21016",
-          "refinement": 5
-        },
-        {
           "id": "23005",
           "refinement": null
         },
         {
           "id": "21009",
+          "refinement": null
+        },
+        {
+          "id": "24002",
           "refinement": null
         }
       ],
@@ -7948,9 +7884,9 @@
         {
           "name": null,
           "members": [
-            "1015",
-            "1508",
+            "1510",
             "1306",
+            "1313",
             "1414"
           ]
         },
@@ -7967,7 +7903,7 @@
           "name": null,
           "members": [
             "1510",
-            "1306",
+            "1512",
             "1313",
             "1414"
           ]
@@ -7975,9 +7911,9 @@
         {
           "name": null,
           "members": [
-            "1410",
-            "1307",
-            "1005",
+            "1510",
+            "1306",
+            "1004",
             "1414"
           ]
         }
@@ -8017,7 +7953,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23052",
@@ -8067,17 +8003,17 @@
           "members": [
             "1413",
             "1415",
-            "1512",
+            "8007",
             "1409"
           ]
         },
         {
           "name": null,
           "members": [
-            "1408",
-            "1412",
+            "1407",
             "1415",
-            "1512"
+            "1403",
+            "1409"
           ]
         }
       ],
@@ -8100,11 +8036,11 @@
           "value": "1000+"
         },
         {
-          "label": "Crit Rate",
+          "label": "CRIT Rate",
           "value": "50%"
         },
         {
-          "label": "Crit DMG",
+          "label": "CRIT DMG",
           "value": "100-160%"
         },
         {
@@ -8174,10 +8110,10 @@
         {
           "name": null,
           "members": [
-            "1506",
+            "1505",
             "1501",
             "1502",
-            "1217"
+            "1503"
           ]
         }
       ],
@@ -8192,16 +8128,20 @@
       "substatLine": null,
       "endgameStats": [
         {
-          "label": "SPD",
-          "value": "Base SPD"
+          "label": "ATK",
+          "value": "3600"
         },
         {
-          "label": "ATK",
-          "value": "3600+"
+          "label": "CRIT Rate",
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "150%+ (prior to combat)"
+          "value": "140-180%+"
+        },
+        {
+          "label": "SPD",
+          "value": "Base SPD"
         }
       ],
       "skillPriority": "Elation Skill / Talent >>> Basic = Skill = Ultimate",
@@ -8212,7 +8152,7 @@
       "sources": 2,
       "updated": "2026-12-02",
       "mainStats": null,
-      "role": "Elation Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23054",
@@ -8253,7 +8193,7 @@
         {
           "name": null,
           "members": [
-            "1505",
+            "1506",
             "8009",
             "1502",
             "1503"
@@ -8263,7 +8203,6 @@
           "name": null,
           "members": [
             "1506",
-            "8009",
             "1502",
             "1503"
           ]
@@ -8289,11 +8228,11 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "100% (in-combat)"
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "100% (pre-combat)"
+          "value": "100%"
         },
         {
           "label": "SPD",
@@ -8306,7 +8245,7 @@
     "1503": {
       "name": "Pearl",
       "sources": 2,
-      "updated": "2026-11-25",
+      "updated": "2026-11-26",
       "mainStats": null,
       "role": "Sustain",
       "weapons": [
@@ -8338,8 +8277,6 @@
             "1506",
             "1502",
             "1513",
-            "1501",
-            "8009",
             "1503"
           ]
         },
@@ -8384,16 +8321,12 @@
           "value": "2500-3500"
         },
         {
-          "label": "Speed",
+          "label": "SPD",
           "value": "160-180"
         },
         {
           "label": "Effect RES",
           "value": "50%"
-        },
-        {
-          "label": "SPD",
-          "value": "160 SPD+"
         }
       ],
       "skillPriority": "Elation Skill > Ultimate > Basic > Skill > Talent",
@@ -8427,10 +8360,6 @@
           "refinement": 5
         },
         {
-          "id": "23046",
-          "refinement": 1
-        },
-        {
           "id": "21037",
           "refinement": null
         }
@@ -8457,18 +8386,18 @@
         {
           "name": null,
           "members": [
-            "1513",
             "1504",
             "1507",
-            "1217"
+            "1403",
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
+            "1308",
             "1504",
             "1507",
-            "1403",
             "1409"
           ]
         }
@@ -8496,11 +8425,11 @@
           "value": "100-150%+"
         },
         {
-          "label": "Speed",
+          "label": "SPD",
           "value": "Base / 135"
         },
         {
-          "label": "ER",
+          "label": "Energy Regen",
           "value": "Base"
         }
       ],
@@ -8563,7 +8492,7 @@
           "members": [
             "1505",
             "8009",
-            "1502",
+            "1511",
             "1217"
           ]
         },
@@ -8571,7 +8500,7 @@
           "name": null,
           "members": [
             "1505",
-            "1501",
+            "1511",
             "1502",
             "1503"
           ]
@@ -8593,7 +8522,7 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "100% (in-combat)"
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
@@ -8663,8 +8592,8 @@
           "name": null,
           "members": [
             "1506",
-            "1501",
-            "8009",
+            "1513",
+            "1502",
             "1503"
           ]
         }
@@ -8688,7 +8617,7 @@
           "value": "80-100%"
         },
         {
-          "label": "Speed",
+          "label": "SPD",
           "value": "160-200+"
         },
         {
@@ -8704,7 +8633,7 @@
       "sources": 2,
       "updated": "2026-11-25",
       "mainStats": null,
-      "role": "Debuffer",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23059",
@@ -8735,10 +8664,10 @@
         {
           "name": null,
           "members": [
-            "1513",
-            "1504",
+            "1014",
+            "1509",
             "1507",
-            "1409"
+            "1217"
           ]
         },
         {
@@ -8753,19 +8682,19 @@
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1510",
             "1507",
+            "1004",
             "1217"
           ]
         },
         {
           "name": null,
           "members": [
-            "1513",
             "1504",
             "1507",
-            "1217"
+            "1512",
+            "1409"
           ]
         }
       ],
@@ -8790,6 +8719,10 @@
         {
           "label": "HP",
           "value": "6000+"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
@@ -8827,10 +8760,6 @@
           "refinement": 5
         },
         {
-          "id": "21013",
-          "refinement": 5
-        },
-        {
           "id": "21040",
           "refinement": null
         }
@@ -8851,7 +8780,7 @@
             "1015",
             "1508",
             "1306",
-            "1217"
+            "1409"
           ]
         },
         {
@@ -8859,7 +8788,7 @@
           "members": [
             "1015",
             "1508",
-            "1309",
+            "8007",
             "1306"
           ]
         },
@@ -8889,11 +8818,15 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "90-100% (In-Combat)"
+          "value": "90-100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "120% (Pre-Combat)"
+          "value": "120%"
+        },
+        {
+          "label": "Energy Regen",
+          "value": "119.44-124.44% / 100%"
         },
         {
           "label": "SPD (Sub-DPS)",
@@ -8968,15 +8901,15 @@
             "1014",
             "1509",
             "1507",
-            "1217"
+            "1409"
           ]
         },
         {
           "name": null,
           "members": [
-            "1014",
             "1509",
-            "1403",
+            "8007",
+            "1004",
             "1217"
           ]
         }
@@ -9001,11 +8934,11 @@
         },
         {
           "label": "CRIT Rate",
-          "value": "90-100% (In-Combat)"
+          "value": "90-100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "120% (Pre-Combat)"
+          "value": "120%"
         }
       ],
       "skillPriority": "Talent > Ultimate > Skill > Basic",
@@ -9075,7 +9008,7 @@
           "members": [
             "1510",
             "1512",
-            "1313",
+            "1004",
             "1414"
           ]
         },
@@ -9083,9 +9016,9 @@
           "name": null,
           "members": [
             "1510",
-            "1507",
+            "1313",
             "1004",
-            "1217"
+            "1414"
           ]
         }
       ],
@@ -9104,6 +9037,10 @@
           "value": "3500-4000+"
         },
         {
+          "label": "CRIT Rate",
+          "value": "100%"
+        },
+        {
           "label": "CRIT DMG",
           "value": "100%+"
         },
@@ -9117,18 +9054,18 @@
     },
     "1511": {
       "name": "Aeon ★ Aha",
-      "sources": 1,
+      "sources": 2,
       "updated": "2026-12-02",
       "mainStats": null,
-      "role": "Nihilux - Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23065",
-          "refinement": null
+          "refinement": 1
         },
         {
           "id": "21064",
-          "refinement": null
+          "refinement": 5
         },
         {
           "id": "24006",
@@ -9143,30 +9080,76 @@
           "refinement": null
         }
       ],
-      "teams": [],
+      "teams": [
+        {
+          "name": null,
+          "members": [
+            "1506",
+            "1502",
+            "1511",
+            "1503"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1505",
+            "1502",
+            "1511",
+            "1503"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1513",
+            "1504",
+            "1511",
+            "1409"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1501",
+            "1502",
+            "1511",
+            "1503"
+          ]
+        }
+      ],
       "synergies": [
-        "1217"
+        "1506",
+        "1217",
+        "1505",
+        "1501",
+        "1513",
+        "8009"
       ],
       "substatLine": null,
       "endgameStats": [
         {
           "label": "SPD",
-          "value": "160 SPD+"
+          "value": "150+"
+        },
+        {
+          "label": "CRIT Rate",
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "140%+ (Before Combat)"
+          "value": "140%+"
         }
       ],
-      "skillPriority": "Talent > Skill = Elation Skill = Ultimate > Basic Attack",
+      "skillPriority": "Talent > Skill > Elation Skill > Ultimate > Basic",
       "tracePriority": "A Carnival in Whimsy = A Box of Everything > A Prank on Aeons"
     },
     "1512": {
       "name": "Robin • Summeretto",
       "sources": 2,
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "mainStats": null,
-      "role": "Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23063",
@@ -9189,10 +9172,6 @@
           "refinement": 1
         },
         {
-          "id": "20021",
-          "refinement": 5
-        },
-        {
           "id": "23049",
           "refinement": null
         }
@@ -9201,10 +9180,10 @@
         {
           "name": null,
           "members": [
-            "1407",
-            "1413",
+            "1510",
             "1512",
-            "1409"
+            "1313",
+            "1414"
           ]
         },
         {
@@ -9217,10 +9196,10 @@
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1510",
             "1512",
-            "1217"
+            "1004",
+            "1414"
           ]
         },
         {
@@ -9256,7 +9235,7 @@
           "value": "50%"
         },
         {
-          "label": "Energy Regeneration Rate",
+          "label": "Energy Regen",
           "value": "119.44%"
         }
       ],
@@ -9266,7 +9245,7 @@
     "1513": {
       "name": "Aventurine • Waveflair",
       "sources": 2,
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "mainStats": null,
       "role": "Damage dealer",
       "weapons": [
@@ -9326,9 +9305,9 @@
         {
           "name": null,
           "members": [
-            "1506",
             "1513",
-            "1502",
+            "1504",
+            "1507",
             "1503"
           ]
         }
@@ -9345,11 +9324,11 @@
       "endgameStats": [
         {
           "label": "CRIT Rate",
-          "value": "100% (in combat)"
+          "value": "100%"
         },
         {
           "label": "CRIT DMG",
-          "value": "120% (pre-combat)"
+          "value": "120%"
         },
         {
           "label": "SPD",
@@ -9434,7 +9413,7 @@
           "value": "2000 - 2800+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -9443,7 +9422,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle) / 134 (Recommended) / 143"
+          "value": "Base Speed / 134 / 143"
         }
       ],
       "skillPriority": "Skill > Ultimate > Talent > Basic",
@@ -9524,7 +9503,7 @@
           "value": "2000 - 2800+"
         },
         {
-          "label": "CRIT RATE",
+          "label": "CRIT Rate",
           "value": "65% - 70%+"
         },
         {
@@ -9533,7 +9512,7 @@
         },
         {
           "label": "SPD",
-          "value": "Base Speed (Hyperspeed Sparkle) / 134 (Recommended) / 143"
+          "value": "Base Speed / 134 / 143"
         }
       ],
       "skillPriority": "Skill > Ultimate > Talent > Basic",
@@ -9563,15 +9542,15 @@
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
-        },
-        {
           "id": "23011",
           "refinement": null
         },
         {
           "id": "21053",
+          "refinement": null
+        },
+        {
+          "id": "21016",
           "refinement": null
         }
       ],
@@ -9631,15 +9610,15 @@
           "refinement": 5
         },
         {
-          "id": "21016",
-          "refinement": 1
-        },
-        {
           "id": "23011",
           "refinement": null
         },
         {
           "id": "21053",
+          "refinement": null
+        },
+        {
+          "id": "21016",
           "refinement": null
         }
       ],
@@ -9680,7 +9659,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23019",
@@ -9731,8 +9710,8 @@
           "members": [
             "1310",
             "8005",
-            "1303",
-            "1321"
+            "1321",
+            "1301"
           ]
         },
         {
@@ -9741,13 +9720,13 @@
             "1310",
             "8005",
             "1321",
-            "1222"
+            "1414"
           ]
         }
       ],
       "synergies": [
-        "1303",
         "1315",
+        "1303",
         "1317",
         "1310",
         "1224",
@@ -9765,14 +9744,14 @@
         },
         {
           "label": "SPD",
-          "value": "134-145+ (If using Talia)"
+          "value": "134-145+"
         },
         {
-          "label": "Break Effect%",
-          "value": "150%-250%+ (excluding Ultimate buff)"
+          "label": "Break Effect",
+          "value": "150%-250%+"
         },
         {
-          "label": "Energy Regeneration",
+          "label": "Energy Regen",
           "value": "0%-19.44%+"
         }
       ],
@@ -9784,7 +9763,7 @@
       "sources": 2,
       "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Break Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23019",
@@ -9835,8 +9814,8 @@
           "members": [
             "1310",
             "8006",
-            "1303",
-            "1321"
+            "1321",
+            "1301"
           ]
         },
         {
@@ -9845,13 +9824,13 @@
             "1310",
             "8006",
             "1321",
-            "1222"
+            "1414"
           ]
         }
       ],
       "synergies": [
-        "1303",
         "1315",
+        "1303",
         "1317",
         "1310",
         "1224",
@@ -9869,14 +9848,14 @@
         },
         {
           "label": "SPD",
-          "value": "134-145+ (If using Talia)"
+          "value": "134-145+"
         },
         {
-          "label": "Break Effect%",
-          "value": "150%-250%+ (excluding Ultimate buff)"
+          "label": "Break Effect",
+          "value": "150%-250%+"
         },
         {
-          "label": "Energy Regeneration",
+          "label": "Energy Regen",
           "value": "0%-19.44%+"
         }
       ],
@@ -9886,9 +9865,9 @@
     "8007": {
       "name": "Trailblazer (Caelus)",
       "sources": 2,
-      "updated": "2026-11-25",
+      "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Summon Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23052",
@@ -9919,10 +9898,10 @@
         {
           "name": null,
           "members": [
-            "1413",
-            "1415",
+            "1014",
+            "1509",
             "8007",
-            "1409"
+            "1217"
           ]
         },
         {
@@ -9937,19 +9916,19 @@
         {
           "name": null,
           "members": [
-            "1408",
-            "1412",
-            "1415",
-            "8007"
+            "1510",
+            "8007",
+            "1512",
+            "1414"
           ]
         },
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1510",
             "8007",
-            "1217"
+            "1507",
+            "1004"
           ]
         }
       ],
@@ -9980,7 +9959,7 @@
           "value": "119.44 - 124.44%+"
         },
         {
-          "label": "SPD (Hyperspeed)",
+          "label": "SPD",
           "value": "160+"
         },
         {
@@ -9994,9 +9973,9 @@
     "8008": {
       "name": "Trailblazer (Stelle)",
       "sources": 2,
-      "updated": "2026-11-25",
+      "updated": "2026-11-26",
       "mainStats": null,
-      "role": "Summon Support",
+      "role": "Amplifier",
       "weapons": [
         {
           "id": "23052",
@@ -10027,10 +10006,10 @@
         {
           "name": null,
           "members": [
-            "1413",
-            "1415",
+            "1014",
+            "1509",
             "8008",
-            "1409"
+            "1217"
           ]
         },
         {
@@ -10045,19 +10024,19 @@
         {
           "name": null,
           "members": [
-            "1408",
-            "1412",
-            "1415",
-            "8008"
+            "1510",
+            "8008",
+            "1512",
+            "1414"
           ]
         },
         {
           "name": null,
           "members": [
-            "1014",
-            "1509",
+            "1510",
             "8008",
-            "1217"
+            "1507",
+            "1004"
           ]
         }
       ],
@@ -10088,7 +10067,7 @@
           "value": "119.44 - 124.44%+"
         },
         {
-          "label": "SPD (Hyperspeed)",
+          "label": "SPD",
           "value": "160+"
         },
         {
@@ -10131,7 +10110,7 @@
         {
           "name": null,
           "members": [
-            "1505",
+            "1506",
             "8009",
             "1502",
             "1503"
@@ -10149,29 +10128,29 @@
         {
           "name": null,
           "members": [
-            "1506",
+            "1505",
             "8009",
             "1502",
-            "1503"
+            "1217"
           ]
         },
         {
           "name": null,
           "members": [
-            "1506",
-            "1501",
+            "1505",
             "8009",
-            "1503"
+            "1502",
+            "1414"
           ]
         }
       ],
       "synergies": [
         "1506",
         "1501",
+        "1511",
         "1505",
         "1513",
-        "1306",
-        "1403"
+        "1306"
       ],
       "substatLine": null,
       "endgameStats": [
@@ -10231,7 +10210,7 @@
         {
           "name": null,
           "members": [
-            "1505",
+            "1506",
             "8010",
             "1502",
             "1503"
@@ -10249,29 +10228,29 @@
         {
           "name": null,
           "members": [
-            "1506",
+            "1505",
             "8010",
             "1502",
-            "1503"
+            "1217"
           ]
         },
         {
           "name": null,
           "members": [
-            "1506",
-            "1501",
+            "1505",
             "8010",
-            "1503"
+            "1502",
+            "1414"
           ]
         }
       ],
       "synergies": [
         "1506",
         "1501",
+        "1511",
         "1505",
         "1513",
-        "1306",
-        "1403"
+        "1306"
       ],
       "substatLine": null,
       "endgameStats": [
