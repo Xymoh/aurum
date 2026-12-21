@@ -157,6 +157,10 @@ const zh: Dictionary = {
     percentileTop: "前 {pct}%",
     percentileHint:
       "高于该部位、该主词条随机 +20 圣遗物中 {pct}% 的得分，按游戏的副词条概率模拟并按{name}的权重计算。仅作参考，不是第二个评级。",
+    oneIn: "该部位、该主词条的掉落中，约每 {n} 件才有 1 件达到这个得分。",
+    farmDays: "约 {n} 天",
+    farmDaysHint:
+      "从该秘境刷到更好的一件：约需 {days} 天树脂，通常 {low} 到 {high} 天。已计入套装、部位、主词条，以及强化后副词条更优的概率。未计入圣遗物匣与祝圣之霜，实际会更少。",
     newLabel: "新",
     newSince: "上次（{date}）本浏览器查看时尚未展示",
     deltaSince: "较上次（{date}）本浏览器查看时 {delta}",

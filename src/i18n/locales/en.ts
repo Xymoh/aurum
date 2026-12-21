@@ -182,6 +182,10 @@ export const en = {
     percentileTop: "top {pct}%",
     percentileHint:
       "Scores higher than {pct}% of random +20 pieces for this slot and main stat, simulated from the game's substat odds and weighted for {name}. Context for the number, not a second grade.",
+    oneIn: "About 1 in {n} drops for this slot and main stat scores this high.",
+    farmDays: "~{n} d",
+    farmDaysHint:
+      "A better piece from this domain: about {days} days of resin, usually {low} to {high}. Counts the right set, slot and main stat, then better substats once levelled. The Strongbox and Sanctifying Elixir are not counted, so the real figure is lower.",
     newLabel: "new",
     newSince: "Not on display when this browser last looked, on {date}",
     deltaSince: "{delta} since this browser last looked, on {date}",
