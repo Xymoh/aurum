@@ -91,7 +91,9 @@ export function farmPlan(characters: CharacterData[], limit = 3): FarmTarget[] {
         cost: farmCost(
           character.avatarId,
           slot,
-          current?.score.potentialPercent ?? 0,
+          // Behind a wrong main stat, any piece with the right one is an
+          // upgrade: its substat score is not what needs beating.
+          reason === "replace" && current ? current.score.potentialPercent : 0,
           character.element,
         ),
       };

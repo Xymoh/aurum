@@ -37,7 +37,7 @@ export function genshinShareCard(character: CharacterData, ctx: ShareContext): S
   const build = character.buildScore;
   const luck = luckiest(
     character.artifacts
-      .filter((artifact) => artifact.level >= 20)
+      .filter((artifact) => artifact.level >= 20 && artifact.mainStat.isCorrect !== false)
       .map((artifact) => ({
         slot: artifact.slot,
         percentile: scorePercentile(

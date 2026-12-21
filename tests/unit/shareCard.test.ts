@@ -87,6 +87,22 @@ describe("share card adapters", () => {
     }
   });
 
+  it("does not boast about a piece with the wrong main stat", () => {
+    const [genshin] = buildShowcase(genshinFixture as unknown as EnkaResponse).characters;
+    const artifacts = genshin.artifacts.map((a) => ({
+      ...a,
+      mainStat: { ...a.mainStat, isCorrect: false },
+      score: { ...a.score, potentialPercent: 200 },
+    }));
+    expect(genshinShareCard({ ...genshin, artifacts }, ctx).luck).toBeUndefined();
+
+    const relics = hsr[0].relics.map((r) => ({
+      ...r,
+      score: { ...r.score, mainStatOk: false, potentialPercent: 200 },
+    }));
+    expect(hsrShareCard({ ...hsr[0], relics }, ctx).luck).toBeUndefined();
+  });
+
   it("carries the account through to the card", () => {
     const card = hsrShareCard(hsr[0], ctx);
     expect(card.uid).toBe("700600838");

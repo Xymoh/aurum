@@ -14,7 +14,7 @@ export function hsrShareCard(character: HsrCharacter, ctx: ShareContext): ShareC
   const d = character.diagnostics;
   const luck = luckiest(
     character.relics
-      .filter((relic) => relic.rarity === 5 && relic.level >= 15)
+      .filter((relic) => relic.rarity === 5 && relic.level >= 15 && relic.score.mainStatOk)
       .map((relic) => ({
         slot: relic.slot,
         percentile: hsrScorePercentile(

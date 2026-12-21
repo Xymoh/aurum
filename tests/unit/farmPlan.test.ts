@@ -53,6 +53,24 @@ describe("farm plan", () => {
     expect(top.pieces.map((p) => p.slot).sort()).toEqual(["CIRCLET", "FLOWER", "PLUME", "SANDS"]);
     expect(top.pieces.every((p) => p.reason === "empty")).toBe(true);
   });
+
+  it("costs a wrong main stat like an empty slot, however well its substats rolled", () => {
+    const base = showcase.characters.find((c) => getSetRecommendations(c.avatarId, c.element)[0])!;
+    const goblet = base.artifacts.find((a) => a.slot === "GOBLET")!;
+    const wrongMain = {
+      ...goblet,
+      mainStat: { ...goblet.mainStat, isCorrect: false },
+      score: {
+        ...goblet.score,
+        potentialPercent: 130,
+        reroll: { ...goblet.score.reroll, action: "none" as const },
+      },
+    };
+    const [top] = farmPlan([{ ...base, artifacts: [wrongMain] }]);
+    const piece = top.pieces.find((p) => p.slot === "GOBLET")!;
+    expect(piece.reason).toBe("mainStat");
+    expect(piece.cost).toEqual(farmCost(base.avatarId, "GOBLET", 0, base.element));
+  });
 });
 
 describe("farm cost", () => {
