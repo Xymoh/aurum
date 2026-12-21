@@ -324,9 +324,13 @@ both games have the same two mechanics behind them:
   its slot and main stat, and how many days of Trailblaze Power a better one
   takes, on the same drop constants as Fribbels' Estimated TBP.
 - **SPD targets** - the character's real SPD next to the figures community
-  guides list for them ("106.2, guide: base / 134"), and how much is missing
-  to the next one. Shown without a pass or fail: some guides count buffs from
-  teammates, which a showcase cannot see. It does not change the score.
+  guides list for them ("106.2, guide: base / 134"), without a pass or fail:
+  which one suits a build depends on its team. Under it, the game's own SPD
+  conditions on the equipped sets, traces, Eidolons and Light Cone ("Sprightly
+  Vonwacq: 120 SPD, active"). Those are read from the game text a guide
+  refresh brings in (`src/hsr/spdRules.ts`), so new sets and characters need
+  no entry; the checks that end a refresh print a warning if one is worded in
+  a way it cannot read. None of it changes the score.
 - Crit ratio, substat totals, set bonuses and main stat fit.
 
 Character, light cone, relic, element and Path art is served from StarRailRes

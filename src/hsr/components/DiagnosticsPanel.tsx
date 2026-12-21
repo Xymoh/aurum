@@ -1,39 +1,33 @@
-import type { BuildDiagnostics, HsrRelic } from "../types";
+import type { HsrCharacter } from "../types";
 import { BENCHMARK_ROLLS, MAX_ROLLS } from "../scoring";
 import { formatStat } from "../labels";
 import { useI18n } from "../../i18n";
 import { useHsrVerdict } from "../verdict";
 import { HSR_GUIDES } from "../guide";
 import { baseSpeed } from "../stats";
-import { spdStanding, spdTargets, type SpdTarget } from "../spdTarget";
+import { ruleStanding, spdRulesFor } from "../spdRules";
+import { guideSpdText, spdStanding, spdTargets, type SpdTarget } from "../spdTarget";
 import { useGuide } from "../../lib/buildTarget/guideSource";
 import { InfoTip } from "../../components/ui/InfoTip";
 
 /**
- * SPD against the guide's figures. Stated, not graded: guides may count buffs
- * from teammates, which a showcase cannot see. Renders nothing until the
- * guide has loaded, or when it lists no SPD.
+ * SPD against the guide's figures, then against the conditions the build's
+ * own gear and kit put on it. The guide part is stated, not graded: which
+ * figure suits a build depends on its team and rotation, which a showcase
+ * cannot see. The conditions are the game's own rules, so those do say
+ * whether they are met.
  */
-function SpdRow({ avatarId, spd }: { avatarId: number; spd: number }) {
+function SpdRow({ character }: { character: HsrCharacter }) {
   const { t } = useI18n();
-  const { guide } = useGuide(HSR_GUIDES, String(avatarId));
-  const targets = spdTargets(guide?.endgameStats ?? [], baseSpeed(avatarId));
-  if (targets.length === 0) return null;
+  const { guide, setBonuses } = useGuide(HSR_GUIDES, String(character.avatarId));
+  const { spd } = character.stats;
+  const base = baseSpeed(character.avatarId);
+  const line = guideSpdText(guide?.endgameStats ?? []);
+  const targets = line === null ? [] : spdTargets(line, base);
+  const rules = spdRulesFor(character, guide, setBonuses);
+  if (targets?.length === 0 && rules.length === 0) return null;
 
-  const { last, next, short } = spdStanding(spd, targets);
-  const name = (target: SpdTarget) => target.text ?? t("hsr", "spdBase");
-  const standing = next
-    ? last
-      ? t("hsr", "spdBetween", {
-          last: last.text ? last.spd : name(last),
-          next: next.spd,
-          short: short.toFixed(1),
-        })
-      : t("hsr", "spdShort", { next: next.spd, short: short.toFixed(1) })
-    : last?.text
-      ? t("hsr", "spdReached", { last: last.text })
-      : t("hsr", "spdBaseOnly");
-
+  const list = targets ? targets.map((x) => x.text ?? t("hsr", "spdBase")).join(" / ") : line;
   return (
     <div className="mt-2 border-t border-hsr-line pt-2">
       <div className="flex items-baseline justify-between gap-2">
@@ -46,15 +40,59 @@ function SpdRow({ avatarId, spd }: { avatarId: number; spd: number }) {
           <span className="font-mono text-sm underline decoration-dotted underline-offset-4">
             {/* Cut, not rounded: 159.96 is not 160. */}
             {(Math.floor(spd * 10 + 1e-6) / 10).toFixed(1)}
-            <span className="ml-1.5 text-hsr-muted">
-              {t("hsr", "spdGuide", { list: targets.map(name).join(" / ") })}
-            </span>
+            {list && (
+              <span className="ml-1.5 text-hsr-muted">{t("hsr", "spdGuide", { list })}</span>
+            )}
           </span>
         </InfoTip>
       </div>
-      <p className="mt-0.5 text-xs text-hsr-muted">{standing}</p>
+      {targets && targets.length > 0 && (
+        <p className="mt-0.5 text-xs text-hsr-muted">{guideLine(t, spd, targets, base)}</p>
+      )}
+      {rules.map((rule) => {
+        const { met, next, gap } = ruleStanding(spd, rule);
+        const need = (n: number | null) =>
+          rule.below ? t("hsr", "spdUnder", { n: n ?? 0 }) : String(n);
+        return (
+          <p
+            key={`${rule.source}-${rule.tiers.join()}`}
+            className={`mt-0.5 text-xs ${met === null ? "text-hsr-text/80" : "text-hsr-accent"}`}
+          >
+            {met === null
+              ? t("hsr", "spdRuleMissed", {
+                  source: rule.source,
+                  need: need(next),
+                  gap: gap.toFixed(1),
+                })
+              : next === null
+                ? t("hsr", "spdRuleMet", { source: rule.source, need: need(met) })
+                : t("hsr", "spdRuleTier", {
+                    source: rule.source,
+                    need: need(met),
+                    next: need(next),
+                  })}
+          </p>
+        );
+      })}
     </div>
   );
+}
+
+/** Where the build stands on the guide's figures, without calling the next one a goal. */
+function guideLine(
+  t: ReturnType<typeof useI18n>["t"],
+  spd: number,
+  targets: SpdTarget[],
+  base: number,
+): string {
+  const { last, next } = spdStanding(spd, targets);
+  if (!last) return t("hsr", "spdShort", { next: next?.spd ?? 0 });
+  if (!next) {
+    return last.text ? t("hsr", "spdReached", { last: last.text }) : t("hsr", "spdBaseOnly");
+  }
+  return last.spd <= base
+    ? t("hsr", "spdPastBase", { next: next.spd })
+    : t("hsr", "spdBetween", { last: last.spd, next: next.spd });
 }
 
 /**
@@ -70,20 +108,8 @@ function SpdRow({ avatarId, spd }: { avatarId: number; spd: number }) {
  * previous version showed everything at once and buried the one number that
  * matters.
  */
-export function DiagnosticsPanel({
-  d,
-  tint,
-  relics,
-  avatarId,
-  spd,
-}: {
-  d: BuildDiagnostics;
-  tint: string;
-  relics: HsrRelic[];
-  avatarId: number;
-  /** SPD on the character screen, out of combat. */
-  spd: number;
-}) {
+export function DiagnosticsPanel({ character, tint }: { character: HsrCharacter; tint: string }) {
+  const { diagnostics: d, relics } = character;
   const { t } = useI18n();
   const verdict = useHsrVerdict();
   // Cheapest wins first, the same ordering the Genshin side uses for "Room to
@@ -208,7 +234,7 @@ export function DiagnosticsPanel({
               </span>
             </div>
           )}
-          <SpdRow avatarId={avatarId} spd={spd} />
+          <SpdRow character={character} />
         </div>
 
         {/* Right: what to actually do about it. */}
