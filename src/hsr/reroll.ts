@@ -32,7 +32,7 @@ const DEFAULT_TIERS = [0.8, 0.9, 1.0];
 /** Speed is the one substat whose lowest roll is not 80% of its best. */
 const SPEED_TIERS = [0.7692, 0.8846, 1.0];
 
-function tiersFor(key: HsrStatKey): number[] {
+export function tiersFor(key: HsrStatKey): number[] {
   return key === "SpeedDelta" ? SPEED_TIERS : DEFAULT_TIERS;
 }
 

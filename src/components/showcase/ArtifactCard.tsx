@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { Artifact, ArtifactSubstat } from "../../types/artifact";
 import type { GenshinElement } from "../../types/character";
 import { scorePercentile } from "../../lib/percentile";
+import { farmCost, LEAVE_IT_DAYS, oneInDrops, wholeDays } from "../../lib/farmCost";
 import { PIP, RollPips } from "../ui/RollPips";
 import { ROLL_TIER_BG, rollTier } from "../../lib/rollTier";
 import { getRerollTier, chanceWithin, formatChance } from "../../lib/reroll";
@@ -19,6 +20,18 @@ const TIER_LABEL = { high: "rerollNow", medium: "worthRerolling", low: "lowPrior
 const TIER_BLURB = { high: "blurbHigh", medium: "blurbMedium", low: "blurbLow" } as const;
 
 const ENKA_UI_BASE = "https://enka.network/ui";
+
+/**
+ * When a substat's full name replaces its abbreviation: once the card is wide
+ * enough to hold the name beside six roll pips and the value. Measured on the
+ * card rather than the viewport, because a five-column grid at 1024px has
+ * narrower cards than a two-column one on a phone. The two long names
+ * (Elemental Mastery, Energy Recharge) need more room than the rest.
+ */
+const NAME_FITS = {
+  short: { abbr: "@[11.25rem]:hidden", full: "hidden @[11.25rem]:inline" },
+  long: { abbr: "@[14.5rem]:hidden", full: "hidden @[14.5rem]:inline" },
+};
 
 interface ArtifactCardProps {
   artifact: Artifact;
@@ -134,11 +147,20 @@ export function ArtifactCard({ artifact, avatarId, element, characterName }: Art
     [avatarId, artifact.mainStat.statKey, artifact.score.potentialPercent],
   );
   const topPct = percentile != null ? Math.max(1, Math.round((1 - percentile) * 100)) : null;
+  // "Top 3%" as a drop count, which is how a farmer thinks about it.
+  const oneIn = percentile != null ? oneInDrops(percentile) : null;
   const [iconError, setIconError] = useState(false);
   const gradeColor = gradeVar(artifact.score.grade);
   const artIconUrl = artifact.icon ? `${ENKA_UI_BASE}/${artifact.icon}.png` : null;
   const reroll = artifact.score.reroll;
   const reasonText = useReasonText(reroll);
+  const cost = useMemo(
+    () =>
+      artifact.level >= 20 && avatarId != null
+        ? farmCost(avatarId, artifact.slot, artifact.score.potentialPercent, element)
+        : null,
+    [artifact.level, avatarId, artifact.slot, artifact.score.potentialPercent, element],
+  );
   const rerollTier = reroll.action === "reroll" ? getRerollTier(reroll.expectedDust) : null;
 
   // What the slot wants, so the warning and the "farm a replacement" verdict
@@ -216,12 +238,16 @@ export function ArtifactCard({ artifact, avatarId, element, characterName }: Art
       <hr className="border-dark-border/40" />
 
       {/* Substats */}
-      <div className="flex flex-col gap-0.5">
+      <div className="@container flex flex-col gap-0.5">
         {artifact.substats.map((sub) => (
           <div key={sub.statKey} className="flex items-center justify-between gap-1">
             <span className="min-w-0 flex-1 truncate text-sm text-dark-muted">
-              <span className="sm:hidden">{sub.shortName}</span>
-              <span className="hidden sm:inline">{sub.displayName}</span>
+              <span className={NAME_FITS[sub.displayName.length > 10 ? "long" : "short"].abbr}>
+                {sub.shortName}
+              </span>
+              <span className={NAME_FITS[sub.displayName.length > 10 ? "long" : "short"].full}>
+                {sub.displayName}
+              </span>
             </span>
             <div className="flex flex-shrink-0 items-center gap-1.5">
               <InfoTip
@@ -267,11 +293,33 @@ export function ArtifactCard({ artifact, avatarId, element, characterName }: Art
           {topPct != null ? (
             <InfoTip
               align="right"
-              content={t("showcase", "percentileHint", {
-                pct: Math.round((percentile ?? 0) * 100),
-                slot: t("slots", artifact.slot),
-                name: characterName ?? "",
-              })}
+              content={
+                <>
+                  {t("showcase", "percentileHint", {
+                    pct: Math.round((percentile ?? 0) * 100),
+                    slot: t("slots", artifact.slot),
+                    name: characterName ?? "",
+                  })}
+                  {oneIn != null && oneIn >= 2 && artifact.level >= 20 && (
+                    <span className="mt-1 block font-medium">
+                      {t("showcase", "oneIn", { n: oneIn })}
+                    </span>
+                  )}
+                  {/* What beating it would cost. A wrong main stat is left
+                      out: there the score is not what needs beating. */}
+                  {artifact.level >= 20 && artifact.mainStat.isCorrect !== false && (
+                    <span className="mt-1 block text-dark-muted">
+                      {cost && cost.days < LEAVE_IT_DAYS
+                        ? t("showcase", "beatDays", {
+                            days: wholeDays(cost.days),
+                            low: wholeDays(cost.low),
+                            high: wholeDays(cost.high),
+                          })
+                        : t("showcase", "beatLeaveIt")}
+                    </span>
+                  )}
+                </>
+              }
             >
               <span
                 className="font-mono text-sm font-bold tabular-nums underline decoration-dotted underline-offset-4"
@@ -372,11 +420,28 @@ export function ArtifactCard({ artifact, avatarId, element, characterName }: Art
       )}
 
       {reroll.action === "replace" && (
-        <InfoTip className="-mx-1" content={reasonText}>
+        <InfoTip
+          className="-mx-1"
+          content={
+            <>
+              {reasonText}
+              {reroll.action === "replace" && cost && (
+                <span className="mt-1 block text-dark-muted">
+                  {t("showcase", "farmDaysHint", {
+                    days: wholeDays(cost.days),
+                    low: wholeDays(cost.low),
+                    high: wholeDays(cost.high),
+                  })}
+                </span>
+              )}
+            </>
+          }
+        >
           <VerdictRow
             color="var(--verdict-replace)"
             icon={<RecycleIcon className="h-3 w-3 flex-shrink-0" />}
             label={t("verdict", "farmReplacement")}
+            value={cost ? t("showcase", "farmDays", { n: wholeDays(cost.days) }) : undefined}
             sub={farmText}
           />
         </InfoTip>

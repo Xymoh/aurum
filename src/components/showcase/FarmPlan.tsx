@@ -1,6 +1,7 @@
 import { useMemo } from "react";
 import type { CharacterData } from "../../types/character";
 import { farmPlan, type FarmReason } from "../../lib/farmPlan";
+import { wholeDays } from "../../lib/farmCost";
 import { RecycleIcon } from "../ui/icons";
 import { RemoteImg } from "../ui/RemoteImg";
 import { useI18n } from "../../i18n";
@@ -84,10 +85,27 @@ export function FarmPlan({ characters, onSelectCharacter }: FarmPlanProps) {
                   <button
                     type="button"
                     onClick={() => onSelectCharacter(piece.characterId)}
-                    title={t("showcase", REASON_KEY[piece.reason])}
+                    title={
+                      piece.cost
+                        ? `${t("showcase", REASON_KEY[piece.reason])}. ${t(
+                            "showcase",
+                            "farmDaysHint",
+                            {
+                              days: wholeDays(piece.cost.days),
+                              low: wholeDays(piece.cost.low),
+                              high: wholeDays(piece.cost.high),
+                            },
+                          )}`
+                        : t("showcase", REASON_KEY[piece.reason])
+                    }
                     className="rounded-md border border-dark-border/70 bg-dark-bg/40 px-2 py-0.5 text-xs text-dark-text transition-colors hover:border-accent/50"
                   >
                     {piece.characterName} · {t("slots", piece.slot)}
+                    {piece.cost && (
+                      <span className="ml-1.5 tabular-nums text-dark-muted">
+                        {t("showcase", "farmDays", { n: wholeDays(piece.cost.days) })}
+                      </span>
+                    )}
                     <span className="sr-only"> ({t("showcase", REASON_KEY[piece.reason])})</span>
                   </button>
                 </li>

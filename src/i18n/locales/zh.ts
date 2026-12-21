@@ -157,6 +157,12 @@ const zh: Dictionary = {
     percentileTop: "前 {pct}%",
     percentileHint:
       "高于该部位、该主词条随机 +20 圣遗物中 {pct}% 的得分，按游戏的副词条概率模拟并按{name}的权重计算。仅作参考，不是第二个评级。",
+    oneIn: "该部位、该主词条的掉落中，约每 {n} 件才有 1 件达到这个得分。",
+    farmDays: "约 {n} 天",
+    beatDays: "刷到更好的一件：约需 {days} 天树脂，通常 {low} 到 {high} 天。",
+    beatLeaveIt: "刷到更好的一件需要 3 个月以上的树脂，不值得追求。",
+    farmDaysHint:
+      "从该秘境刷到更好的一件：约需 {days} 天树脂，通常 {low} 到 {high} 天。已计入套装、部位、主词条，以及强化后副词条更优的概率。未计入圣遗物匣与祝圣之霜，实际会更少。",
     newLabel: "新",
     newSince: "上次（{date}）本浏览器查看时尚未展示",
     deltaSince: "较上次（{date}）本浏览器查看时 {delta}",
@@ -450,6 +456,7 @@ const zh: Dictionary = {
     actionSave: "保存图片",
     actionCopyLink: "复制链接",
     actionMore: "更多",
+    luck: "{slot}：每 {n} 件掉落才有 1 件",
     postText: "{name} 在 {site} 获得 {score} 分（{grade}）",
     postTextPartial: "{name} - {site}",
     statusLinkCopied: "链接已复制",
@@ -612,6 +619,14 @@ const zh: Dictionary = {
     usefulSuffix: "/{total} 有效",
     perDieSuffix: " / 次",
     hopeFor: "期望出 {stats}",
+    percentileHint:
+      "高于该部位、该主词条随机 +15 遗器中 {pct}% 的得分，按游戏的副词条概率模拟并按该角色的权重计算。仅作参考，不是第二个评级。",
+    oneIn: "该部位、该主词条的掉落中，约每 {n} 件才有 1 件达到这个得分。",
+    farmDays: "约 {n} 天",
+    beatDays: "刷到更好的一件：约需 {days} 天开拓力，通常 {low} 到 {high} 天。",
+    beatLeaveIt: "刷到更好的一件需要 3 个月以上的开拓力，不值得追求。",
+    farmDaysHint:
+      "刷到更好的遗器：约需 {days} 天开拓力，通常 {low} 到 {high} 天。已计入套装、部位、主词条，以及强化后副词条更优的概率。未计入遗器合成与自塑尘脂，实际会更少。",
     rollTipLabel: "{n} 次强化 · 平均为最大值的 {pct}%",
     rollTipHeading: "{n} 次强化 · 平均为最大值的 {pct}%",
     rollTipBody:

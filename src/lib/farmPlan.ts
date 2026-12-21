@@ -2,6 +2,7 @@ import type { ArtifactSlot } from "../types/artifact";
 import type { CharacterData } from "../types/character";
 import { SLOT_ORDER } from "./constants";
 import { getSetRecommendations } from "./scoring";
+import { farmCost, type FarmCost } from "./farmCost";
 
 /**
  * Domains that drop each pair of sets. Since Archaic Petra (15014) the game
@@ -46,6 +47,8 @@ export interface FarmPiece {
   characterName: string;
   slot: ArtifactSlot;
   reason: FarmReason;
+  /** Resin time to farm something better than what is there, when it can be estimated. */
+  cost: FarmCost | null;
 }
 
 export interface FarmTarget {
@@ -79,7 +82,21 @@ export function farmPlan(characters: CharacterData[], limit = 3): FarmTarget[] {
     for (const slot of SLOT_ORDER) {
       const reason = reasonFor(character, slot);
       if (!reason) continue;
-      const piece = { characterId: character.id, characterName: character.name, slot, reason };
+      const current = character.artifacts.find((a) => a.slot === slot);
+      const piece = {
+        characterId: character.id,
+        characterName: character.name,
+        slot,
+        reason,
+        cost: farmCost(
+          character.avatarId,
+          slot,
+          // Behind a wrong main stat, any piece with the right one is an
+          // upgrade: its substat score is not what needs beating.
+          reason === "replace" && current ? current.score.potentialPercent : 0,
+          character.element,
+        ),
+      };
       // A 2+2 loadout's two sets often share a domain; count the slot there once.
       const keys = new Set(setIds.map((id) => domainKey(id)));
       for (const key of keys) {

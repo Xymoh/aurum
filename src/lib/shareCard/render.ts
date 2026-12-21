@@ -235,6 +235,10 @@ function drawScore(ctx: Ctx, model: ShareCardModel, theme: typeof CARD_THEME.gen
   ctx.font = `500 14px ${MONO}`;
   ctx.fillStyle = theme.muted;
   ctx.fillText(model.footnote, COL_R, 156);
+  if (model.luck) {
+    ctx.fillStyle = model.accent;
+    ctx.fillText(model.luck, COL_R, 176);
+  }
   ctx.textAlign = "left";
 }
 

@@ -4,6 +4,7 @@ import type { CharacterData } from "../../types/character";
 import { gradeVar, tint } from "../../lib/grade";
 import { formatScore } from "../../lib/format";
 import { getWeakestArtifacts } from "../../lib/insights";
+import { wholeDays, type FarmCost } from "../../lib/farmCost";
 import { getRerollTier, formatChance } from "../../lib/reroll";
 import { TargetIcon, DiceIcon, RecycleIcon } from "../ui/icons";
 import { GradeBadge } from "../ui/GradeBadge";
@@ -30,7 +31,7 @@ interface WeakestArtifactsProps {
  * stats to nominate. That used to sit in a hover-only tooltip; everything
  * else (multi-try odds, ceiling) is on the artifact card one click away.
  */
-function ActionLine({ artifact }: { artifact: Artifact }) {
+function ActionLine({ artifact, cost }: { artifact: Artifact; cost: FarmCost | null }) {
   const { t } = useI18n();
   const reroll = artifact.score.reroll;
 
@@ -62,13 +63,20 @@ function ActionLine({ artifact }: { artifact: Artifact }) {
   if (reroll.action === "replace") {
     return (
       <div
-        className="flex items-center gap-1 rounded-md px-2 py-1 text-xs font-semibold"
+        className="flex items-center justify-between gap-2 rounded-md px-2 py-1 text-xs font-semibold"
         style={{
           backgroundColor: tint("var(--verdict-replace)", 12),
           color: "var(--verdict-replace)",
         }}
       >
-        <RecycleIcon className="h-3 w-3" /> {t("verdict", "farmReplacement")}
+        <span className="flex items-center gap-1">
+          <RecycleIcon className="h-3 w-3" /> {t("verdict", "farmReplacement")}
+        </span>
+        {cost && (
+          <span className="whitespace-nowrap font-mono">
+            {t("showcase", "farmDays", { n: wholeDays(cost.days) })}
+          </span>
+        )}
       </div>
     );
   }
@@ -106,7 +114,7 @@ export function WeakestArtifacts({ characters, onSelectCharacter }: WeakestArtif
       </div>
 
       <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-        {items.map(({ artifact, characterId, characterName, characterIcon }) => {
+        {items.map(({ artifact, characterId, characterName, characterIcon, cost }) => {
           const color = gradeVar(artifact.score.grade);
           const avatarUrl = characterIcon ? `${ENKA_UI_BASE}/${characterIcon}.png` : null;
 
@@ -151,7 +159,7 @@ export function WeakestArtifacts({ characters, onSelectCharacter }: WeakestArtif
                 </div>
               </div>
 
-              <ActionLine artifact={artifact} />
+              <ActionLine artifact={artifact} cost={cost} />
             </button>
           );
         })}

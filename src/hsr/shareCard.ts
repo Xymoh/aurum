@@ -6,10 +6,25 @@ import { elementTint } from "./labels";
 import { SLOT_COUNT } from "./scoring";
 import { statRowFor } from "./stats";
 import type { HsrCharacter } from "./types";
+import { hsrScorePercentile } from "./farmCost";
+import { luckiest } from "../lib/farmCost";
 
 export function hsrShareCard(character: HsrCharacter, ctx: ShareContext): ShareCardModel {
   const { t } = ctx;
   const d = character.diagnostics;
+  const luck = luckiest(
+    character.relics
+      .filter((relic) => relic.rarity === 5 && relic.level >= 15 && relic.score.mainStatOk)
+      .map((relic) => ({
+        slot: relic.slot,
+        percentile: hsrScorePercentile(
+          character.avatarId,
+          relic.slot,
+          relic.mainStat.key,
+          relic.score.potentialPercent,
+        ),
+      })),
+  );
 
   return {
     game: "hsr",
@@ -39,6 +54,9 @@ export function hsrShareCard(character: HsrCharacter, ctx: ShareContext): ShareC
       note: t("shareCard", "pieces", { filled: character.relics.length, total: SLOT_COUNT }),
     },
     footnote: t("shareCard", "rolls", { effective: d.effectiveRolls, total: d.totalRolls }),
+    ...(luck
+      ? { luck: t("shareCard", "luck", { slot: t("hsrSlots", luck.slot), n: luck.n }) }
+      : {}),
     stats: statRowFor(character).map((s) => ({ label: t("hsr", s.label), value: s.value })),
     pieces: character.relics.map((relic) => ({
       iconUrl: relicIcon(relic.tid),

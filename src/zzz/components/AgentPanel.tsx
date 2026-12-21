@@ -295,7 +295,7 @@ export function AgentPanel({ agent, index, open, onToggle }: AgentPanelProps) {
                   ))}
               </div>
               <BuildPanel d={d} meta={meta} tint={tint} />
-              <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
                 {agent.discs.map((disc) => (
                   <DiscCard key={disc.id} disc={disc} weights={meta.stats} />
                 ))}

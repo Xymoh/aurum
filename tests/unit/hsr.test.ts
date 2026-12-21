@@ -19,6 +19,7 @@ import {
   substatScale,
 } from "../../src/hsr/scoring";
 import { gradeColor } from "../../src/hsr/labels";
+import { hsrFarmCost, hsrScorePercentile } from "../../src/hsr/farmCost";
 import { isValidHsrUid } from "../../src/lib/uid";
 import {
   getWeights,
@@ -477,5 +478,49 @@ describe("crit ratio", () => {
     // balance against, so the ratio has to come from the final stats.
     const saber = scoreCharacter(parsed.characters.find((c) => c.avatarId === 1014)!);
     expect(saber.diagnostics.critRatio).toBeCloseTo(saber.stats.critDmg / saber.stats.critRate, 6);
+  });
+
+  it("is left out for a character who does not build both crit stats", () => {
+    // Sparkle wants CRIT DMG and no CRIT Rate, so 1:2 is not her target.
+    const sparkle = scoreCharacter(parsed.characters.find((c) => c.avatarId === 1306)!);
+    expect(sparkle.stats.critRate).toBeGreaterThan(0);
+    expect(sparkle.diagnostics.critRatio).toBeNull();
+  });
+});
+
+describe("cost to beat", () => {
+  // Saber (1014). A Head has one main stat, so the odds are set x slot only.
+  it("matches the hand-computed median for any Head at all", () => {
+    // 0.5 set x 0.25 slot x 2.1 relics = 0.2625 per run; median runs
+    // ln(0.5) / ln(1 - 0.2625) = 2.276; x 40 power / 240 a day = 0.379 days.
+    const cost = hsrFarmCost(1014, "HEAD", 0)!;
+    expect(cost.days).toBeCloseTo(0.379, 2);
+    expect(cost.low).toBeLessThan(cost.days);
+    expect(cost.high).toBeGreaterThan(cost.days);
+    expect(cost.gain).toBeGreaterThan(0);
+  });
+
+  it("costs more to beat a better relic, and more for a rarer main stat", () => {
+    const weak = hsrFarmCost(1014, "HEAD", 60)!;
+    expect(hsrFarmCost(1014, "HEAD", 120)!.days).toBeGreaterThan(weak.days);
+    // Saber's Body wants CRIT, a tenth of drops each, against a certain HP Head.
+    expect(hsrFarmCost(1014, "BODY", 60)!.days).toBeGreaterThan(weak.days);
+  });
+
+  it("places a relic among simulated drops, and the worn ones are not all junk", () => {
+    for (const relic of saber.relics) {
+      const p = hsrScorePercentile(
+        1014,
+        relic.slot,
+        relic.mainStat.key,
+        relic.score.potentialPercent,
+      );
+      expect(p).toBeGreaterThanOrEqual(0);
+      expect(p).toBeLessThanOrEqual(1);
+    }
+    // A simulated drop can never beat the optimal relic, and always beats nothing.
+    expect(hsrScorePercentile(1014, "HEAD", "HPDelta", 200.1)).toBe(1);
+    expect(hsrScorePercentile(1014, "HEAD", "HPDelta", 0)).toBe(0);
+    expect(hsrFarmCost(1014, "HEAD", 200.1)).toBeNull();
   });
 });

@@ -78,7 +78,7 @@ export function BuildPanel({
         </div>
       )}
 
-      <div className="grid gap-3 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
         <div className="rounded-lg border border-zzz-border/70 bg-zzz-inset p-3">
           <h3 className="mb-2 font-mono text-xs font-bold uppercase tracking-[0.18em] text-zzz-muted">
             {t("zzz", "substatTotals")}
