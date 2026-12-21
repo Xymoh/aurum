@@ -323,6 +323,10 @@ both games have the same two mechanics behind them:
 - **Cost to beat** - where a relic sits among what the game would drop for
   its slot and main stat, and how many days of Trailblaze Power a better one
   takes, on the same drop constants as Fribbels' Estimated TBP.
+- **SPD targets** - the character's real SPD next to the figures community
+  guides list for them ("106.2, guide: base / 134"), and how much is missing
+  to the next one. Shown without a pass or fail: some guides count buffs from
+  teammates, which a showcase cannot see. It does not change the score.
 - Crit ratio, substat totals, set bonuses and main stat fit.
 
 Character, light cone, relic, element and Path art is served from StarRailRes
