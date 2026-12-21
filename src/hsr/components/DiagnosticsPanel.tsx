@@ -3,6 +3,59 @@ import { BENCHMARK_ROLLS, MAX_ROLLS } from "../scoring";
 import { formatStat } from "../labels";
 import { useI18n } from "../../i18n";
 import { useHsrVerdict } from "../verdict";
+import { HSR_GUIDES } from "../guide";
+import { baseSpeed } from "../stats";
+import { spdStanding, spdTargets, type SpdTarget } from "../spdTarget";
+import { useGuide } from "../../lib/buildTarget/guideSource";
+import { InfoTip } from "../../components/ui/InfoTip";
+
+/**
+ * SPD against the guide's figures. Stated, not graded: guides may count buffs
+ * from teammates, which a showcase cannot see. Renders nothing until the
+ * guide has loaded, or when it lists no SPD.
+ */
+function SpdRow({ avatarId, spd }: { avatarId: number; spd: number }) {
+  const { t } = useI18n();
+  const { guide } = useGuide(HSR_GUIDES, String(avatarId));
+  const targets = spdTargets(guide?.endgameStats ?? [], baseSpeed(avatarId));
+  if (targets.length === 0) return null;
+
+  const { last, next, short } = spdStanding(spd, targets);
+  const name = (target: SpdTarget) => target.text ?? t("hsr", "spdBase");
+  const standing = next
+    ? last
+      ? t("hsr", "spdBetween", {
+          last: last.text ? last.spd : name(last),
+          next: next.spd,
+          short: short.toFixed(1),
+        })
+      : t("hsr", "spdShort", { next: next.spd, short: short.toFixed(1) })
+    : last?.text
+      ? t("hsr", "spdReached", { last: last.text })
+      : t("hsr", "spdBaseOnly");
+
+  return (
+    <div className="mt-2 border-t border-hsr-line pt-2">
+      <div className="flex items-baseline justify-between gap-2">
+        <span className="text-sm text-hsr-muted">{t("hsr", "rowSpd")}</span>
+        <InfoTip
+          align="right"
+          panelClassName="border-hsr-border bg-hsr-panel text-hsr-text"
+          content={t("hsr", "spdNote")}
+        >
+          <span className="font-mono text-sm underline decoration-dotted underline-offset-4">
+            {/* Cut, not rounded: 159.96 is not 160. */}
+            {(Math.floor(spd * 10 + 1e-6) / 10).toFixed(1)}
+            <span className="ml-1.5 text-hsr-muted">
+              {t("hsr", "spdGuide", { list: targets.map(name).join(" / ") })}
+            </span>
+          </span>
+        </InfoTip>
+      </div>
+      <p className="mt-0.5 text-xs text-hsr-muted">{standing}</p>
+    </div>
+  );
+}
 
 /**
  * The aggregate view of a build.
@@ -21,10 +74,15 @@ export function DiagnosticsPanel({
   d,
   tint,
   relics,
+  avatarId,
+  spd,
 }: {
   d: BuildDiagnostics;
   tint: string;
   relics: HsrRelic[];
+  avatarId: number;
+  /** SPD on the character screen, out of combat. */
+  spd: number;
 }) {
   const { t } = useI18n();
   const verdict = useHsrVerdict();
@@ -150,6 +208,7 @@ export function DiagnosticsPanel({
               </span>
             </div>
           )}
+          <SpdRow avatarId={avatarId} spd={spd} />
         </div>
 
         {/* Right: what to actually do about it. */}

@@ -113,6 +113,11 @@ interface StatInput {
   sets: { setId: number; pieces: number }[];
 }
 
+/** SPD before traces and gear, which no level or ascension changes. */
+export function baseSpeed(avatarId: number): number {
+  return atLevel(TABLES.characters[String(avatarId)]?.at(-1)?.spd, 1);
+}
+
 export function computeStats(input: StatInput): HsrStats {
   const charCurves = TABLES.characters[String(input.avatarId)]?.[input.promotion] ?? {};
   const lcCurves = input.lightCone
