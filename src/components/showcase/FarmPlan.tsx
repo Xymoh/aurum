@@ -102,7 +102,7 @@ export function FarmPlan({ characters, onSelectCharacter }: FarmPlanProps) {
                   >
                     {piece.characterName} · {t("slots", piece.slot)}
                     {piece.cost && (
-                      <span className="ml-1.5 font-mono text-dark-muted">
+                      <span className="ml-1.5 tabular-nums text-dark-muted">
                         {t("showcase", "farmDays", { n: wholeDays(piece.cost.days) })}
                       </span>
                     )}

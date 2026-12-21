@@ -183,7 +183,9 @@ export const en = {
     percentileHint:
       "Scores higher than {pct}% of random +20 pieces for this slot and main stat, simulated from the game's substat odds and weighted for {name}. Context for the number, not a second grade.",
     oneIn: "About 1 in {n} drops for this slot and main stat scores this high.",
-    farmDays: "~{n} d",
+    farmDays: "~{n}d",
+    beatDays: "Farming a better one: about {days} days of resin, usually {low} to {high}.",
+    beatLeaveIt: "Farming a better one would take 3+ months of resin. Not worth chasing.",
     farmDaysHint:
       "A better piece from this domain: about {days} days of resin, usually {low} to {high}. Counts the right set, slot and main stat, then better substats once levelled. The Strongbox and Sanctifying Elixir are not counted, so the real figure is lower.",
     newLabel: "new",
@@ -495,6 +497,8 @@ export const en = {
     actionSave: "Save image",
     actionCopyLink: "Copy link",
     actionMore: "More",
+    /** The build's rarest piece, drawn under the score. */
+    luck: "{slot}: 1 in {n} drops",
     /** The post text X is opened with. `{site}` is the game's wordmark. */
     postText: "{name} scored {score} ({grade}) on {site}",
     postTextPartial: "{name} on {site}",
@@ -661,6 +665,16 @@ export const en = {
     usefulSuffix: "/{total} useful",
     perDieSuffix: " / die",
     hopeFor: "Hope for {stats}",
+    percentileHint:
+      "Scores higher than {pct}% of random +15 relics for this slot and main stat, simulated from the game's substat odds and weighted for this character. Context for the number, not a second grade.",
+    oneIn: "About 1 in {n} drops for this slot and main stat scores this high.",
+    farmDays: "~{n}d",
+    beatDays:
+      "Farming a better one: about {days} days of Trailblaze Power, usually {low} to {high}.",
+    beatLeaveIt:
+      "Farming a better one would take 3+ months of Trailblaze Power. Not worth chasing.",
+    farmDaysHint:
+      "A better relic: about {days} days of Trailblaze Power, usually {low} to {high}. Counts the right set, slot and main stat, then better substats once levelled. Relic synthesis and Self-Modeling Resin are not counted, so the real figure is lower.",
     rollTipLabel: "{n} rolls, average {pct}% of max",
     rollTipHeading: "{n} rolls · average {pct}% of max",
     rollTipBody:

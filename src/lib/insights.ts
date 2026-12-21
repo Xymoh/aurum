@@ -1,11 +1,19 @@
 import type { Artifact } from "../types/artifact";
 import type { CharacterData } from "../types/character";
+import { farmCost, type FarmCost } from "./farmCost";
 
 export interface RankedArtifact {
   artifact: Artifact;
   characterId: string;
   characterName: string;
   characterIcon: string;
+  /** Resin time to farm something better; only worked out for pieces to replace. */
+  cost: FarmCost | null;
+}
+
+/** Score points a replacement buys per day of resin spent farming it. */
+function gainPerDay(entry: RankedArtifact): number {
+  return entry.cost ? entry.cost.gain / entry.cost.days : 0;
 }
 
 /**
@@ -38,7 +46,9 @@ function actionRank(entry: RankedArtifact): number {
  * player has 10+ characters built.
  *
  * Ordering leads with the best uses of Dust of Enlightenment (cheapest expected
- * spend first), then the weakest pieces that need replacing outright. Ranking
+ * spend first), then the pieces that need replacing outright, the one that buys
+ * the most score per day of resin first: a weak Flower is a day's farming, a
+ * weak elemental Goblet can be a month, and the list should say which. Ranking
  * purely by lowest score, as this once did, filled the list with junk that no
  * amount of rerolling can fix - technically "the worst", but useless as advice.
  */
@@ -51,6 +61,15 @@ export function getWeakestArtifacts(characters: CharacterData[], limit = 6): Ran
         characterId: character.id,
         characterName: character.name,
         characterIcon: character.icon,
+        cost:
+          artifact.score.reroll.action === "replace"
+            ? farmCost(
+                character.avatarId,
+                artifact.slot,
+                artifact.score.potentialPercent,
+                character.element,
+              )
+            : null,
       });
     }
   }
@@ -58,11 +77,15 @@ export function getWeakestArtifacts(characters: CharacterData[], limit = 6): Ran
   all.sort((a, b) => {
     const rank = actionRank(a) - actionRank(b);
     if (rank !== 0) return rank;
-    // Within reroll tiers, cheapest expected dust first; otherwise weakest first.
+    // Within reroll tiers, cheapest expected dust first; replacements by what
+    // a day of resin buys, weakest first where that ties.
     if (a.artifact.score.reroll.action === "reroll") {
       return a.artifact.score.reroll.expectedDust - b.artifact.score.reroll.expectedDust;
     }
-    return a.artifact.score.potentialPercent - b.artifact.score.potentialPercent;
+    return (
+      gainPerDay(b) - gainPerDay(a) ||
+      a.artifact.score.potentialPercent - b.artifact.score.potentialPercent
+    );
   });
 
   const perCharacter = new Map<string, number>();

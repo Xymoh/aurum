@@ -75,7 +75,7 @@ export function BuildDiagnostics({ character }: { character: CharacterData }) {
         </p>
       </div>
 
-      <div className="grid gap-3 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
         <div className="rounded-lg border border-dark-border/70 bg-dark-bg/30 p-3">
           <h4 className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-dark-muted">
             {t("diag", "substatTotals")}

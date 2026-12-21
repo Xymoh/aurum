@@ -8,7 +8,7 @@
 
 import type { ArtifactSlot } from "../types/artifact";
 import type { CharacterData } from "../types/character";
-import { getBuildConfig, substatWeightFor } from "./scoring";
+import { getBuildConfig, scoringWeightsFor, substatWeightFor } from "./scoring";
 
 /** Below this weight a roll is doing nothing useful and counts as waste. */
 const WASTE_THRESHOLD = 0.2;
@@ -32,7 +32,11 @@ interface GenshinBuildDiagnostics {
     rolls: number;
     value: number;
   }[];
-  /** CRIT DMG per point of CRIT Rate on the character screen; roughly 2 is balanced. */
+  /**
+   * CRIT DMG per point of CRIT Rate on the character screen; roughly 2 is
+   * balanced. Null for a build that does not want both crit stats, where a
+   * 1:2 target would be advice about stats the character never uses.
+   */
   critRatio: number | null;
   /** The character's Energy Recharge against the rotation requirement, when one is curated. */
   energy: { current: number; target: number } | null;
@@ -80,6 +84,10 @@ export function buildDiagnostics(character: CharacterData): GenshinBuildDiagnost
   const { critRate, critDmg, energyRecharge } = character.stats;
   const target = getBuildConfig(character.avatarId, character.element)?.er_threshold;
 
+  const weights = scoringWeightsFor(character.avatarId);
+  const wantsCrit =
+    (weights.CRIT_RATE ?? 0) >= WASTE_THRESHOLD && (weights.CRIT_DMG ?? 0) >= WASTE_THRESHOLD;
+
   const weakestArt = [...character.artifacts].sort(
     (a, b) => a.score.potentialPercent - b.score.potentialPercent,
   )[0];
@@ -92,7 +100,7 @@ export function buildDiagnostics(character: CharacterData): GenshinBuildDiagnost
     totals: [...totals.values()]
       .map((t) => ({ ...t, value: Math.round(t.value * 10) / 10 }))
       .sort((a, b) => b.rolls - a.rolls),
-    critRatio: critRate > 0 ? critDmg / critRate : null,
+    critRatio: wantsCrit && critRate > 0 ? critDmg / critRate : null,
     energy: target ? { current: energyRecharge, target } : null,
     weakest: weakestArt
       ? { slot: weakestArt.slot, percent: weakestArt.score.potentialPercent }

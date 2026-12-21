@@ -61,7 +61,7 @@ const DEFAULT_WEIGHTS: ScoringWeights = {
   FLAT_DEF: 0,
 };
 
-function mulberry32(seed: number): () => number {
+export function mulberry32(seed: number): () => number {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;
@@ -71,7 +71,7 @@ function mulberry32(seed: number): () => number {
   };
 }
 
-function hash(str: string): number {
+export function hash(str: string): number {
   let h = 2166136261;
   for (let i = 0; i < str.length; i++) {
     h ^= str.charCodeAt(i);
@@ -157,7 +157,11 @@ export function scoreDistribution(avatarId: number, mainStatKey: string): Float6
  * mark is better than 88% of what the game would drop for this slot.
  */
 export function scorePercentile(avatarId: number, mainStatKey: string, percent: number): number {
-  const scores = scoreDistribution(avatarId, mainStatKey);
+  return shareBelow(scoreDistribution(avatarId, mainStatKey), percent);
+}
+
+/** The share of a sorted sample that falls below a score, 0 to 1. */
+export function shareBelow(scores: Float64Array, percent: number): number {
   // Binary search for the first sample at or above the score.
   let lo = 0;
   let hi = scores.length;

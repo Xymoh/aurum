@@ -83,6 +83,12 @@ export interface ShareCardModel {
   };
   /** A localized one-liner under the score: roll efficiency, or main stats. */
   footnote: string;
+  /**
+   * The build's luckiest piece as a drop count ("Goblet: 1 in 150 drops"),
+   * drawn under the footnote. Left out when no piece is rare enough to boast
+   * about, so an ordinary build does not advertise an ordinary number.
+   */
+  luck?: string;
   stats: ShareStat[];
   pieces: SharePiece[];
 }

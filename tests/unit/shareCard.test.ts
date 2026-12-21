@@ -11,6 +11,11 @@ import { en } from "../../src/i18n/locales/en";
 import { format } from "../../src/i18n";
 import type { ShareContext, Translate } from "../../src/lib/shareCard/model";
 import { shareCardFilename } from "../../src/lib/shareCard/render";
+import genshinFixture from "../fixtures/genshin-showcase.json";
+import type { EnkaResponse } from "../../src/types/enka";
+import { buildShowcase } from "../../src/lib/showcase";
+import { genshinShareCard } from "../../src/lib/shareCard/genshin";
+import { LUCK_WORTH_SHOWING } from "../../src/lib/farmCost";
 
 /**
  * The real dictionary, resolved the way useI18n does it. The adapters exist
@@ -67,6 +72,18 @@ describe("share card adapters", () => {
         // camelCase with no space - real labels never look like that.
         expect(value).not.toMatch(/^(row|slot)[A-Z]\w*$/);
       }
+    }
+  });
+
+  it("boasts about a rare piece, and only a rare one", () => {
+    const genshin = buildShowcase(genshinFixture as unknown as EnkaResponse).characters;
+    const lines = genshin.map((c) => genshinShareCard(c, ctx).luck);
+    // Furina's Goblet is a top 1% roll; not every build in the fixture has one.
+    expect(lines.some((l) => l !== undefined)).toBe(true);
+    for (const line of lines) {
+      if (line === undefined) continue;
+      const n = Number(/1 in (\d+) drops/.exec(line)?.[1]);
+      expect(n).toBeGreaterThanOrEqual(LUCK_WORTH_SHOWING);
     }
   });
 

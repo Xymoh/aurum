@@ -1,4 +1,7 @@
+import { useMemo } from "react";
 import type { HsrRelic } from "../types";
+import { hsrFarmCost, hsrScorePercentile } from "../farmCost";
+import { LEAVE_IT_DAYS, oneInDrops, wholeDays } from "../../lib/farmCost";
 import { WASTE_THRESHOLD, weightOf, type HsrWeights } from "../weights";
 import { formatStat, gradeColor } from "../labels";
 import { useI18n } from "../../i18n";
@@ -40,10 +43,39 @@ function formatChance(p: number): string {
  * screen, colouring every wasted roll turned the page into an alarm. Dimmed,
  * not faded: the label still has to be readable to know what was wasted.
  */
-export function RelicCard({ relic, weights }: { relic: HsrRelic; weights: HsrWeights }) {
+export function RelicCard({
+  relic,
+  weights,
+  avatarId,
+}: {
+  relic: HsrRelic;
+  weights: HsrWeights;
+  /** The wearer, whose weights the drop simulation scores against. */
+  avatarId: number;
+}) {
   const { t } = useI18n();
   const verdict = useHsrVerdict()(relic.reroll);
   const { score, reroll } = relic;
+
+  // Where the piece sits among what the game would drop, and what beating it
+  // costs. Only for a finished five-star: the simulation is of +15 relics.
+  const finished = relic.rarity === 5 && relic.level >= 15;
+  const mainKey = relic.mainStat.key;
+  const percentile = useMemo(
+    () =>
+      finished ? hsrScorePercentile(avatarId, relic.slot, mainKey, score.potentialPercent) : null,
+    [finished, avatarId, relic.slot, mainKey, score.potentialPercent],
+  );
+  const cost = useMemo(
+    () => (finished ? hsrFarmCost(avatarId, relic.slot, score.potentialPercent) : null),
+    [finished, avatarId, relic.slot, score.potentialPercent],
+  );
+  const oneIn = percentile != null ? oneInDrops(percentile) : null;
+  const costDays = cost && {
+    days: wholeDays(cost.days),
+    low: wholeDays(cost.low),
+    high: wholeDays(cost.high),
+  };
   const icon = relicIcon(relic.tid);
   const verdictColor =
     reroll.action === "replace"
@@ -166,16 +198,61 @@ export function RelicCard({ relic, weights }: { relic: HsrRelic; weights: HsrWei
           </span>
           {t("hsr", "usefulSuffix", { total: relic.totalRolls })}
         </span>
-        <span className={`font-bold ${gradeColor(score.grade)}`}>
-          {formatScore(score.potentialPercent)}
-        </span>
+        {percentile != null ? (
+          <InfoTip
+            align="right"
+            panelClassName={HSR_PANEL}
+            content={
+              <div className="space-y-1 font-sans">
+                <p>{t("hsr", "percentileHint", { pct: Math.round(percentile * 100) })}</p>
+                {oneIn != null && oneIn >= 2 && (
+                  <p className="font-medium">{t("hsr", "oneIn", { n: oneIn })}</p>
+                )}
+                {/* A wrong main stat is left out: there the score is not
+                    what needs beating. */}
+                {score.mainStatOk && (
+                  <p className="text-hsr-muted">
+                    {costDays && costDays.days < LEAVE_IT_DAYS
+                      ? t("hsr", "beatDays", costDays)
+                      : t("hsr", "beatLeaveIt")}
+                  </p>
+                )}
+              </div>
+            }
+          >
+            <span
+              className={`font-bold underline decoration-dotted underline-offset-4 ${gradeColor(score.grade)}`}
+            >
+              {formatScore(score.potentialPercent)}
+            </span>
+          </InfoTip>
+        ) : (
+          <span className={`font-bold ${gradeColor(score.grade)}`}>
+            {formatScore(score.potentialPercent)}
+          </span>
+        )}
       </div>
 
       {/* What to actually do with the piece. A die costs the same whatever the
           slot, so the verdict is driven by the odds alone. The reasoning opens
           on hover, focus or tap. */}
       {reroll.eligible && (
-        <InfoTip className="mt-2" content={verdict.reason} panelClassName={HSR_PANEL}>
+        <InfoTip
+          className="mt-2"
+          panelClassName={HSR_PANEL}
+          content={
+            reroll.action === "replace" && costDays ? (
+              <>
+                {verdict.reason}
+                <span className="mt-1 block text-hsr-muted">
+                  {t("hsr", "farmDaysHint", costDays)}
+                </span>
+              </>
+            ) : (
+              verdict.reason
+            )
+          }
+        >
           <div
             className="rounded-md px-2 py-1.5"
             style={{ backgroundColor: tint(verdictColor, 12), color: verdictColor }}
@@ -186,6 +263,11 @@ export function RelicCard({ relic, weights }: { relic: HsrRelic; weights: HsrWei
                 <span className="shrink-0 font-mono text-xs font-bold">
                   {formatChance(reroll.improveChance)}
                   <span className="opacity-70">{t("hsr", "perDieSuffix")}</span>
+                </span>
+              )}
+              {reroll.action === "replace" && costDays && (
+                <span className="shrink-0 font-mono text-xs font-bold">
+                  {t("hsr", "farmDays", { n: costDays.days })}
                 </span>
               )}
             </div>

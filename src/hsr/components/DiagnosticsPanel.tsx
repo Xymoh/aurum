@@ -119,7 +119,7 @@ export function DiagnosticsPanel({
         </div>
       )}
 
-      <div className="grid gap-3 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-3 lg:grid-cols-2">
         {/* Left: what the build actually adds up to. */}
         <div className="rounded-lg border border-hsr-border/70 bg-hsr-inset p-3">
           <h3 className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-hsr-muted">

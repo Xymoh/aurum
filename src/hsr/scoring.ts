@@ -159,7 +159,10 @@ export function mainStatWeight(slot: HsrSlot, mainKey: HsrStatKey, meta: Scoring
  * substat borrows its percent stat's weight on a relic whose main stat is that
  * percent stat.
  */
-function contributionFor(meta: ScoringMeta, mainKey: HsrStatKey): (key: HsrStatKey) => number {
+export function contributionFor(
+  meta: ScoringMeta,
+  mainKey: HsrStatKey,
+): (key: HsrStatKey) => number {
   const boosted = PERCENT_TO_FLAT[mainKey];
   const boostWeight =
     boosted && meta.flatMainstatBoost === boosted ? weightOf(meta.stats, mainKey) : 0;
@@ -342,10 +345,15 @@ function scoreRelic(relic: ParsedRelic, meta: ScoringMeta): HsrRelicScore {
 /**
  * CRIT DMG per point of CRIT Rate on the character screen, so a CRIT Rate
  * body or a crit light cone counts the way a player balancing their
- * substats would count it. Roughly 2.0 is the balanced target.
+ * substats would count it. Roughly 2.0 is the balanced target. Null for a
+ * character who does not want both crit stats (Sparkle builds CRIT DMG
+ * alone), where a 1:2 target would be advice about a stat they never use.
  */
-function critRatio(stats: HsrStats): number | null {
-  if (stats.critRate <= 0) return null;
+function critRatio(stats: HsrStats, meta: ScoringMeta): number | null {
+  const wantsCrit =
+    weightOf(meta.stats, "CriticalChanceBase") >= WASTE_THRESHOLD &&
+    weightOf(meta.stats, "CriticalDamageBase") >= WASTE_THRESHOLD;
+  if (!wantsCrit || stats.critRate <= 0) return null;
   return stats.critDmg / stats.critRate;
 }
 
@@ -414,7 +422,7 @@ function buildDiagnostics(
     totals: [...totals.entries()]
       .map(([key, v]) => ({ key, rolls: v.rolls, value: Math.round(v.value * 10) / 10 }))
       .sort((a, b) => b.rolls - a.rolls),
-    critRatio: critRatio(stats),
+    critRatio: critRatio(stats, meta),
     sets: countSets(relics),
   };
 }

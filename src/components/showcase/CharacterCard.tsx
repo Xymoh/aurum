@@ -694,7 +694,7 @@ export function CharacterCard({
                   <div className="mb-3 text-xs font-semibold uppercase tracking-wider text-dark-muted">
                     {t("showcase", "artifacts")}
                   </div>
-                  <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+                  <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-5">
                     {SLOT_ORDER.map((slotStr) => {
                       const art = character.artifacts.find((a) => a.slot === slotStr);
                       if (!art) {

@@ -2,6 +2,8 @@
 
 import { ELEMENT_COLORS, type CharacterData } from "../../types/character";
 import { ARTIFACT_SLOT_COUNT } from "../scoring";
+import { luckiest } from "../farmCost";
+import { scorePercentile } from "../percentile";
 import type { ShareCardModel, ShareContext, ShareStat } from "./model";
 
 const ENKA_UI = "https://enka.network/ui";
@@ -33,6 +35,18 @@ function statValue(key: StatKey, value: number): string {
 export function genshinShareCard(character: CharacterData, ctx: ShareContext): ShareCardModel {
   const { t } = ctx;
   const build = character.buildScore;
+  const luck = luckiest(
+    character.artifacts
+      .filter((artifact) => artifact.level >= 20)
+      .map((artifact) => ({
+        slot: artifact.slot,
+        percentile: scorePercentile(
+          character.avatarId,
+          artifact.mainStat.statKey,
+          artifact.score.potentialPercent,
+        ),
+      })),
+  );
 
   const stats: ShareStat[] = ORDER.map((s) => ({
     label: t("stats", s.key),
@@ -80,6 +94,7 @@ export function genshinShareCard(character: CharacterData, ctx: ShareContext): S
       correct: build.correctMainStats,
       total: build.totalSelectableSlots,
     }),
+    ...(luck ? { luck: t("shareCard", "luck", { slot: t("slots", luck.slot), n: luck.n }) } : {}),
     stats,
     pieces: character.artifacts.map((artifact) => ({
       iconUrl: artifact.icon ? `${ENKA_UI}/${artifact.icon}.png` : null,

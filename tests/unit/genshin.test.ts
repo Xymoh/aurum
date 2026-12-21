@@ -20,6 +20,7 @@ import {
   scoringWeightsFor,
 } from "../../src/lib/scoring";
 import { baseValueOf } from "../../src/lib/reroll";
+import { buildDiagnostics } from "../../src/lib/diagnostics";
 
 const raw = fixture as unknown as EnkaResponse;
 const showcase = buildShowcase(raw);
@@ -182,5 +183,17 @@ describe("characters Genshin Optimizer has not added yet", () => {
     expect(mitya.ATK_PERCENT).toBe(0);
     const valeriy = getBuildConfig(VALERIY)!.substat_weights;
     expect(valeriy.ENERGY_RECHARGE).toBeGreaterThan(valeriy.ATK_PERCENT);
+  });
+});
+
+describe("crit ratio", () => {
+  it("is shown only for a build that wants both crit stats", () => {
+    // Baizhu's weights carry no crit at all; Neuvillette's carry both at 1.
+    expect(buildDiagnostics(byId(10000082)).critRatio).toBeNull();
+    const neuvillette = byId(10000087);
+    expect(buildDiagnostics(neuvillette).critRatio).toBeCloseTo(
+      neuvillette.stats.critDmg / neuvillette.stats.critRate,
+      6,
+    );
   });
 });

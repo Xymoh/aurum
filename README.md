@@ -23,6 +23,7 @@ Three scorers live under one roof, each with its own layout and palette:
 - **Character-Specific Weights** - Scoring tailored per character (e.g., DEF% valued for Albedo, HP% for Hu Tao)
 - **Build Diagnostics** - Useful vs dead rolls across the whole build, substat totals, crit ratio and the Energy Recharge target, next to the score
 - **Percentile Context** - Every piece says where it sits among what the game would drop for that slot ("top 12%"), simulated from the substat odds
+- **Cost to Beat** - What a better piece would take to farm, in days of resin: on every "Farm a replacement" verdict, in the Farm next list and in the percentile tooltip ("1 in 40 drops", or "3+ months, not worth chasing" for the best pieces). Replacements are ranked by score gained per day of resin. Drop odds are the wiki's; the Strongbox and Sanctifying Elixir are not counted
 - **Crit Value** - CV beside every score, per piece and per build
 - **Since Last Visit** - Builds that moved since this browser last looked are marked up or down; new characters are flagged
 - **GOOD Export** - Download the showcase as a GOOD file for Genshin Optimizer
@@ -319,6 +320,9 @@ both games have the same two mechanics behind them:
   still fall short, because a quarter of them sit on stats the character never
   uses. That gap is invisible to any per-piece grade.
 - **Waste attribution** - which slot and which stat the dead rolls are on.
+- **Cost to beat** - where a relic sits among what the game would drop for
+  its slot and main stat, and how many days of Trailblaze Power a better one
+  takes, on the same drop constants as Fribbels' Estimated TBP.
 - Crit ratio, substat totals, set bonuses and main stat fit.
 
 Character, light cone, relic, element and Path art is served from StarRailRes

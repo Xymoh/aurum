@@ -327,8 +327,15 @@ function buildDiagnostics(
     // The build's real ratio, from the stat screen rather than the rolls
     // alone: a CRIT Rate disc 4 or a crit W-Engine is exactly what a player
     // balances their substats against.
+    // Only for an agent who wants both crit stats: on an anomaly or support
+    // build a 1:2 target would be advice about stats they never use.
     critRatio:
-      stats.critRate > 0 && !NO_CRIT_RATIO.has(agentId) ? stats.critDmg / stats.critRate : null,
+      stats.critRate > 0 &&
+      !NO_CRIT_RATIO.has(agentId) &&
+      weightOf(meta.stats, 20103) >= WASTE_THRESHOLD &&
+      weightOf(meta.stats, 21103) >= WASTE_THRESHOLD
+        ? stats.critDmg / stats.critRate
+        : null,
     sets: countSets(discs),
     thresholds: thresholdsAgainst(meta, stats),
   };

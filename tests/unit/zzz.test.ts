@@ -192,6 +192,13 @@ describe("build diagnostics", () => {
     expect(d.sets.length).toBeGreaterThan(0);
     for (const s of d.sets) expect(s.pieces).toBeGreaterThanOrEqual(2);
   });
+
+  it("gives a crit ratio only to agents who build both crit stats", () => {
+    const of = (id: number) => scoreAgent(parsed.agents.find((a) => a.id === id)!).diagnostics;
+    // Burnice is an anomaly agent with no crit weights; Ye Shunguang wants both.
+    expect(of(1171).critRatio).toBeNull();
+    expect(of(1431).critRatio).toBeGreaterThan(0);
+  });
 });
 
 describe("score ceiling", () => {
