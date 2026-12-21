@@ -26,21 +26,31 @@ const EXACT: Record<number, number> = { 134: 10000 / 75, 143: 10000 / 70 };
 /** Summed stats carry floating-point dust, and 160 has to count as 160. */
 const EPSILON = 1e-6;
 
-/**
- * The SPD figures in a guide's endgame stats, lowest first. They are written
- * by hand ("Base Speed / 134+", "160 - 200+ SPD", "<95"), so anything that is
- * not a figure to reach is dropped: ceilings, and numbers below the
- * character's own base.
- */
-export function spdTargets(stats: GuideStat[], baseSpd: number): SpdTarget[] {
+/** The guide's SPD line as written, or null when it has none. */
+export function guideSpdText(stats: GuideStat[]): string | null {
   const listed = stats.filter((s) => /^(spd|speed)\b/i.test(s.label));
   // Sources are merged heaviest first and disagree on wording, so the first
   // one speaks. Only a guide that splits SPD by role has no plain entry.
   const plain = listed.find((s) => /^(spd|speed)$/i.test(s.label.trim()));
-  const values = (plain ? [plain] : listed).map((s) => s.value.replace(/\([^)]*\)/g, ""));
+  const values = (plain ? [plain] : listed).map((s) => s.value);
+  return values.length > 0 ? values.join(" / ") : null;
+}
+
+/**
+ * The SPD figures in a guide's line, lowest first. They are written by hand
+ * ("Base Speed / 134+", "160 - 200+ SPD", "<95"), so anything that is not a
+ * figure to reach is dropped: ceilings, and numbers below the character's own
+ * base.
+ *
+ * Null when the line says more than figures ("164 with Ruan Mei"): the
+ * condition matters and cannot be judged here, so callers quote it instead.
+ */
+export function spdTargets(line: string, baseSpd: number): SpdTarget[] | null {
+  const figures = line.replace(/\(before combat\)/gi, "");
+  if (/[^\d\s/+<\-–]/.test(figures.replace(/\b(base|spd|speed)\b/gi, ""))) return null;
 
   const found = new Map<number, SpdTarget>();
-  for (const part of values.join("/").split("/")) {
+  for (const part of figures.split("/")) {
     const figure = /(<\s*)?(\d+)(?:\s*[-–]\s*(\d+))?[^+\d]*(\+)?/.exec(part);
     if (figure) {
       const [, ceiling, from, to, plus] = figure;
@@ -54,14 +64,8 @@ export function spdTargets(stats: GuideStat[], baseSpd: number): SpdTarget[] {
   return [...found.values()].sort((a, b) => a.spd - b.spd);
 }
 
-/** The last target a build reaches, the next one it does not, and the SPD between. */
+/** The last target a build reaches and the next one it does not. */
 export function spdStanding(spd: number, targets: SpdTarget[]) {
   const reached = targets.filter((t) => spd + EPSILON >= (EXACT[t.spd] ?? t.spd));
-  const next = targets[reached.length] ?? null;
-  return {
-    last: reached.at(-1) ?? null,
-    next,
-    // Rounded up, so that adding the figure shown does get there.
-    short: next ? Math.ceil((next.spd - spd - EPSILON) * 10) / 10 : 0,
-  };
+  return { last: reached.at(-1) ?? null, next: targets[reached.length] ?? null };
 }
