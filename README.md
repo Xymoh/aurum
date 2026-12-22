@@ -151,11 +151,23 @@ its first frame). Icons no guide lists any more are removed.
 
 ```bash
 npm run refresh                       # everything
+npm run refresh -- --ship             # everything, then commit and push main (deploys) if all is well
 npm run refresh -- --only=hsr,hsr-weights
 npm run refresh -- --skip=locale
 npm run check-weights                 # weights that contradict their best guide, all three games
 npm run check-weights -- --accept=Mona   # ours is right: hide it until either side changes
 ```
+
+`--ship` publishes the refresh without a review: it commits everything the
+refresh changed and pushes main, and the push deploys the site. It starts
+only from a clean `main` that matches GitHub, so nothing else can go out with
+it, and it holds back (leaving the changes for a person) when a step failed,
+the checks failed, or more than 20 characters' weights moved in one game.
+Normal refreshes move 0 to 13; a jump past that has been a misread guide site
+before. The "Needs a person" list still prints but does not stop a ship: a
+new character on default weights is the same state a manual commit ships.
+Two steps open a browser window (Prydwen sits behind a Cloudflare check), so
+this runs on a desktop, not on a schedule in the cloud.
 
 The individual steps:
 

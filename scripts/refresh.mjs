@@ -17,7 +17,14 @@
  * weights contradict their best guide (check-weights.mjs), then runs the checks a deploy runs
  * (`npm run check`), so a bad refresh is caught before it is pushed.
  *
+ * With --ship it also publishes: when every step and check passed and the
+ * weights did not move more than a refresh normally moves them, it commits
+ * what changed and pushes main, which deploys the site. Otherwise it says why
+ * and leaves the changes for a person. It starts only from a clean main that
+ * matches GitHub, so nothing but the refresh's own changes can go out.
+ *
  * Usage: npm run refresh
+ *        npm run refresh -- --ship
  *        node scripts/refresh.mjs --skip=locale,pfps   (skip named steps)
  *        node scripts/refresh.mjs --only=hsr,hsr-weights
  *
@@ -47,6 +54,62 @@ const flag = (name) =>
     .filter(Boolean);
 const SKIP = new Set(flag("skip"));
 const ONLY = new Set(flag("only"));
+const SHIP = args.includes("--ship");
+
+/**
+ * Characters whose weights may move in one game before a ship waits for a
+ * person. Past refreshes moved 0 to 13; the two that moved 40 and 43 Zenless
+ * agents were a misread guide site and a deliberate overhaul, both worth a look
+ * before players see the scores change.
+ */
+export const MOVED_LIMIT = 20;
+
+/** Why a finished refresh should not publish itself; empty when it can. */
+export function shipBlockers({ failedSteps, checksOk, moved }) {
+  const blockers = [];
+  if (failedSteps.length) blockers.push(`steps failed: ${failedSteps.join(", ")}`);
+  if (!checksOk) blockers.push("the checks failed");
+  for (const [game, lines] of moved) {
+    if (lines.length > MOVED_LIMIT) {
+      blockers.push(`${lines.length} ${game} characters' weights moved (limit ${MOVED_LIMIT})`);
+    }
+  }
+  return blockers;
+}
+
+const git = (...gitArgs) =>
+  spawnSync("git", gitArgs, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "inherit"] });
+
+/** Before any step runs: a clean main, up to date with GitHub and nothing of ours unpushed. */
+function readyToShip() {
+  if (git("rev-parse", "--abbrev-ref", "HEAD").stdout.trim() !== "main") return "not on main";
+  if (git("status", "--porcelain").stdout.trim()) return "the working tree has changes";
+  if (git("pull", "--ff-only", "--quiet", "origin", "main").status !== 0) {
+    return "main could not be updated from GitHub";
+  }
+  if (git("rev-list", "origin/main..HEAD").stdout.trim()) return "main has commits not on GitHub";
+  return null;
+}
+
+/** Commits every change the refresh made and pushes main; the push runs the checks again. */
+function ship(summary) {
+  git("add", "--all");
+  if (!git("status", "--porcelain").stdout.trim()) {
+    console.log("\nNothing changed, so there is nothing to ship.");
+    return true;
+  }
+  // Swedish formats dates as YYYY-MM-DD; the local day, not the UTC one.
+  const day = new Date().toLocaleDateString("sv");
+  const message = [`Refresh game data and guides (${day})`, "", ...summary].join("\n");
+  if (git("commit", "--quiet", "-m", message).status !== 0) return false;
+  const pushed = spawnSync("git", ["push", "origin", "main"], { cwd: ROOT, stdio: "inherit" });
+  console.log(
+    pushed.status === 0
+      ? "\n✔ Shipped: pushed to main, which deploys the site."
+      : "\n✖ The push failed. The refresh is committed on main; push it once the error above is fixed.",
+  );
+  return pushed.status === 0;
+}
 
 /** Where the table sync leaves its findings for the summary. */
 const TABLE_REPORT = path.join(os.tmpdir(), `aurum-genshin-tables-${process.pid}.json`);
@@ -266,6 +329,13 @@ function run(step, token) {
 }
 
 function main() {
+  if (SHIP) {
+    const notReady = readyToShip();
+    if (notReady) {
+      console.error(`✖ --ship needs a clean main that matches GitHub: ${notReady}.`);
+      process.exit(1);
+    }
+  }
   const before = snapshot();
   const token = githubToken();
   const results = [];
@@ -434,12 +504,29 @@ function main() {
   console.log("\n━━ Checks (npm run check) ━━");
   const checks = spawnSync("npm run check", { cwd: ROOT, stdio: "inherit", shell: true });
   const checksOk = checks.status === 0;
+  const failedSteps = results.filter((r) => !r.skipped && !r.ok).map((r) => r.step.id);
+
+  if (SHIP) {
+    const blockers = shipBlockers({ failedSteps, checksOk, moved });
+    if (blockers.length) {
+      console.log(
+        `\n✖ Not shipped: ${blockers.join("; ")}. Review the changes, then commit and push.`,
+      );
+      process.exit(1);
+    }
+    const summary = [
+      ...added.flatMap(([game, list]) => list.map((line) => `New in ${game}: ${line}`)),
+      ...moved.map(([game, lines]) => `${game} weights moved for ${lines.length} characters`),
+    ];
+    process.exit(ship(summary) ? 0 : 1);
+  }
+
   console.log(
     checksOk
       ? "\n✔ Checks passed. Next: review the lists above and `git diff`, then commit."
       : "\n✖ Checks FAILED, do not push this: the deploy would fail too. The error is above.",
   );
-  process.exit(!checksOk || results.some((r) => !r.skipped && !r.ok) ? 1 : 0);
+  process.exit(!checksOk || failedSteps.length ? 1 : 0);
 }
 
 // Only as a script: importing this file must not start a full refresh.
