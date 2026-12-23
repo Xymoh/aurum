@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-17T18:15:31.962Z",
+  "fetchedAt": "2026-12-23T14:27:23.554Z",
   "characters": {
     "10000002": {
       "name": "Kamisato Ayaka",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -98,7 +98,7 @@
     "10000003": {
       "name": "Jean",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -193,7 +193,7 @@
     "10000006": {
       "name": "Lisa",
       "sources": 3,
-      "updated": "2026-11-21",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -289,7 +289,7 @@
     "10000014": {
       "name": "Barbara",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -385,7 +385,7 @@
     "10000015": {
       "name": "Kaeya",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -481,7 +481,7 @@
     "10000016": {
       "name": "Diluc",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -577,7 +577,7 @@
     "10000020": {
       "name": "Razor",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -689,7 +689,7 @@
     "10000021": {
       "name": "Amber",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -785,7 +785,7 @@
     "10000022": {
       "name": "Venti",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -880,7 +880,7 @@
     "10000023": {
       "name": "Xiangling",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -1037,7 +1037,7 @@
     "10000024": {
       "name": "Beidou",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -1133,7 +1133,7 @@
     "10000025": {
       "name": "Xingqiu",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -1246,7 +1246,7 @@
     "10000026": {
       "name": "Xiao",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -1341,7 +1341,7 @@
     "10000027": {
       "name": "Ningguang",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -1444,7 +1444,7 @@
     "10000029": {
       "name": "Klee",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -1539,7 +1539,7 @@
     "10000030": {
       "name": "Zhongli",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -1629,7 +1629,7 @@
     "10000031": {
       "name": "Fischl",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -1742,7 +1742,7 @@
     "10000032": {
       "name": "Bennett",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -1890,7 +1890,7 @@
     "10000033": {
       "name": "Tartaglia",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -2024,7 +2024,7 @@
     "10000034": {
       "name": "Noelle",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -2119,7 +2119,7 @@
     "10000035": {
       "name": "Qiqi",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -2271,7 +2271,7 @@
     "10000036": {
       "name": "Chongyun",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -2367,7 +2367,7 @@
     "10000037": {
       "name": "Ganyu",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -2462,7 +2462,7 @@
     "10000038": {
       "name": "Albedo",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -2572,7 +2572,7 @@
     "10000039": {
       "name": "Diona",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -2673,7 +2673,7 @@
     "10000041": {
       "name": "Mona",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -2782,7 +2782,7 @@
     "10000042": {
       "name": "Keqing",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -2877,7 +2877,7 @@
     "10000043": {
       "name": "Sucrose",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -2996,7 +2996,7 @@
     "10000044": {
       "name": "Xinyan",
       "sources": 2,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -3069,7 +3069,7 @@
     "10000045": {
       "name": "Rosaria",
       "sources": 3,
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -3165,7 +3165,7 @@
     "10000046": {
       "name": "Hu Tao",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -3257,7 +3257,7 @@
     "10000047": {
       "name": "Kaedehara Kazuha",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -3352,7 +3352,7 @@
     "10000048": {
       "name": "Yanfei",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -3447,7 +3447,7 @@
     "10000049": {
       "name": "Yoimiya",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -3538,7 +3538,7 @@
     "10000050": {
       "name": "Thoma",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -3634,7 +3634,7 @@
     "10000051": {
       "name": "Eula",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -3767,7 +3767,7 @@
     "10000052": {
       "name": "Raiden Shogun",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -3864,7 +3864,7 @@
     "10000053": {
       "name": "Sayu",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -3961,7 +3961,7 @@
     "10000054": {
       "name": "Sangonomiya Kokomi",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -4061,7 +4061,7 @@
     "10000055": {
       "name": "Gorou",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -4154,7 +4154,7 @@
     "10000056": {
       "name": "Kujou Sara",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -4250,7 +4250,7 @@
     "10000057": {
       "name": "Arataki Itto",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -4345,7 +4345,7 @@
     "10000058": {
       "name": "Yae Miko",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -4502,7 +4502,7 @@
     "10000059": {
       "name": "Shikanoin Heizou",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -4597,7 +4597,7 @@
     "10000060": {
       "name": "Yelan",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -4693,7 +4693,7 @@
     "10000061": {
       "name": "Kirara",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -4796,7 +4796,7 @@
     "10000062": {
       "name": "Aloy",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -4883,7 +4883,7 @@
     "10000063": {
       "name": "Shenhe",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -4978,7 +4978,7 @@
     "10000064": {
       "name": "Yun Jin",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT",
@@ -5077,7 +5077,7 @@
     "10000065": {
       "name": "Kuki Shinobu",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -5159,7 +5159,7 @@
     "10000066": {
       "name": "Kamisato Ayato",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -5279,7 +5279,7 @@
     "10000067": {
       "name": "Collei",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -5367,7 +5367,7 @@
     "10000068": {
       "name": "Dori",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -5464,7 +5464,7 @@
     "10000069": {
       "name": "Tighnari",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -5560,7 +5560,7 @@
     "10000070": {
       "name": "Nilou",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -5694,7 +5694,7 @@
     "10000071": {
       "name": "Cyno",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -5836,7 +5836,7 @@
     "10000072": {
       "name": "Candace",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -5940,7 +5940,7 @@
     "10000073": {
       "name": "Nahida",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -6051,7 +6051,7 @@
     "10000074": {
       "name": "Layla",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -6158,7 +6158,7 @@
     "10000075": {
       "name": "Wanderer",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -6270,7 +6270,7 @@
     "10000076": {
       "name": "Faruzan",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE"
@@ -6366,7 +6366,7 @@
     "10000077": {
       "name": "Yaoyao",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -6468,7 +6468,7 @@
     "10000078": {
       "name": "Alhaitham",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -6568,7 +6568,7 @@
     "10000079": {
       "name": "Dehya",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -6674,7 +6674,7 @@
     "10000080": {
       "name": "Mika",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -6771,7 +6771,7 @@
     "10000081": {
       "name": "Kaveh",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -6879,7 +6879,7 @@
     "10000082": {
       "name": "Baizhu",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -7015,7 +7015,7 @@
     "10000083": {
       "name": "Lynette",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -7159,7 +7159,7 @@
     "10000084": {
       "name": "Lyney",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -7271,7 +7271,7 @@
     "10000085": {
       "name": "Freminet",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -7377,7 +7377,7 @@
     "10000086": {
       "name": "Wriothesley",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -7528,7 +7528,7 @@
     "10000087": {
       "name": "Neuvillette",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -7623,7 +7623,7 @@
     "10000088": {
       "name": "Charlotte",
       "sources": 3,
-      "updated": "2026-11-24",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -7718,7 +7718,7 @@
     "10000089": {
       "name": "Furina",
       "sources": 3,
-      "updated": "2026-11-24",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -7858,7 +7858,7 @@
     "10000090": {
       "name": "Chevreuse",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -7949,7 +7949,7 @@
     "10000091": {
       "name": "Navia",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -8061,7 +8061,7 @@
     "10000092": {
       "name": "Gaming",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -8177,7 +8177,7 @@
     "10000093": {
       "name": "Xianyun",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -8283,7 +8283,7 @@
     "10000094": {
       "name": "Chiori",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -8431,7 +8431,7 @@
     "10000095": {
       "name": "Sigewinne",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -8538,7 +8538,7 @@
     "10000096": {
       "name": "Arlecchino",
       "sources": 3,
-      "updated": "2026-12-01",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -8677,7 +8677,7 @@
     "10000097": {
       "name": "Sethos",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -8785,7 +8785,7 @@
     "10000098": {
       "name": "Clorinde",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -8932,7 +8932,7 @@
     "10000099": {
       "name": "Emilie",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9036,7 +9036,7 @@
     "10000100": {
       "name": "Kachina",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -9140,7 +9140,7 @@
     "10000101": {
       "name": "Kinich",
       "sources": 3,
-      "updated": "2026-11-24",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9256,7 +9256,7 @@
     "10000102": {
       "name": "Mualani",
       "sources": 3,
-      "updated": "2026-11-24",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -9368,7 +9368,7 @@
     "10000103": {
       "name": "Xilonen",
       "sources": 3,
-      "updated": "2026-11-19",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -9465,7 +9465,7 @@
     "10000104": {
       "name": "Chasca",
       "sources": 3,
-      "updated": "2026-11-24",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -9573,7 +9573,7 @@
     "10000105": {
       "name": "Ororon",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -9686,7 +9686,7 @@
     "10000106": {
       "name": "Mavuika",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -9822,7 +9822,7 @@
     "10000107": {
       "name": "Citlali",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -9934,7 +9934,7 @@
     "10000108": {
       "name": "Lan Yan",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -10038,7 +10038,7 @@
     "10000109": {
       "name": "Yumemizuki Mizuki",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -10156,7 +10156,7 @@
     "10000110": {
       "name": "Iansan",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10255,7 +10255,7 @@
     "10000111": {
       "name": "Varesa",
       "sources": 3,
-      "updated": "2026-11-19",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10405,7 +10405,7 @@
     "10000112": {
       "name": "Escoffier",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -10551,7 +10551,7 @@
     "10000113": {
       "name": "Ifa",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -10645,7 +10645,7 @@
     "10000114": {
       "name": "Skirk",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -10793,7 +10793,7 @@
     "10000115": {
       "name": "Dahlia",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -10897,7 +10897,7 @@
     "10000116": {
       "name": "Ineffa",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -11013,7 +11013,7 @@
     "10000119": {
       "name": "Lauma",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -11125,7 +11125,7 @@
     "10000120": {
       "name": "Flins",
       "sources": 3,
-      "updated": "2026-11-08",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -11267,7 +11267,7 @@
     "10000121": {
       "name": "Aino",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY",
@@ -11381,7 +11381,7 @@
     "10000122": {
       "name": "Nefer",
       "sources": 3,
-      "updated": "2026-12-03",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -11489,7 +11489,7 @@
     "10000123": {
       "name": "Durin",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -11607,7 +11607,7 @@
     "10000124": {
       "name": "Jahoda",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -11717,7 +11717,7 @@
     "10000125": {
       "name": "Columbina",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT",
@@ -11826,7 +11826,7 @@
     "10000126": {
       "name": "Zibai",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -11972,7 +11972,7 @@
     "10000127": {
       "name": "Illuga",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -12071,7 +12071,7 @@
     "10000128": {
       "name": "Varka",
       "sources": 3,
-      "updated": "2026-12-04",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -12219,7 +12219,7 @@
     "10000129": {
       "name": "Lohen",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -12360,7 +12360,7 @@
     "10000130": {
       "name": "Linnea",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "DEF_PERCENT"
@@ -12496,7 +12496,7 @@
     "10000131": {
       "name": "Nicole",
       "sources": 3,
-      "updated": "2026-12-04",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -12627,7 +12627,7 @@
     "10000132": {
       "name": "Prune",
       "sources": 3,
-      "updated": "2026-11-06",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -12745,7 +12745,7 @@
     "10000133": {
       "name": "Sandrone",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -12894,7 +12894,7 @@
     "10000136": {
       "name": "Mitya",
       "sources": 2,
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ELEMENTAL_MASTERY"
@@ -12948,7 +12948,7 @@
           "members": [
             "10000136",
             "10000058",
-            "10000149",
+            "10000150",
             "10000147"
           ],
           "alternates": [
@@ -12958,7 +12958,6 @@
               "10000086"
             ],
             [
-              "10000150",
               "10000005-cryo"
             ],
             [
@@ -13004,7 +13003,7 @@
     "10000137": {
       "name": "Valeriy",
       "sources": 2,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -13100,7 +13099,7 @@
     "10000140": {
       "name": "Vodyanitsa",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "HP_PERCENT"
@@ -13211,7 +13210,7 @@
     "10000143": {
       "name": "Vesna",
       "sources": 2,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13316,8 +13315,8 @@
     },
     "10000147": {
       "name": "Danica",
-      "sources": 1,
-      "updated": "2026-12-16",
+      "sources": 2,
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -13386,6 +13385,15 @@
               "10000035"
             ]
           ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000149",
+            "10000150",
+            "10000058",
+            "10000147"
+          ]
         }
       ],
       "synergies": [],
@@ -13414,7 +13422,7 @@
     "10000148": {
       "name": "Alyosha",
       "sources": 3,
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -13543,8 +13551,8 @@
     },
     "10000149": {
       "name": "Anastasya",
-      "sources": 1,
-      "updated": "2026-12-16",
+      "sources": 2,
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13557,7 +13565,7 @@
           "CRIT_RATE"
         ]
       },
-      "role": null,
+      "role": "Main DPS",
       "weapons": [
         {
           "id": "15517",
@@ -13572,19 +13580,23 @@
           "refinement": null
         },
         {
-          "id": "15509",
-          "refinement": null
-        },
-        {
-          "id": "15507",
-          "refinement": null
-        },
-        {
           "id": "15501",
           "refinement": null
         },
         {
+          "id": "15509",
+          "refinement": null
+        },
+        {
+          "id": "15512",
+          "refinement": null
+        },
+        {
           "id": "15417",
+          "refinement": null
+        },
+        {
+          "id": "15507",
           "refinement": null
         }
       ],
@@ -13642,6 +13654,15 @@
           "name": null,
           "members": [
             "10000149",
+            "10000150",
+            "10000058",
+            "10000147"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "10000149",
             "10000143",
             "10000150",
             "10000140"
@@ -13687,7 +13708,7 @@
     "10000150": {
       "name": "Odette",
       "sources": 3,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -13845,7 +13866,7 @@
     "10000005-anemo": {
       "name": "Traveler (Anemo)",
       "sources": 2,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE",
@@ -13932,7 +13953,7 @@
     "10000005-cryo": {
       "name": "Traveler (Cryo)",
       "sources": 2,
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -14075,7 +14096,7 @@
     "10000005-dendro": {
       "name": "Traveler (Dendro)",
       "sources": 3,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ENERGY_RECHARGE"
@@ -14170,7 +14191,7 @@
     "10000005-electro": {
       "name": "Traveler (Electro)",
       "sources": 2,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -14249,7 +14270,7 @@
     "10000005-geo": {
       "name": "Traveler (Geo)",
       "sources": 2,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",
@@ -14345,7 +14366,7 @@
     "10000005-hydro": {
       "name": "Traveler (Hydro)",
       "sources": 3,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT"
@@ -14445,7 +14466,7 @@
     "10000005-pyro": {
       "name": "Traveler (Pyro)",
       "sources": 3,
-      "updated": "2026-08-12",
+      "updated": "2026-12-22",
       "mainStats": {
         "SANDS": [
           "ATK_PERCENT",

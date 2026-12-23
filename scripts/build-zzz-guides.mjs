@@ -905,7 +905,12 @@ async function main() {
   for (let i = 0; i + 1 < numericFields.length; i++) {
     const [a, b] = [numericFields[i], numericFields[i + 1]];
     const withGrowth = skillRows.filter((r) => (r[b] ?? 0) > 0);
-    if (withGrowth.length >= skillRows.length * 0.2 && withGrowth.every((r) => (r[a] ?? 0) > r[b]))
+    // 99%, not every row: a hit can be all growth (one of 1534 in 2.x), while
+    // a wrong pairing breaks the rule on most of its rows.
+    if (
+      withGrowth.length >= skillRows.length * 0.2 &&
+      share(withGrowth, (r) => (r[a] ?? 0) > r[b]) >= 0.99
+    )
       pairs.push({ base: a, growth: b });
   }
   if (pairs.length !== 2)

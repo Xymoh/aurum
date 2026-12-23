@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:22:03.829Z",
+  "generatedAt": "2026-12-23T14:34:05.165Z",
   "results": [
     {
       "name": "Aino",
@@ -235,10 +235,23 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/alhaitham",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "EM = CRIT Rate = CRIT DMG > ATK%",
+          "mainStats": {
+            "SANDS": "Elemental Mastery",
+            "GOBLET": "Dendro DMG%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "ELEMENTAL_MASTERY",
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -1613,10 +1626,21 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/chiori",
-          "priority": null,
+          "priority": "CRIT Rate = CRIT DMG > DEF% > ATK%",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "DEF_PERCENT"
+            ],
+            [
+              "ATK_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -1649,7 +1673,9 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "guide lists ATK%, we weight it 0.00"
+        ],
         "kqm": [],
         "game8": []
       }
@@ -3281,10 +3307,25 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/fischl",
-          "priority": null,
-          "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "priority": "CRIT Rate = CRIT DMG > ATK% > EM",
+          "mainStats": {
+            "SANDS": "ATK%",
+            "GOBLET": "Electro DMG%",
+            "CIRCLET": "CRIT Rate / CRIT DMG"
+          },
+          "guide": true,
+          "tiers": [
+            [
+              "CRIT_RATE",
+              "CRIT_DMG"
+            ],
+            [
+              "ATK_PERCENT"
+            ],
+            [
+              "ELEMENTAL_MASTERY"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -8343,10 +8384,20 @@
       "sources": {
         "prydwen": {
           "url": "https://www.prydwen.gg/genshin-impact/characters/sangonomiya-kokomi",
-          "priority": null,
+          "priority": "ER > HP% > HP",
           "mainStats": null,
-          "guide": false,
-          "tiers": null,
+          "guide": true,
+          "tiers": [
+            [
+              "ENERGY_RECHARGE"
+            ],
+            [
+              "HP_PERCENT"
+            ],
+            [
+              "HP_PERCENT"
+            ]
+          ],
           "unknown": [],
           "erThreshold": false
         },
@@ -8376,7 +8427,9 @@
         }
       },
       "flags": {
-        "prydwen": [],
+        "prydwen": [
+          "we weight Heal 0.80, guide does not list it"
+        ],
         "kqm": [],
         "game8": [
           "we weight Heal 0.80, guide does not list it"

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T18:15:31.990Z",
+  "fetchedAt": "2026-12-23T14:27:23.583Z",
   "characters": {
     "1001": {
       "name": "March 7th",
@@ -4191,13 +4191,13 @@
       "relicSets": [
         [
           {
-            "setId": "130",
+            "setId": "133",
             "pieces": 4
           }
         ],
         [
           {
-            "setId": "133",
+            "setId": "130",
             "pieces": 4
           }
         ],
@@ -4234,13 +4234,13 @@
       "relicSets": [
         [
           {
-            "setId": "130",
+            "setId": "133",
             "pieces": 4
           }
         ],
         [
           {
-            "setId": "133",
+            "setId": "130",
             "pieces": 4
           }
         ],

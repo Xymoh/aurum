@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:31:57.239Z",
+  "fetchedAt": "2026-12-23T14:27:23.598Z",
   "characters": {
     "1011": {
       "name": "Anby",
@@ -321,21 +321,21 @@
         ],
         [
           {
-            "setId": "32800",
+            "setId": "34400",
             "pieces": 4
           },
           {
-            "setId": "33200",
+            "setId": "31200",
             "pieces": 2
           }
         ],
         [
           {
-            "setId": "31200",
+            "setId": "32800",
             "pieces": 4
           },
           {
-            "setId": "31600",
+            "setId": "33200",
             "pieces": 2
           }
         ]

@@ -28,7 +28,7 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, "..");
 
 const SOURCE_URL =
-  "https://gitlab.com/Dimbreath/AnimeGameData/-/raw/master/ExcelBinOutput/ProfilePictureExcelConfigData.json";
+  "https://raw.githubusercontent.com/DimbreathBot/AnimeGameData/master/ExcelBinOutput/ProfilePictureExcelConfigData.json";
 
 const OUTPUT_FILE = path.join(ROOT, "src", "data", "profile-pictures.json");
 
