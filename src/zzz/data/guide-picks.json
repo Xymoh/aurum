@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-19T23:31:57.238Z",
+  "fetchedAt": "2026-12-23T14:27:23.598Z",
   "characters": {
     "1011": {
       "name": "Anby",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -37,9 +37,9 @@
         {
           "name": null,
           "members": [
-            "1611",
+            "1601",
             "1011",
-            "1361"
+            "1661"
           ]
         },
         {
@@ -53,17 +53,17 @@
         {
           "name": null,
           "members": [
-            "1381",
             "1011",
-            "1361"
+            "1361",
+            "1311"
           ]
         },
         {
           "name": null,
           "members": [
             "1011",
-            "1361",
-            "1411"
+            "1311",
+            "1201"
           ]
         }
       ],
@@ -105,7 +105,7 @@
     "1021": {
       "name": "Nekomata",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -163,15 +163,15 @@
           "name": null,
           "members": [
             "1021",
-            "1481",
-            "1311"
+            "1571",
+            "1491"
           ]
         },
         {
           "name": null,
           "members": [
             "1021",
-            "1461",
+            "1481",
             "1311"
           ]
         }
@@ -213,7 +213,7 @@
     "1031": {
       "name": "Nicole",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -267,16 +267,16 @@
           "name": null,
           "members": [
             "1551",
-            "1031",
-            "1311"
+            "1571",
+            "1031"
           ]
         },
         {
           "name": null,
           "members": [
-            "1551",
+            "1631",
             "1031",
-            "1341"
+            "1311"
           ]
         }
       ],
@@ -309,7 +309,7 @@
     "1041": {
       "name": "Soldier 11",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -352,6 +352,14 @@
           "members": [
             "1041",
             "1571",
+            "1491"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1041",
+            "1571",
             "1311"
           ]
         },
@@ -367,16 +375,8 @@
           "name": null,
           "members": [
             "1041",
-            "1571",
-            "1491"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1041",
-            "1571",
-            "1211"
+            "1391",
+            "1571"
           ]
         }
       ],
@@ -417,7 +417,7 @@
     "1051": {
       "name": "Yidhari",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -459,15 +459,7 @@
           "name": null,
           "members": [
             "1051",
-            "1571",
-            "1451"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1051",
-            "1141",
+            "1621",
             "1451"
           ]
         },
@@ -476,6 +468,14 @@
           "members": [
             "1051",
             "1391",
+            "1451"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1051",
+            "1141",
             "1451"
           ]
         }
@@ -513,7 +513,7 @@
     "1061": {
       "name": "Corin",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -571,8 +571,8 @@
           "name": null,
           "members": [
             "1061",
-            "1481",
-            "1491"
+            "1601",
+            "1661"
           ]
         },
         {
@@ -580,7 +580,7 @@
           "members": [
             "1061",
             "1621",
-            "1211"
+            "1491"
           ]
         }
       ],
@@ -621,7 +621,7 @@
     "1071": {
       "name": "Caesar",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -667,15 +667,15 @@
           "name": null,
           "members": [
             "1631",
-            "1361",
+            "1211",
             "1071"
           ]
         },
         {
           "name": null,
           "members": [
-            "1381",
-            "1361",
+            "1601",
+            "1161",
             "1071"
           ]
         }
@@ -713,7 +713,7 @@
     "1081": {
       "name": "Billy",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -771,16 +771,16 @@
           "name": null,
           "members": [
             "1081",
-            "1491",
-            "1311"
+            "1481",
+            "1391"
           ]
         },
         {
           "name": null,
           "members": [
             "1081",
-            "1031",
-            "1481"
+            "1491",
+            "1311"
           ]
         }
       ],
@@ -821,7 +821,7 @@
     "1091": {
       "name": "Miyabi",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -925,7 +925,7 @@
     "1101": {
       "name": "Koleda",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -958,17 +958,17 @@
         {
           "name": null,
           "members": [
-            "1611",
+            "1601",
             "1101",
-            "1211"
+            "1661"
           ]
         },
         {
           "name": null,
           "members": [
-            "1601",
+            "1611",
             "1101",
-            "1661"
+            "1211"
           ]
         },
         {
@@ -1029,7 +1029,7 @@
     "1111": {
       "name": "Anton",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -1071,8 +1071,8 @@
           "name": null,
           "members": [
             "1111",
-            "1101",
-            "1151"
+            "1571",
+            "1311"
           ]
         },
         {
@@ -1087,16 +1087,16 @@
           "name": null,
           "members": [
             "1111",
-            "1571",
-            "1311"
+            "1461",
+            "1341"
           ]
         },
         {
           "name": null,
           "members": [
             "1111",
-            "1461",
-            "1341"
+            "1181",
+            "1211"
           ]
         }
       ],
@@ -1136,7 +1136,7 @@
     "1121": {
       "name": "Ben",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -1177,9 +1177,9 @@
         {
           "name": null,
           "members": [
-            "1611",
-            "1101",
-            "1121"
+            "1601",
+            "1121",
+            "1661"
           ]
         },
         {
@@ -1193,16 +1193,16 @@
         {
           "name": null,
           "members": [
-            "1301",
-            "1571",
+            "1601",
+            "1101",
             "1121"
           ]
         },
         {
           "name": null,
           "members": [
-            "1301",
-            "1481",
+            "1601",
+            "1621",
             "1121"
           ]
         }
@@ -1244,7 +1244,7 @@
     "1131": {
       "name": "Soukaku",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -1281,8 +1281,8 @@
         {
           "name": null,
           "members": [
-            "1631",
-            "1141",
+            "1091",
+            "1411",
             "1131"
           ]
         },
@@ -1297,7 +1297,7 @@
         {
           "name": null,
           "members": [
-            "1191",
+            "1091",
             "1141",
             "1131"
           ]
@@ -1306,8 +1306,8 @@
           "name": null,
           "members": [
             "1091",
-            "1411",
-            "1131"
+            "1131",
+            "1341"
           ]
         }
       ],
@@ -1347,7 +1347,7 @@
     "1141": {
       "name": "Lycaon",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -1380,7 +1380,7 @@
         {
           "name": null,
           "members": [
-            "1611",
+            "1631",
             "1141",
             "1211"
           ]
@@ -1396,7 +1396,7 @@
         {
           "name": null,
           "members": [
-            "1631",
+            "1591",
             "1141",
             "1211"
           ]
@@ -1404,7 +1404,7 @@
         {
           "name": null,
           "members": [
-            "1591",
+            "1611",
             "1141",
             "1211"
           ]
@@ -1451,7 +1451,7 @@
     "1151": {
       "name": "Lucy",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -1488,9 +1488,9 @@
         {
           "name": null,
           "members": [
-            "1111",
-            "1101",
-            "1151"
+            "1601",
+            "1151",
+            "1661"
           ]
         },
         {
@@ -1504,16 +1504,16 @@
         {
           "name": null,
           "members": [
-            "1631",
-            "1101",
+            "1171",
+            "1561",
             "1151"
           ]
         },
         {
           "name": null,
           "members": [
-            "1591",
-            "1571",
+            "1631",
+            "1101",
             "1151"
           ]
         }
@@ -1555,7 +1555,7 @@
     "1161": {
       "name": "Lighter",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -1596,14 +1596,6 @@
         {
           "name": null,
           "members": [
-            "1321",
-            "1161",
-            "1311"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
             "1161",
             "1031",
             "1081"
@@ -1612,7 +1604,15 @@
         {
           "name": null,
           "members": [
-            "1041",
+            "1601",
+            "1161",
+            "1661"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1591",
             "1161",
             "1571"
           ]
@@ -1659,7 +1659,7 @@
     "1171": {
       "name": "Burnice",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -1700,9 +1700,17 @@
         {
           "name": null,
           "members": [
-            "1091",
             "1171",
+            "1091",
             "1411"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1581",
+            "1171",
+            "1331"
           ]
         },
         {
@@ -1711,14 +1719,6 @@
             "1171",
             "1561",
             "1411"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1581",
-            "1641",
-            "1171"
           ]
         }
       ],
@@ -1759,7 +1759,7 @@
     "1181": {
       "name": "Grace",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -1816,9 +1816,9 @@
         {
           "name": null,
           "members": [
-            "1581",
-            "1171",
-            "1181"
+            "1181",
+            "1561",
+            "1211"
           ]
         }
       ],
@@ -1859,7 +1859,7 @@
     "1191": {
       "name": "Ellen",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -1902,7 +1902,7 @@
           "members": [
             "1191",
             "1481",
-            "1391"
+            "1491"
           ]
         },
         {
@@ -1925,7 +1925,7 @@
           "name": null,
           "members": [
             "1191",
-            "1571",
+            "1621",
             "1491"
           ]
         }
@@ -1967,7 +1967,7 @@
     "1201": {
       "name": "Harumasa",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -2009,16 +2009,8 @@
           "name": null,
           "members": [
             "1201",
-            "1621",
+            "1571",
             "1211"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1201",
-            "1481",
-            "1311"
           ]
         },
         {
@@ -2033,7 +2025,15 @@
           "name": null,
           "members": [
             "1201",
-            "1621",
+            "1481",
+            "1361"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1201",
+            "1361",
             "1311"
           ]
         }
@@ -2075,7 +2075,7 @@
     "1211": {
       "name": "Rina",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -2108,6 +2108,14 @@
         {
           "name": null,
           "members": [
+            "1601",
+            "1211",
+            "1661"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1611",
             "1571",
             "1211"
@@ -2126,14 +2134,6 @@
           "members": [
             "1611",
             "1621",
-            "1211"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1611",
-            "1101",
             "1211"
           ]
         }
@@ -2174,7 +2174,7 @@
     "1221": {
       "name": "Yanagi",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -2270,7 +2270,7 @@
     "1241": {
       "name": "Zhu Yuan",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -2324,16 +2324,16 @@
           "name": null,
           "members": [
             "1241",
-            "1511",
-            "1491"
+            "1481",
+            "1031"
           ]
         },
         {
           "name": null,
           "members": [
             "1241",
-            "1621",
-            "1031"
+            "1481",
+            "1311"
           ]
         }
       ],
@@ -2374,7 +2374,7 @@
     "1251": {
       "name": "Qingyi",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -2407,9 +2407,9 @@
         {
           "name": null,
           "members": [
-            "1521",
+            "1601",
             "1251",
-            "1311"
+            "1661"
           ]
         },
         {
@@ -2423,17 +2423,17 @@
         {
           "name": null,
           "members": [
-            "1631",
+            "1241",
             "1251",
-            "1211"
+            "1031"
           ]
         },
         {
           "name": null,
           "members": [
-            "1241",
+            "1611",
             "1251",
-            "1031"
+            "1211"
           ]
         }
       ],
@@ -2478,7 +2478,7 @@
     "1261": {
       "name": "Jane",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -2527,17 +2527,17 @@
         {
           "name": null,
           "members": [
+            "1581",
             "1261",
-            "1561",
-            "1411"
+            "1331"
           ]
         },
         {
           "name": null,
           "members": [
-            "1581",
             "1261",
-            "1331"
+            "1561",
+            "1411"
           ]
         }
       ],
@@ -2578,7 +2578,7 @@
     "1271": {
       "name": "Seth",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -2604,7 +2604,7 @@
           "name": null,
           "members": [
             "1631",
-            "1411",
+            "1211",
             "1271"
           ]
         },
@@ -2614,14 +2614,6 @@
             "1271",
             "1011",
             "1081"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1631",
-            "1311",
-            "1271"
           ]
         },
         {
@@ -2664,7 +2656,7 @@
     "1281": {
       "name": "Piper",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -2717,9 +2709,9 @@
         {
           "name": null,
           "members": [
-            "1581",
             "1281",
-            "1331"
+            "1331",
+            "1411"
           ]
         },
         {
@@ -2727,7 +2719,7 @@
           "members": [
             "1581",
             "1281",
-            "1511"
+            "1331"
           ]
         }
       ],
@@ -2768,7 +2760,7 @@
     "1291": {
       "name": "Hugo",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -2810,8 +2802,8 @@
           "name": null,
           "members": [
             "1291",
-            "1161",
-            "1141"
+            "1481",
+            "1391"
           ]
         },
         {
@@ -2826,7 +2818,7 @@
           "name": null,
           "members": [
             "1291",
-            "1161",
+            "1391",
             "1571"
           ]
         },
@@ -2876,7 +2868,7 @@
     "1301": {
       "name": "Orphie & Magus",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -2927,23 +2919,23 @@
           "members": [
             "1381",
             "1301",
-            "1311"
+            "1481"
           ]
         },
         {
           "name": null,
           "members": [
-            "1461",
             "1301",
-            "1361"
+            "1161",
+            "1571"
           ]
         },
         {
           "name": null,
           "members": [
-            "1461",
+            "1601",
             "1301",
-            "1311"
+            "1161"
           ]
         }
       ],
@@ -2988,7 +2980,7 @@
     "1311": {
       "name": "Astra Yao",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3013,8 +3005,8 @@
         {
           "name": null,
           "members": [
-            "1521",
-            "1461",
+            "1631",
+            "1481",
             "1311"
           ]
         },
@@ -3029,8 +3021,8 @@
         {
           "name": null,
           "members": [
-            "1631",
-            "1481",
+            "1521",
+            "1461",
             "1311"
           ]
         },
@@ -3076,7 +3068,7 @@
     "1321": {
       "name": "Evelyn",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -3142,8 +3134,8 @@
           "name": null,
           "members": [
             "1321",
-            "1161",
-            "1311"
+            "1481",
+            "1391"
           ]
         }
       ],
@@ -3184,7 +3176,7 @@
     "1331": {
       "name": "Vivian",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -3222,16 +3214,8 @@
           "name": null,
           "members": [
             "1581",
-            "1561",
+            "1641",
             "1331"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1091",
-            "1331",
-            "1411"
           ]
         },
         {
@@ -3248,6 +3232,14 @@
             "1541",
             "1331",
             "1411"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1581",
+            "1561",
+            "1331"
           ]
         }
       ],
@@ -3288,7 +3280,7 @@
     "1341": {
       "name": "Zhao",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3380,7 +3372,7 @@
     "1351": {
       "name": "Pulchra",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3480,7 +3472,7 @@
     "1361": {
       "name": "Trigger",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3537,7 +3529,7 @@
         {
           "name": null,
           "members": [
-            "1611",
+            "1601",
             "1361",
             "1211"
           ]
@@ -3545,9 +3537,9 @@
         {
           "name": null,
           "members": [
-            "1381",
-            "1301",
-            "1361"
+            "1611",
+            "1361",
+            "1661"
           ]
         }
       ],
@@ -3592,7 +3584,7 @@
     "1371": {
       "name": "Yixuan",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -3700,7 +3692,7 @@
     "1381": {
       "name": "Soldier 0 - Anby",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -3758,15 +3750,15 @@
           "name": null,
           "members": [
             "1381",
-            "1361",
-            "1311"
+            "1301",
+            "1481"
           ]
         },
         {
           "name": null,
           "members": [
+            "1461",
             "1381",
-            "1301",
             "1311"
           ]
         }
@@ -3808,7 +3800,7 @@
     "1391": {
       "name": "Ju Fufu",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -3841,6 +3833,14 @@
         {
           "name": null,
           "members": [
+            "1601",
+            "1391",
+            "1661"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1371",
             "1391",
             "1451"
@@ -3860,14 +3860,6 @@
             "1631",
             "1391",
             "1311"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1601",
-            "1391",
-            "1661"
           ]
         }
       ],
@@ -3908,7 +3900,7 @@
     "1401": {
       "name": "Alice",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-22",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -3953,9 +3945,9 @@
         {
           "name": null,
           "members": [
+            "1581",
             "1401",
-            "1511",
-            "1411"
+            "1331"
           ]
         },
         {
@@ -4004,7 +3996,7 @@
     "1411": {
       "name": "Yuzuha",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -4057,15 +4049,15 @@
         {
           "name": null,
           "members": [
-            "1501",
-            "1511",
+            "1541",
+            "1331",
             "1411"
           ]
         },
         {
           "name": null,
           "members": [
-            "1641",
+            "1541",
             "1561",
             "1411"
           ]
@@ -4108,7 +4100,7 @@
     "1421": {
       "name": "Pan Yinhu",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -4145,16 +4137,16 @@
         {
           "name": null,
           "members": [
-            "1421",
+            "1371",
             "1391",
-            "1371"
+            "1421"
           ]
         },
         {
           "name": null,
           "members": [
-            "1371",
-            "1481",
+            "1471",
+            "1451",
             "1421"
           ]
         },
@@ -4162,7 +4154,7 @@
           "name": null,
           "members": [
             "1531",
-            "1101",
+            "1361",
             "1421"
           ]
         }
@@ -4196,7 +4188,7 @@
     "1431": {
       "name": "Ye Shunguang",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -4238,14 +4230,6 @@
           "name": null,
           "members": [
             "1431",
-            "1491",
-            "1341"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1431",
             "1481",
             "1491"
           ]
@@ -4256,6 +4240,14 @@
             "1431",
             "1011",
             "1031"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1431",
+            "1491",
+            "1341"
           ]
         },
         {
@@ -4300,7 +4292,7 @@
     "1441": {
       "name": "Manato",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -4330,24 +4322,8 @@
           "name": null,
           "members": [
             "1441",
-            "1571",
-            "1451"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1441",
             "1481",
             "1451"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1441",
-            "1481",
-            "1621"
           ]
         },
         {
@@ -4355,6 +4331,14 @@
           "members": [
             "1441",
             "1391",
+            "1451"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1441",
+            "1571",
             "1451"
           ]
         }
@@ -4400,7 +4384,7 @@
     "1451": {
       "name": "Lucia",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -4445,7 +4429,7 @@
         {
           "name": null,
           "members": [
-            "1371",
+            "1531",
             "1571",
             "1451"
           ]
@@ -4488,7 +4472,7 @@
     "1461": {
       "name": "Seed",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -4596,7 +4580,7 @@
     "1471": {
       "name": "Banyue",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -4704,7 +4688,7 @@
     "1481": {
       "name": "Dialyn",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -4745,17 +4729,17 @@
         {
           "name": null,
           "members": [
-            "1371",
+            "1431",
             "1481",
-            "1451"
+            "1341"
           ]
         },
         {
           "name": null,
           "members": [
-            "1431",
+            "1631",
             "1481",
-            "1341"
+            "1491"
           ]
         }
       ],
@@ -4796,7 +4780,7 @@
     "1491": {
       "name": "Sunna",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -4821,14 +4805,6 @@
         {
           "name": null,
           "members": [
-            "1501",
-            "1511",
-            "1491"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
             "1431",
             "1481",
             "1491"
@@ -4848,6 +4824,14 @@
             "1431",
             "1491",
             "1341"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1501",
+            "1511",
+            "1491"
           ]
         }
       ],
@@ -4872,7 +4856,7 @@
     "1501": {
       "name": "Aria",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -4901,6 +4885,14 @@
         {
           "name": null,
           "members": [
+            "1581",
+            "1501",
+            "1561"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1501",
             "1511",
             "1491"
@@ -4912,14 +4904,6 @@
             "1501",
             "1011",
             "1031"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1581",
-            "1501",
-            "1561"
           ]
         },
         {
@@ -4968,7 +4952,7 @@
     "1511": {
       "name": "Nangong Yu",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -5005,17 +4989,17 @@
         {
           "name": null,
           "members": [
-            "1501",
+            "1091",
             "1511",
-            "1491"
+            "1411"
           ]
         },
         {
           "name": null,
           "members": [
-            "1091",
+            "1501",
             "1511",
-            "1411"
+            "1491"
           ]
         },
         {
@@ -5072,7 +5056,7 @@
     "1521": {
       "name": "Cissia",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5176,7 +5160,7 @@
     "1531": {
       "name": "Starlight - Billy",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5230,8 +5214,8 @@
           "name": null,
           "members": [
             "1531",
-            "1451",
-            "1341"
+            "1391",
+            "1451"
           ]
         },
         {
@@ -5284,7 +5268,7 @@
     "1541": {
       "name": "Promeia",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -5313,14 +5297,6 @@
         {
           "name": null,
           "members": [
-            "1541",
-            "1561",
-            "1411"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
             "1581",
             "1541",
             "1561"
@@ -5330,7 +5306,15 @@
           "name": null,
           "members": [
             "1541",
-            "1511",
+            "1561",
+            "1411"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1541",
+            "1331",
             "1411"
           ]
         },
@@ -5380,7 +5364,7 @@
     "1551": {
       "name": "Pyrois",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5422,14 +5406,6 @@
           "name": null,
           "members": [
             "1551",
-            "1031",
-            "1011"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1551",
             "1571",
             "1491"
           ]
@@ -5438,8 +5414,16 @@
           "name": null,
           "members": [
             "1551",
-            "1621",
-            "1311"
+            "1031",
+            "1011"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1551",
+            "1481",
+            "1491"
           ]
         }
       ],
@@ -5480,7 +5464,7 @@
     "1561": {
       "name": "Velina",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -5530,7 +5514,7 @@
           "name": null,
           "members": [
             "1581",
-            "1501",
+            "1171",
             "1561"
           ]
         },
@@ -5538,7 +5522,7 @@
           "name": null,
           "members": [
             "1581",
-            "1171",
+            "1501",
             "1561"
           ]
         },
@@ -5588,7 +5572,7 @@
     "1571": {
       "name": "Norma",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -5621,14 +5605,6 @@
         {
           "name": null,
           "members": [
-            "1611",
-            "1571",
-            "1211"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
             "1601",
             "1571",
             "1661"
@@ -5645,9 +5621,17 @@
         {
           "name": null,
           "members": [
+            "1611",
+            "1571",
+            "1211"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
             "1631",
             "1571",
-            "1311"
+            "1491"
           ]
         }
       ],
@@ -5688,7 +5672,7 @@
     "1581": {
       "name": "Remielle",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Anomaly DPS",
       "weapons": [
@@ -5722,7 +5706,7 @@
           "name": null,
           "members": [
             "1581",
-            "1501",
+            "1171",
             "1561"
           ]
         },
@@ -5730,7 +5714,7 @@
           "name": null,
           "members": [
             "1581",
-            "1171",
+            "1501",
             "1561"
           ]
         },
@@ -5776,7 +5760,7 @@
     "1591": {
       "name": "Sigrid",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5819,7 +5803,7 @@
           "members": [
             "1591",
             "1571",
-            "1211"
+            "1491"
           ]
         },
         {
@@ -5834,7 +5818,7 @@
           "name": null,
           "members": [
             "1591",
-            "1571",
+            "1481",
             "1491"
           ]
         },
@@ -5884,7 +5868,7 @@
     "1601": {
       "name": "Sunbringer",
       "sources": 2,
-      "updated": "2026-12-04",
+      "updated": "2026-12-22",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5938,8 +5922,8 @@
           "name": null,
           "members": [
             "1601",
-            "1101",
-            "1661"
+            "1011",
+            "1031"
           ]
         }
       ],
@@ -5968,7 +5952,7 @@
     "1611": {
       "name": "Claret",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -5998,8 +5982,8 @@
           "name": null,
           "members": [
             "1611",
-            "1571",
-            "1211"
+            "1601",
+            "1661"
           ]
         },
         {
@@ -6022,7 +6006,7 @@
           "name": null,
           "members": [
             "1611",
-            "1101",
+            "1571",
             "1211"
           ]
         }
@@ -6056,7 +6040,7 @@
     "1621": {
       "name": "Roxy",
       "sources": 2,
-      "updated": "2026-12-02",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -6095,7 +6079,7 @@
           "members": [
             "1631",
             "1621",
-            "1311"
+            "1491"
           ]
         },
         {
@@ -6148,7 +6132,7 @@
     "1631": {
       "name": "Severian",
       "sources": 2,
-      "updated": "2026-12-03",
+      "updated": "2026-12-17",
       "mainStats": null,
       "role": "Crit DPS",
       "weapons": [
@@ -6190,6 +6174,14 @@
           "name": null,
           "members": [
             "1631",
+            "1481",
+            "1491"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1631",
             "1571",
             "1311"
           ]
@@ -6206,16 +6198,8 @@
           "name": null,
           "members": [
             "1631",
-            "1481",
+            "1571",
             "1491"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
-            "1631",
-            "1011",
-            "1031"
           ]
         }
       ],
@@ -6289,14 +6273,6 @@
         {
           "name": null,
           "members": [
-            "1641",
-            "1561",
-            "1411"
-          ]
-        },
-        {
-          "name": null,
-          "members": [
             "1581",
             "1641",
             "1331"
@@ -6305,9 +6281,17 @@
         {
           "name": null,
           "members": [
-            "1581",
             "1641",
-            "1171"
+            "1331",
+            "1411"
+          ]
+        },
+        {
+          "name": null,
+          "members": [
+            "1641",
+            "1561",
+            "1411"
           ]
         }
       ],
@@ -6348,7 +6332,7 @@
     "1651": {
       "name": "Kafka",
       "sources": 1,
-      "updated": "2026-12-02",
+      "updated": "2026-12-22",
       "mainStats": null,
       "role": "Anomaly",
       "weapons": [
@@ -6398,7 +6382,7 @@
     "1661": {
       "name": "Robin",
       "sources": 2,
-      "updated": "2026-12-03",
+      "updated": "2026-12-22",
       "mainStats": null,
       "role": "Support",
       "weapons": [
@@ -6431,9 +6415,9 @@
         {
           "name": null,
           "members": [
-            "1661",
             "1601",
-            "1621"
+            "1621",
+            "1661"
           ]
         },
         {
@@ -6447,9 +6431,9 @@
         {
           "name": null,
           "members": [
-            "1601",
-            "1101",
-            "1661"
+            "1661",
+            "1081",
+            "1011"
           ]
         }
       ],
