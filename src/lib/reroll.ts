@@ -2,8 +2,9 @@
  * Reroll advice - modelling Dust of Enlightenment (game version 5.7+).
  *
  * ── How the in-game mechanic actually works ────────────────────────────────
- * Reshaping a fully-levelled (+20) 5★ artifact redistributes its 5 upgrade
- * rolls across the 4 substats it already has. It cannot change *which* stats
+ * Reshaping a fully-levelled (+20) 5★ artifact redistributes its upgrade rolls
+ * (5, or 4 if it dropped with three substats: its +4 went on creating the
+ * fourth) across the 4 substats it already has. It cannot change *which* stats
  * are present, only how many upgrades each one received. You nominate two
  * substats to prioritise and are guaranteed at least two upgrades across that
  * pair; the remaining upgrades land at random. Every roll takes one of four
@@ -39,8 +40,11 @@ const ROLL_TIERS = [0.7, 0.8, 0.9, 1.0];
 /** Mean roll tier - used to estimate how much of a stat's value came from upgrades. */
 const AVG_ROLL_TIER = 0.85;
 
-/** A +20 5★ artifact always has 5 upgrade rolls (at +4/+8/+12/+16/+20). */
-const UPGRADE_ROLLS = 5;
+/** Every +20 5★ artifact ends at four substats, each created by one roll a reshape keeps. */
+const BASE_ROLLS = 4;
+
+/** Upgrades assumed when the payload has no roll list to count. */
+const DEFAULT_UPGRADE_ROLLS = 5;
 
 /** Upgrades guaranteed to land across the two nominated substats. */
 const GUARANTEED_ON_TARGETS = 2;
@@ -189,15 +193,17 @@ function mulberry32(seed: number): () => number {
 
 /**
  * The part of a substat's value a reshape cannot touch: the roll that created
- * it. A stat that only appeared through an upgrade (the fourth line of a
- * three-liner) has no such roll, and everything it carries is up for grabs.
+ * it. That includes the fourth line of a three-liner, which its +4 created.
  */
 export function baseValueOf(s: ArtifactSubstat): number {
-  if (s.rolls.length > 0) {
-    const createdBySubstat = s.rolls.length > s.rollCount;
-    return createdBySubstat ? s.rolls[0] * s.maxRoll : 0;
-  }
+  if (s.rolls.length > 0) return s.rolls[0] * s.maxRoll;
   return Math.max(0, s.value - s.rollCount * AVG_ROLL_TIER * s.maxRoll);
+}
+
+/** How many rolls a reshape hands out again: 5, or 4 on a piece that dropped with three substats. */
+export function upgradeRollsOf(subs: ArtifactSubstat[]): number {
+  if (subs.some((s) => s.rolls.length === 0)) return DEFAULT_UPGRADE_ROLLS;
+  return subs.reduce((n, s) => n + s.rolls.length, 0) - BASE_ROLLS;
 }
 
 /**
@@ -304,6 +310,7 @@ export function computeRerollAdvice(
   // simulation on every page load and let borderline pieces flip verdicts
   // between refreshes.
   const rand = mulberry32(hashString(artifactFingerprint(artifact)));
+  const upgradeRolls = upgradeRollsOf(subs);
   const outcomes: number[] = [];
   const improvedOutcomes: number[] = [];
   let erBreaches = 0;
@@ -312,7 +319,7 @@ export function computeRerollAdvice(
   for (let t = 0; t < TRIALS; t++) {
     // Distribute the upgrades at random, then honour the two-on-target pity.
     const counts = [0, 0, 0, 0];
-    for (let r = 0; r < UPGRADE_ROLLS; r++) counts[Math.floor(rand() * 4)]++;
+    for (let r = 0; r < upgradeRolls; r++) counts[Math.floor(rand() * 4)]++;
 
     let onTarget = counts[targets[0]] + counts[targets[1]];
     while (onTarget < GUARANTEED_ON_TARGETS) {

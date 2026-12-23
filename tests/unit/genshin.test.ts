@@ -19,7 +19,7 @@ import {
   getMaxRoll,
   scoringWeightsFor,
 } from "../../src/lib/scoring";
-import { baseValueOf } from "../../src/lib/reroll";
+import { baseValueOf, upgradeRollsOf } from "../../src/lib/reroll";
 import { buildDiagnostics } from "../../src/lib/diagnostics";
 
 const raw = fixture as unknown as EnkaResponse;
@@ -164,8 +164,15 @@ describe("reshape floor uses the exact roll tiers", () => {
     expect(baseValueOf(sub([0.9, 1.0, 0.7], 2, 10.1))).toBeCloseTo(3.89 * 0.9, 6);
   });
 
-  it("leaves nothing fixed for a stat that only appeared through an upgrade", () => {
-    expect(baseValueOf(sub([0.8], 1, 3.1))).toBe(0);
+  it("keeps the roll that created a three-liner's fourth substat", () => {
+    expect(baseValueOf(sub([0.8, 1.0], 2, 7.0))).toBeCloseTo(3.89 * 0.8, 6);
+  });
+
+  it("hands out 4 upgrades on a three-liner and 5 on a four-liner", () => {
+    const lines = (...counts: number[]) => counts.map((n) => sub(Array(n).fill(0.8), n - 1, 0));
+    expect(upgradeRollsOf(lines(1, 3, 1, 3))).toBe(4);
+    expect(upgradeRollsOf(lines(1, 3, 1, 4))).toBe(5);
+    expect(upgradeRollsOf([sub([], 0, 3), ...lines(3, 1, 3)])).toBe(5);
   });
 
   it("falls back to the average-tier estimate without a roll list", () => {

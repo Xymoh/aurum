@@ -287,7 +287,7 @@ export const en = {
       "A warning icon next to a main stat means it doesn't match the character's recommended stat for that slot. The Set Bonuses panel on each character card shows which 2-piece/4-piece bonuses are active and whether they match the recommended sets - both are informational and don't change the artifact's score.",
     rerollTitle: "Reroll Advice",
     rerollP1:
-      "Since version 5.7, Dust of Enlightenment lets you reshape a +20 5★ artifact - redistributing its 5 upgrade rolls across the 4 substats it already has. It can't change which stats are on the piece. You nominate two substats and are guaranteed at least two upgrades across that pair. You can also reject a bad result and keep the original, so reshaping never makes a piece worse - the only thing it costs is dust.",
+      "Since version 5.7, Dust of Enlightenment lets you reshape a +20 5★ artifact - redistributing its upgrade rolls (5, or 4 if it dropped with three substats) across the 4 substats it already has. It can't change which stats are on the piece. You nominate two substats and are guaranteed at least two upgrades across that pair. You can also reject a bad result and keep the original, so reshaping never makes a piece worse - the only thing it costs is dust.",
     rerollP2:
       "Because dust is scarce, the useful question isn't \"how good could this get in a perfect world\" - it's how likely is a reshape to actually improve this piece. We simulate 1,500 reshapes per artifact and count how many beat the current roll by a worthwhile margin. That share is the % / try shown on each badge - the exact odds of one reshape, not an average over imagined attempts.",
     rerollP3:
