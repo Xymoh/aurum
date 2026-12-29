@@ -334,6 +334,15 @@ describe("character overrides", () => {
     expect(weightOf(archer, "CriticalDamageBase")).toBeGreaterThan(0.9);
     expect(weightOf(archer, "HPAddedRatio")).toBeLessThan(WASTE_THRESHOLD);
   });
+
+  it("ranks HP% and SPD above crit for Robin • Summeretto", () => {
+    const robin = getWeights(1512);
+    for (const crit of ["CriticalChanceBase", "CriticalDamageBase"] as const) {
+      expect(weightOf(robin, crit)).toBe(0.5);
+      expect(weightOf(robin, "HPAddedRatio")).toBeGreaterThan(weightOf(robin, crit));
+      expect(weightOf(robin, "SpeedDelta")).toBeGreaterThan(weightOf(robin, crit));
+    }
+  });
 });
 
 describe("reroll advice", () => {

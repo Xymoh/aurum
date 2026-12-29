@@ -254,6 +254,9 @@ export const CHARACTER_OVERRIDES: Record<
   "1501": { stats: { AttackAddedRatio: 1 } },
   // Gilgamesh. Prydwen: CRIT Rate > CRIT DMG > ATK% > SPD; both guides leave him at base SPD.
   "1509": { stats: { SpeedDelta: 0.5 } },
+  // Robin • Summeretto. Prydwen: SPD > HP% > CRIT Rate = CRIT DMG; Game8 targets only HP and SPD.
+  // Fribbels weights all four alike, but crit only feeds her own damage, not her team buffs.
+  "1512": { stats: { CriticalChanceBase: 0.5, CriticalDamageBase: 0.5 } },
 };
 
 export function getCharacterInfo(avatarId: number) {
