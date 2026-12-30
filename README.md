@@ -354,8 +354,8 @@ Substat weights and ideal main stats are **per character**, imported from the
 MIT-licensed Fribbels HSR Optimizer into `src/hsr/data/scoring-metadata.json`
 (the file records the source commit). Reworked kits (`…B1.ts` upstream) win
 over the original. A character missing from the table falls back to a Path
-profile, so nothing goes ungraded, and `CHARACTER_OVERRIDES` in
-`src/hsr/weights.ts` is the place to side with a guide over Fribbels for a
+profile, so nothing goes ungraded, and `src/hsr/data/weight-overrides.json`
+is the place to side with a guide over Fribbels for a
 specific character.
 
 Refresh the bundled game tables and the weights after a patch:

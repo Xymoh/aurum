@@ -10,7 +10,7 @@
  * Fallback: Path-level profiles, so a character released after the table was
  * last refreshed still scores sensibly the moment Enka knows their Path.
  *
- * Patch layer: CHARACTER_OVERRIDES, for the rare case where the community
+ * Patch layer: ./data/weight-overrides.json, for the rare case where the community
  * guides disagree with Fribbels and we side with the guides.
  */
 
@@ -19,6 +19,7 @@ import characters from "./data/characters.json";
 import scoringMetadata from "./data/scoring-metadata.json";
 import setNames from "./data/sets.json";
 import setRecommendations from "./data/set-recommendations.json";
+import weightOverrides from "./data/weight-overrides.json";
 
 export type HsrWeights = Partial<Record<HsrStatKey, number>>;
 
@@ -217,47 +218,15 @@ const PATH_WEIGHTS: Record<string, HsrWeights> = {
 };
 
 /**
- * Patches applied over the imported table, keyed by avatarId. Each entry
- * should say which guide it follows and why it beats the Fribbels value, so
- * the next person can re-check it when either source moves.
+ * Patches applied over the imported table, keyed by avatarId. Each entry's
+ * `why` says which guide it follows and why it beats the Fribbels value, so
+ * the next person can re-check it when either source moves. Kept as data so
+ * scripts/check-weights.mjs reads the same patches.
  */
-export const CHARACTER_OVERRIDES: Record<
+export const CHARACTER_OVERRIDES = weightOverrides as Record<
   string,
-  { stats?: HsrWeights; parts?: Partial<ScoringMeta["parts"]> }
-> = {
-  // Yukong. Prydwen: SPD > HP% = DEF% > Effect RES; Game8 targets only SPD, HP and DEF.
-  // Fribbels scores her as a crit damage dealer. Some crit stays: Prydwen keeps a CRIT body.
-  "1207": {
-    stats: {
-      HPAddedRatio: 0.75,
-      DefenceAddedRatio: 0.75,
-      StatusResistanceBase: 0.5,
-      AttackAddedRatio: 0.25,
-      CriticalChanceBase: 0.25,
-      CriticalDamageBase: 0.25,
-    },
-  },
-  // March 7th (The Hunt). Prydwen: SPD > CRIT Rate = CRIT DMG > ATK%, Game8 leads with crit too;
-  // both give Break as the second build. Fribbels scores Break alone.
-  "1224": {
-    stats: {
-      CriticalChanceBase: 1,
-      CriticalDamageBase: 1,
-      AttackAddedRatio: 0.75,
-      BreakDamageAddedRatioBase: 0.5,
-    },
-    parts: { OBJECT: ["AttackAddedRatio", "BreakDamageAddedRatioBase"] },
-  },
-  // Cerydra. Prydwen: SPD > ATK%, no crit; Game8 targets only ATK 4000 and SPD.
-  "1412": { stats: { CriticalDamageBase: 0.25 } },
-  // Sparxie. Prydwen: ATK until 3600 > CRIT Rate >= CRIT DMG; Game8 targets ATK 3600+ as well.
-  "1501": { stats: { AttackAddedRatio: 1 } },
-  // Gilgamesh. Prydwen: CRIT Rate > CRIT DMG > ATK% > SPD; both guides leave him at base SPD.
-  "1509": { stats: { SpeedDelta: 0.5 } },
-  // Robin • Summeretto. Prydwen: SPD > HP% > CRIT Rate = CRIT DMG; Game8 targets only HP and SPD.
-  // Fribbels weights all four alike, but crit only feeds her own damage, not her team buffs.
-  "1512": { stats: { CriticalChanceBase: 0.5, CriticalDamageBase: 0.5 } },
-};
+  { name: string; why: string; stats?: HsrWeights; parts?: Partial<ScoringMeta["parts"]> }
+>;
 
 export function getCharacterInfo(avatarId: number) {
   return CHARS[String(avatarId)] ?? null;

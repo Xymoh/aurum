@@ -6,6 +6,8 @@ import {
   againstAudit,
   flatAbovePercent,
   orderConflicts,
+  readWeights,
+  tiedStats,
   unlistedStats,
   weightChanges,
   // @ts-expect-error - plain ESM script, no type declarations
@@ -249,6 +251,38 @@ describe("weights against the guide, Star Rail and Genshin", () => {
       HPAddedRatio: 0.25,
     };
     expect(unlistedStats(tiers, weights)).toEqual(["BreakDamageAddedRatioBase"]);
+  });
+
+  it("flags stats the guide ranks apart but we weight alike", () => {
+    // Robin • Summeretto, whose crit sat level with HP% unnoticed.
+    const tiers = [
+      ["SpeedDelta"],
+      ["HPAddedRatio"],
+      ["CriticalChanceBase"],
+      ["CriticalDamageBase"],
+    ];
+    const even = { SpeedDelta: 1, HPAddedRatio: 1, CriticalChanceBase: 1, CriticalDamageBase: 1 };
+    expect(tiedStats(tiers, even)).toEqual([
+      ["HPAddedRatio", "CriticalChanceBase"],
+      ["HPAddedRatio", "CriticalDamageBase"],
+    ]);
+    expect(tiedStats(tiers, { ...even, CriticalChanceBase: 0.5, CriticalDamageBase: 0.5 })).toEqual(
+      [],
+    );
+    // Low weights and stats of one tier are no disagreement.
+    expect(
+      tiedStats([["HPAddedRatio"], ["StatusResistanceBase"]], {
+        HPAddedRatio: 0.25,
+        StatusResistanceBase: 0.25,
+      }),
+    ).toEqual([]);
+    expect(
+      tiedStats([["HPAddedRatio", "DefenceAddedRatio"]], { HPAddedRatio: 1, DefenceAddedRatio: 1 }),
+    ).toEqual([]);
+  });
+
+  it("checks the weights we publish, overrides included", () => {
+    expect(readWeights()["Star Rail"]["1412"].stats.CriticalDamageBase).toBe(0.25);
   });
 
   it("reads Genshin from Prydwen, else KQM, never Game8 alone, and ignores ER's rank", () => {
