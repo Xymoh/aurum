@@ -1,0 +1,154 @@
+{
+  "1001": {
+    "name": "March 7th (Preservation)",
+    "why": "Goes against Prydwen's Effect Hit Rate = SPD > DEF% on purpose: its own target is 64-92% or 0%, a freeze build. Her shield scales on DEF, and Game8 targets only DEF and SPD.",
+    "stats": {
+      "StatusProbabilityBase": 0.5
+    }
+  },
+  "1004": {
+    "name": "Welt",
+    "why": "Prydwen: SPD = Effect Hit Rate > CRIT Rate = CRIT DMG > ATK%. Fribbels weights Effect Hit Rate and crit alike.",
+    "stats": {
+      "CriticalChanceBase": 0.75,
+      "CriticalDamageBase": 0.75,
+      "AttackAddedRatio": 0.5
+    }
+  },
+  "1006": {
+    "name": "Silver Wolf",
+    "why": "Prydwen: Effect Hit Rate > SPD > CRIT Rate = CRIT DMG > ATK%; Game8 targets only Effect Hit Rate and SPD. Crit and ATK only feed her own damage, not her debuffs.",
+    "stats": {
+      "CriticalChanceBase": 0.5,
+      "CriticalDamageBase": 0.5,
+      "AttackAddedRatio": 0.25
+    }
+  },
+  "1111": {
+    "name": "Luka",
+    "why": "Goes against Prydwen's Break Effect > ATK% on purpose: its Break target is 0-120%, so optional, and Game8 targets only Effect Hit Rate, ATK and SPD.",
+    "stats": {
+      "BreakDamageAddedRatioBase": 0.75
+    }
+  },
+  "1205": {
+    "name": "Blade",
+    "why": "Prydwen: SPD > CRIT Rate = CRIT DMG > HP%. At the guide's targets an HP% roll adds about 0.7 of a crit roll's damage.",
+    "stats": {
+      "HPAddedRatio": 0.75
+    }
+  },
+  "1207": {
+    "name": "Yukong",
+    "why": "Prydwen: SPD > HP% = DEF% > Effect RES; Game8 targets only SPD, HP and DEF. Fribbels scores her as a crit damage dealer. Some crit stays: Prydwen keeps a CRIT body.",
+    "stats": {
+      "HPAddedRatio": 0.75,
+      "DefenceAddedRatio": 0.75,
+      "StatusResistanceBase": 0.5,
+      "AttackAddedRatio": 0.25,
+      "CriticalChanceBase": 0.25,
+      "CriticalDamageBase": 0.25
+    }
+  },
+  "1222": {
+    "name": "Lingsha",
+    "why": "Prydwen: SPD > Break Effect > ATK%; Game8 targets only Break Effect and SPD. Break Effect also raises her ATK.",
+    "stats": {
+      "AttackAddedRatio": 0.75
+    }
+  },
+  "1224": {
+    "name": "March 7th (The Hunt)",
+    "why": "Prydwen: SPD > CRIT Rate = CRIT DMG > ATK%, Game8 leads with crit too; both give Break as the second build. Fribbels scores Break alone.",
+    "stats": {
+      "CriticalChanceBase": 1,
+      "CriticalDamageBase": 1,
+      "AttackAddedRatio": 0.75,
+      "BreakDamageAddedRatioBase": 0.5
+    },
+    "parts": {
+      "OBJECT": [
+        "AttackAddedRatio",
+        "BreakDamageAddedRatioBase"
+      ]
+    }
+  },
+  "1308": {
+    "name": "Acheron",
+    "why": "Prydwen: CRIT Rate = CRIT DMG > ATK% > SPD. At the guide's targets an ATK% roll adds about 0.7 of a crit roll's damage.",
+    "stats": {
+      "AttackAddedRatio": 0.75
+    }
+  },
+  "1403": {
+    "name": "Tribbie",
+    "why": "Prydwen: SPD > CRIT Rate = CRIT DMG > HP%. Close: an HP% roll adds about 0.9 of a crit roll's damage, so the guide's order decides.",
+    "stats": {
+      "HPAddedRatio": 0.75
+    }
+  },
+  "1405": {
+    "name": "Anaxa",
+    "why": "Prydwen: SPD > CRIT Rate > CRIT DMG > ATK%. At the guide's targets an ATK% roll adds about 0.8 of a crit roll's damage.",
+    "stats": {
+      "AttackAddedRatio": 0.75
+    }
+  },
+  "1407": {
+    "name": "Castorice",
+    "why": "Prydwen: CRIT DMG = CRIT Rate > HP% > SPD. At the guide's targets an HP% roll adds about 0.7 of a crit roll's damage.",
+    "stats": {
+      "HPAddedRatio": 0.75
+    }
+  },
+  "1409": {
+    "name": "Hyacine",
+    "why": "Prydwen: SPD > HP% > CRIT DMG > Effect RES. HP feeds her healing as well as her damage.",
+    "stats": {
+      "CriticalDamageBase": 0.75
+    }
+  },
+  "1412": {
+    "name": "Cerydra",
+    "why": "Prydwen: SPD > ATK%, no crit; Game8 targets only ATK 4000 and SPD.",
+    "stats": {
+      "CriticalDamageBase": 0.25
+    }
+  },
+  "1413": {
+    "name": "Evernight",
+    "why": "Prydwen: CRIT Rate = CRIT DMG > HP% > SPD. At the guide's targets an HP% roll adds about 0.8 of a crit roll's damage.",
+    "stats": {
+      "HPAddedRatio": 0.75
+    }
+  },
+  "1501": {
+    "name": "Sparxie",
+    "why": "Prydwen: ATK until 3600 > CRIT Rate >= CRIT DMG; Game8 targets ATK 3600+ as well.",
+    "stats": {
+      "AttackAddedRatio": 1
+    }
+  },
+  "1507": {
+    "name": "Mortenax Blade",
+    "why": "Prydwen: CRIT Rate = CRIT DMG > SPD > HP%. Close: an HP% roll adds about 0.9 of a crit roll's damage, so the guide's order decides.",
+    "stats": {
+      "HPAddedRatio": 0.75
+    }
+  },
+  "1509": {
+    "name": "Gilgamesh",
+    "why": "Prydwen: CRIT Rate > CRIT DMG > ATK% > SPD; both guides leave him at base SPD.",
+    "stats": {
+      "SpeedDelta": 0.5
+    }
+  },
+  "1512": {
+    "name": "Robin • Summeretto",
+    "why": "Prydwen: SPD > HP% > CRIT Rate = CRIT DMG; Game8 targets only HP and SPD. Fribbels weights all four alike, but crit only feeds her own damage, not her team buffs.",
+    "stats": {
+      "CriticalChanceBase": 0.5,
+      "CriticalDamageBase": 0.5
+    }
+  }
+}

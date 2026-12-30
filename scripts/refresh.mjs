@@ -420,8 +420,7 @@ function main() {
   }
   const FIX = {
     Genshin: "src/data/character-builds.json, then re-run fetch-go-data.js",
-    // The check reads Fribbels' numbers, so it cannot see an override.
-    "Star Rail": "CHARACTER_OVERRIDES in src/hsr/weights.ts, then mark it reviewed",
+    "Star Rail": "src/hsr/data/weight-overrides.json",
     Zenless: "ZZZ_KIT_WEIGHTS in scripts/consensus.mjs, then re-run it",
   };
   for (const [game, { open, reviewed }] of Object.entries(checkWeights(after.weights))) {
@@ -444,7 +443,7 @@ function main() {
     const names = after.hsrUnweighted.map((id) => `${after.hsrNames[id]} (${id})`);
     todo.push(
       `Star Rail characters on a Path fallback (no Fribbels entry yet): ${names.join(", ")}.\n` +
-        `    Re-run npm run fetch-hsr-weights in a few days, or add a CHARACTER_OVERRIDES entry in src/hsr/weights.ts from the guides' consensus.`,
+        `    Re-run npm run fetch-hsr-weights in a few days, or add an entry in src/hsr/data/weight-overrides.json from the guides' consensus.`,
     );
   }
   if (after.zzzUnweighted.length) {

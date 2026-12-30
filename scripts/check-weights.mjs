@@ -1,7 +1,7 @@
 /**
  * check-weights.mjs
  * ──────────────────────────────────────────────────────────────────
- * Compares every character's weights with the most trusted guide that ranks
+ * Compares every character's published weights with the most trusted guide that ranks
  * their substats, and lists who disagrees:
  *
  *   Zenless, Star Rail  Prydwen, from .sources/ (see sources.mjs)
@@ -23,7 +23,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { compare, parsePriority } from "./audit-genshin-weights.mjs";
+import { compare, parsePriority, SHORT } from "./audit-genshin-weights.mjs";
 import { ZZZ_LABELS } from "./consensus.mjs";
 import { readSources } from "./sources.mjs";
 
@@ -74,6 +74,37 @@ export function orderConflicts(tiers, weights) {
   );
 }
 
+/** Below this weight a tie moves the score too little to be worth a review. */
+const TIE_FLOOR = 0.5;
+
+/** CRIT Rate and CRIT DMG: players balance them, so every table weights them alike. */
+const CRIT_PAIRS = [
+  ["CriticalChanceBase", "CriticalDamageBase"],
+  ["20103", "21103"],
+  ["CRIT_RATE", "CRIT_DMG"],
+];
+
+/**
+ * Pairs [a, b] the guide ranks a above b, while the weights hold them level.
+ * SPD and ER are left out: a guide puts them first as a target to reach, which
+ * the build panel reports, and a weight cannot say.
+ */
+export function tiedStats(tiers, weights) {
+  const rank = new Map();
+  tiers.forEach((tier, i) => {
+    for (const stat of tier) if (!rank.has(stat)) rank.set(stat, i);
+  });
+  const stats = [...rank.keys()].filter(
+    (s) => s !== "SpeedDelta" && s !== "ENERGY_RECHARGE" && weights[s] >= TIE_FLOOR,
+  );
+  const isCrit = (a, b) => CRIT_PAIRS.some((pair) => pair.includes(a) && pair.includes(b));
+  return stats.flatMap((a) =>
+    stats
+      .filter((b) => rank.get(a) < rank.get(b) && weights[a] === weights[b] && !isCrit(a, b))
+      .map((b) => [a, b]),
+  );
+}
+
 /** Stats weighted near the top that the guide never names. Flats follow their percent. */
 export function unlistedStats(tiers, weights) {
   const listed = new Set(tiers.flat());
@@ -100,6 +131,9 @@ function againstPrydwen(game, table) {
       ...orderConflicts(tiers, stats).map(
         ([a, b]) => `${label(a)} ${stats[a] ?? 0} below ${label(b)} ${stats[b]}`,
       ),
+      ...tiedStats(tiers, stats).map(
+        ([a, b]) => `${label(a)} level with ${label(b)} at ${stats[a]}`,
+      ),
       ...unlistedStats(tiers, stats).map((s) => `${label(s)} ${stats[s]} is not in the guide`),
     ];
     if (reasons.length)
@@ -118,7 +152,12 @@ export function againstAudit(results, table) {
     );
     if (!own || !lead) continue;
     const { tiers, erThreshold } = parsePriority(sources[lead].priority);
-    const flags = compare(own.stats, tiers, erThreshold);
+    const flags = [
+      ...compare(own.stats, tiers, erThreshold),
+      ...tiedStats(tiers, own.stats).map(
+        ([a, b]) => `guide ranks ${SHORT[a]} above ${SHORT[b]}, we weight both ${own.stats[a]}`,
+      ),
+    ];
     if (flags.length)
       out[avatarId] =
         `${own.name}: ${lead === "kqm" ? "KQM" : "Prydwen"} "${sources[lead].priority}", ${flags.join("; ")}`;
@@ -155,7 +194,7 @@ export function weightChanges(before, after) {
 
 // ── The three games ─────────────────────────────────────────────────
 
-/** Every game's weights as { game: { id: { name, stats } } }. */
+/** Every game's weights as { game: { id: { name, stats } } }, Star Rail's with our overrides on top. */
 export function readWeights() {
   const table = (rows) =>
     Object.fromEntries(
@@ -167,6 +206,11 @@ export function readWeights() {
         ([id, c]) => [id, c.name ?? id, c.stats],
       ),
     );
+  const overrides = readJSON("src/hsr/data/weight-overrides.json") ?? {};
+  const starRail = scoring("hsr");
+  for (const [id, { stats }] of Object.entries(overrides)) {
+    if (starRail[id]) Object.assign(starRail[id].stats, stats);
+  }
   return {
     Genshin: table(
       Object.values(readJSON("src/data/genshin-optimizer.json") ?? {}).map((c) => [
@@ -175,7 +219,7 @@ export function readWeights() {
         c.substat_weights,
       ]),
     ),
-    "Star Rail": scoring("hsr"),
+    "Star Rail": starRail,
     Zenless: scoring("zzz"),
   };
 }

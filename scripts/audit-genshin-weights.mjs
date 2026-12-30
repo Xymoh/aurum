@@ -124,7 +124,7 @@ function ourTiers(weights) {
 
 // ── Comparison ────────────────────────────────────────────────────
 
-const SHORT = {
+export const SHORT = {
   CRIT_RATE: "CR",
   CRIT_DMG: "CD",
   ATK_PERCENT: "ATK%",
