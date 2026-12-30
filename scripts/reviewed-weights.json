@@ -1,7 +1,7 @@
 {
   "Genshin": {
     "10000003": "Jean: Prydwen \"ER > ATK% = CRIT Rate = EM\", we weight CD 0.60, guide does not list it",
-    "10000022": "Venti: Prydwen \"ER > CRIT Rate = CRIT DMG > ATK%\", we weight EM 1.00, guide does not list it; guide ranks CD above ATK%, we weight 0.50 vs 0.70",
+    "10000015": "Kaeya: KQM \"(ER% until requirement) > ATK% > CRIT DMG > CRIT Rate\", guide ranks ATK% above CD, we weight both 0.8; guide ranks ATK% above CR, we weight both 0.8",
     "10000034": "Noelle: KQM \"ER% (until requirement) > CRIT > DEF% > ATK% > Flat DEF > Flat ATK\", guide lists flat ATK, we weight it 0.00",
     "10000035": "Qiqi: Prydwen \"ATK% > CRIT Rate\", we weight ER 0.60, guide does not list it",
     "10000041": "Mona: Prydwen \"ER\", we weight CR 0.80, guide does not list it; we weight CD 0.80, guide does not list it; we weight ATK% 0.60, guide does not list it",
@@ -39,5 +39,9 @@
     "1501": "Sparxie: Prydwen \"ATK% > CRIT Rate > CRIT DMG\", ours ATK% 0.75 below CRIT Rate 1, ATK% 0.75 below CRIT DMG 1",
     "8001": "Trailblazer (Caelus): Prydwen \"SPD > Break Effect > CRIT Rate = CRIT DMG > ATK%\", ours Break Effect 0 below CRIT Rate 1, Break Effect 0 below CRIT DMG 1, Break Effect 0 below ATK% 0.75",
     "8003": "Trailblazer (Caelus): Prydwen \"Effect RES > SPD > DEF% > HP% > Effect Hit Rate\", ours Effect RES 0.5 below SPD 1, Effect RES 0.5 below DEF% 1, Effect RES 0.5 below Effect Hit Rate 0.75, HP% 0 below Effect Hit Rate 0.75"
+  },
+  "Zenless": {
+    "1201": "Harumasa: Prydwen \"CRIT Rate > ATK% > CRIT DMG > PEN > ATK\", ours ATK% level with CRIT DMG at 0.75",
+    "1211": "Rina: Prydwen \"Anomaly Proficiency = CRIT Rate = ATK% > CRIT DMG > PEN > ATK\", ours CRIT DMG level with PEN at 0.5"
   }
 }

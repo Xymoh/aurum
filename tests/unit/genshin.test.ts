@@ -97,11 +97,11 @@ describe("ideal potential counts only stats a substat can roll", () => {
     expect(computeIdealPotential(weights, "FIGHT_PROP_HP_PERCENT")).toBeCloseTo(19.037, 3);
   });
 
-  it("pins Sandrone's flower to 32.634", () => {
-    // CR 1, CD 1, ATK% 1, EM 0.4, flat ATK 0.4, ER 0.3; Elemental DMG 1.0 is
-    // a goblet main. Top four = 3.4, best = 1: 7.77 x (3.4 + 5) / 2.
+  it("pins Sandrone's flower to 32.246", () => {
+    // CR 1, CD 1, ATK% 0.9, EM 0.4, flat ATK 0.36, ER 0.3; Elemental DMG 1.0 is
+    // a goblet main. Top four = 3.3, best = 1: 7.77 x (3.3 + 5) / 2.
     const weights = getBuildConfig(SANDRONE)!.substat_weights;
-    expect(computeIdealPotential(weights, "FIGHT_PROP_HP")).toBeCloseTo(32.634, 3);
+    expect(computeIdealPotential(weights, "FIGHT_PROP_HP")).toBeCloseTo(32.2455, 4);
   });
 
   it("scores Arlecchino's Pyro goblet at 112.5% S+", () => {

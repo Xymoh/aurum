@@ -283,10 +283,10 @@
       "name": "Ben",
       "stats": {
         "12102": 0.75,
-        "12103": 0.5,
+        "12103": 0.3,
         "13102": 0.5,
         "20103": 1,
-        "21103": 0.75,
+        "21103": 1,
         "23203": 0.5
       },
       "parts": {
@@ -305,16 +305,16 @@
           30502
         ]
       },
-      "priority": "CRIT Rate > ATK% = CRIT DMG > ATK = DEF% = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > DEF% = PEN > ATK"
     },
     "1131": {
       "name": "Soukaku",
       "stats": {
         "12102": 1,
-        "12103": 0.75,
+        "12103": 0.4,
         "20103": 1,
-        "21103": 0.75,
-        "23203": 0.75
+        "21103": 1,
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -330,7 +330,7 @@
           12102
         ]
       },
-      "priority": "ATK% = CRIT Rate > ATK = CRIT DMG = PEN"
+      "priority": "ATK% = CRIT Rate = CRIT DMG > PEN > ATK"
     },
     "1141": {
       "name": "Lycaon",
@@ -359,11 +359,11 @@
     "1151": {
       "name": "Lucy",
       "stats": {
-        "12102": 0.75,
-        "12103": 0.75,
+        "12102": 1,
+        "12103": 0.4,
         "20103": 1,
         "21103": 1,
-        "23203": 0.75
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -378,7 +378,7 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% = ATK = PEN"
+      "priority": "ATK% = CRIT Rate = CRIT DMG > PEN > ATK"
     },
     "1161": {
       "name": "Lighter",
@@ -509,7 +509,7 @@
         "12102": 0.75,
         "12103": 0.25,
         "20103": 1,
-        "21103": 0.75,
+        "21103": 0.5,
         "23203": 0.5,
         "31203": 1
       },
@@ -527,7 +527,7 @@
           31402
         ]
       },
-      "priority": "CRIT Rate = Anomaly Proficiency > ATK% = CRIT DMG > PEN > ATK"
+      "priority": "CRIT Rate = Anomaly Proficiency > ATK% > CRIT DMG = PEN > ATK"
     },
     "1221": {
       "name": "Yanagi",
@@ -557,7 +557,7 @@
       "name": "Zhu Yuan",
       "stats": {
         "12102": 0.75,
-        "12103": 0.5,
+        "12103": 0.3,
         "20103": 1,
         "21103": 1,
         "23203": 0.5
@@ -576,7 +576,7 @@
           12102
         ]
       },
-      "priority": "CRIT Rate = CRIT DMG > ATK% > ATK = PEN"
+      "priority": "CRIT Rate = CRIT DMG > ATK% > PEN > ATK"
     },
     "1251": {
       "name": "Qingyi",
@@ -1251,10 +1251,10 @@
       "name": "Cissia",
       "stats": {
         "12102": 1,
-        "12103": 0.5,
+        "12103": 0.4,
         "20103": 1,
-        "21103": 0.75,
-        "23203": 0.75
+        "21103": 1,
+        "23203": 0.5
       },
       "parts": {
         "4": [
@@ -1269,7 +1269,7 @@
           30502
         ]
       },
-      "priority": "ATK% = CRIT Rate > CRIT DMG = PEN > ATK"
+      "priority": "ATK% = CRIT Rate = CRIT DMG > PEN > ATK"
     },
     "1531": {
       "name": "Starlight - Billy",
