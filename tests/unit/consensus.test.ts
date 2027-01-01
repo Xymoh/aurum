@@ -306,6 +306,12 @@ describe("weights against the guide, Star Rail and Genshin", () => {
     expect(found["1"]).toContain("Prydwen");
     expect(found["1"]).toContain("guide ranks HP% above CR");
   });
+
+  it("does not ask a guide's substat list for a stat only main stats roll", () => {
+    const healer = { 1: { name: "Kokomi", stats: { HP_PERCENT: 1, HEALING_BONUS: 0.8 } } };
+    const results = [{ avatarId: "1", sources: { prydwen: { priority: "HP%" } } }];
+    expect(againstAudit(results, healer)).toEqual({});
+  });
 });
 
 describe("Prydwen's Star Rail pages", () => {

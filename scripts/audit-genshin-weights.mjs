@@ -168,6 +168,8 @@ export function compare(weights, guideTiers, erThreshold = false) {
       !k.startsWith("FLAT_") &&
       SHORT[k] &&
       !rank.has(k) &&
+      // Main stats only: a substat list has no reason to name them.
+      k !== "HEALING_BONUS" &&
       k !== "PHYSICAL_DMG" &&
       k !== "ELEMENTAL_DMG"
     ) {

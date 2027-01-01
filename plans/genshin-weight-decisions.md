@@ -60,3 +60,16 @@ Left alone:
 
 - **Danica**: ENERGY_RECHARGE 1, ATK_PERCENT 0.9, crit 0.4. Scored as a support: Prydwen "ER >> ATK% > flat ATK" (ATK until 4000), Game8 "ATK% > ER > CR > CD". Crit stays in for the DPS build both describe. ER target 140%: Prydwen's 140-160% with a second Electro, Game8's "at least 140%". The site shows 120%: the target read from the guides wins over this one.
 - **Anastasya** (the Tsaritsa): CRIT 1, ATK_PERCENT 0.8, ENERGY_RECHARGE 0.5, ELEMENTAL_MASTERY 0.3. Prydwen "ER > CR = CD > ATK% > EM", Game8 "CR > CD > ATK% > ER > EM" on-field and ER first off-field. No ER target, since it depends on the role.
+
+## 2026-12-30 review (`npm run check-weights`)
+
+Changed:
+
+- **Venti**: CRIT_RATE 0.7 -> 1, CRIT_DMG 0.5 -> 1, ATK_PERCENT 0.7 -> 0.8, ENERGY_RECHARGE 0.7 -> 0.6, ELEMENTAL_MASTERY 1 -> 0.4. Replaces the 2026-12-15 call to keep EM first: he is now built as a Hexerei main DPS. Prydwen "ER > CR = CD > ATK%", and Game8 and Genshin.gg list ATK% / Anemo / crit main stats. KQM still ranks EM second, so an EM support build now scores lower.
+- **Chiori**: ATK_PERCENT 0 -> 0.5. Her Skill and Burst scale with ATK (80% of the DEF ratio), and Prydwen lists ATK% after DEF%.
+- **Sandrone**: ATK_PERCENT 1 -> 0.9. Prydwen and Game8 both put crit above ATK%; the gap is small, since Stellar-Conduct ignores DMG bonus and leans on ATK.
+
+Left alone:
+
+- **Kaeya**: KQM leads with ATK%, Game8 with CRIT DMG; a roll of each is worth about the same.
+- **Sangonomiya Kokomi**: the flag was Healing Bonus, which no substat can roll. The check now skips it.

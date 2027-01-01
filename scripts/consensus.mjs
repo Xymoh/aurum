@@ -370,11 +370,25 @@ export const ZZZ_LABELS = {
 };
 
 /**
- * Weights a kit fixes, laid over the vote. Claret's crits use Laceration DMG
+ * Weights a kit fixes, laid over the vote. A flat ATK roll (19) is worth about
+ * 40% of an ATK% roll, and a PEN roll less than either, so neither can sit level
+ * with ATK% or crit just because a guide's list is short. Claret's crits use Laceration DMG
  * instead of CRIT DMG, and each 1% CRIT DMG becomes 0.35% CRIT Rate, so a
  * CRIT DMG roll (4.8%) is 1.68% CRIT Rate: 0.7 of a CRIT Rate roll.
  */
 export const ZZZ_KIT_WEIGHTS = {
+  // Ben: Prydwen CRIT Rate = CRIT DMG > ATK% > PEN = ATK; Game8's DEF%-first list pulled CRIT DMG down.
+  1121: { 21103: 1, 12103: 0.3 },
+  // Soukaku: Prydwen ATK% = CRIT Rate = CRIT DMG > PEN = ATK.
+  1131: { 21103: 1, 12103: 0.4, 23203: 0.5 },
+  // Lucy: Prydwen ranks her as Soukaku, and her team buff grows with ATK.
+  1151: { 12102: 1, 12103: 0.4, 23203: 0.5 },
+  // Rina: Prydwen puts CRIT DMG below Anomaly Proficiency, CRIT Rate and ATK%.
+  1211: { 21103: 0.5 },
+  // Zhu Yuan: Prydwen PEN > ATK.
+  1241: { 12103: 0.3 },
+  // Cissia: Prydwen CRIT Rate = CRIT DMG = ATK% > PEN > ATK.
+  1521: { 21103: 1, 12103: 0.4, 23203: 0.5 },
   1611: { 21103: 0.7 },
 };
 
